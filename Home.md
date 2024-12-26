@@ -1,0 +1,66 @@
+# LOG
+
+Log personal para aprender sobre lógica. Aquí documento experimentos y pruebas mías. No es un tutorial ni una guía. Las ideas están desordenadas y desorganizadas. En el futuro, cuando haya aprendido más, escribiré tutoriales sobre el tema 
+
+## 2024-12-26
+
+Estoy usando [metamath](https://us.metamath.org/) para aprender lógica desde sus fundamentos. Tengo más información sobre el tema en mi log personal (privado), pero poco a poco lo migraré a la wiki pública
+
+El primer objetivo es construir fórmulas válidas (Well formulate formulas, wff) a partir de las reglas de construcción. Metamath parte de una sintáxis para definir las fórmulas y sus deducciones, y poder comprobar automáticamente si la fórmula efectivamente se puede deducir de su demostración. Quiero reproducir algo similar, aunque mucho más limitado, usando el lenguaje forth
+
+Voy a empezar primero usando un alfabeto muy limitado:
+
+* Alfabeto: {p,q}
+
+p y q son variables proposicionales, que representan  dos proposiciones genéricas
+
+Ahora definimos las reglas de construcción:
+
+* Regla 1: p es una fórmula bien construida: wff p
+* Regla 2: q es una fórmula bien construida: wff q
+
+Para usar p y q en forth, definimos sus palabras. Lo que hace cada una es que mete su carácter ascii en la pila
+
+```forth
+\ -- Variables. Definidas con su codigo ascii  ok
+CHAR p CONSTANT p
+CHAR q CONSTANT q
+```
+
+Eso lo defino en el fichero `logic.fs`. Arrancamos gforth con el siguiente comando: `gforth logic.fs`. Ejecutamos los comandos p y q, y mostramos la pila
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+p  ok
+q  ok
+.s <2> 112 113  ok
+bye 
+```
+
+¡Ya tenemos los símbolos p y q definidos! Y los podemos usar directamente en forth
+
+Ahora necesitamos una palabra forth para mostrar los símbolos que hay en la pila. Voy a empezar por la palabra .symbol que simplemente imprime en la consola el carácter que hay en la pila
+
+```forth
+\ -- Imprimir un simbolo desde la pila
+: .symbol ( n -- ) EMIT SPACE ;
+```
+
+Ahora podemos meter diferentes símbolos en la pila y mostrarlos
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+p  ok
+.symbol p  ok
+p q  ok
+.symbol .symbol q p  ok
+.s <0>  ok
+bye 
+```
+

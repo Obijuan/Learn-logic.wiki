@@ -252,3 +252,138 @@ wff ( p -> q ) wff ( p -> q )  ok
 
 Ahora en la pila podemos tener diferentes fórmulas. Necesitamos una función para leer la siguiente fórmula, y sacarla de la pila. Comenzamos primero por `.wff` que lo que hace es imprimir la siguiente fórmula. Al imprimirla se sacan sus caracteres de la pila.
 
+Esta es la implementación:
+
+```forth
+\ -- Imprimir la formula que hay en la pila
+: .wff
+    wff> \ -- Consumir el simbolo wff
+  BEGIN
+
+    depth 0= \ -- Pila vacia?
+    IF
+      EXIT \ -- Si esta vacia, salir del bucle
+    THEN
+
+    dup wff = \ -- Es el simbolo wff?
+    IF
+      EXIT  \ -- Terminar
+    THEN
+
+    .symbol \ -- Imprimir el simbolo
+
+    AGAIN
+;
+```
+
+Lo probamos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined )  redefined (  redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+fi wp wq  ok
+.wff 
+wff q  ok
+.wff 
+wff p  ok
+.wff 
+wff ( p -> q )  ok
+.wff 
+EMPTY! 
+  ok 
+bye 
+```
+
+El siguiente paso es implementar la palabra w2 para construir una fórmula bien formada de la forma A -> B. Esta palabra debe funcionar de la siguiente manera. Supongamos que queremos construir la fórmula wff ( p -> q ), hacemos lo siguiente:
+
+```forth
+wp wq w2
+```
+
+En la pila lo que ocrre es lo siguiente:
+
+1) Ejecucion de wp
+
+```
+-----| wff p |------
+     ---------
+```
+
+2) Ejecución de wq
+
+```
+-----| wff q |-----
+     | wff p |
+     |-------|
+```
+3) Ejecucion de w2
+
+```
+-----| wff ( p -> q ) |------
+     |----------------|
+```
+La implementación de w2 debe hacer lo siguiente:
+
+* El esquema es A -> B. Primero se lee B de la pila, y se mete en la pila R, pero sin wff
+```
+                            Pila R
+-----| wff p |----    ----| q (B)    |-----
+     |-------|            |----------|
+```
+
+* Luego se leep A y se mete en una zona de memoria (sin wff)
+
+```
+                             Pila R            Mem
+-----|-------|----    -----|  q (B)|-------   p (A)
+                           |       |
+                           |-------|
+```
+
+* Guardar ) en la pila
+
+```
+                            Pila R           Mem
+-----|  )    |----    -----| q(B) |------   p (A)
+     |-------|             |------|
+                           
+```
+
+* Meter B en la pila (desde la pila R)
+
+```
+                         Pila R         Mem
+------| q ) |---    ----|-----|-----    p (A)
+      |-----|
+```
+
+* Meter el simbolo ->
+
+```        
+                          Mem
+------| -> q ) |---       p (A)
+      |--------|
+```
+
+* Meter A en la pila desde memoria
+
+```
+------| p -> q ) |----
+      |----------|
+```
+
+* Meter ( y wff en la pila
+```
+-----| wff ( p -> q ) |----
+     |----------------|
+```
+
+Listo! La fórmula está construida!!
+
+Primero tengo que lograr hacerlo "manualmente", y por último se crea la palabra w2
+
+La primera palabra es wff>R: llevar una formula bien formada a la pila R 
+
+

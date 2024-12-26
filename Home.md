@@ -94,5 +94,21 @@ p q  ok
 bye
 ```
 
+Cuando utilizamos `p` en realidad hay una ambiguedad.... ¿Se refiere al símbolo del alfabeto p? ¿O se está refiriendo a la fórmula lógica formada sólo por el símbolo p? Para eliminar esta ambiguiedad se utiliza el símbolo `wff`, que significa que los símbolso que están a continuación pertenecen a una fórmula válida, que está bien construida
+
+Por tanto, nuestro alfabeto para construir fórmulas de la lógica lo ampliamos ahora para incluir `wff`:
+
+* Alfabeto = {p, q, wff}
+
+En nuestro sistema forth, el símbolo `wff` lo representaremos mediante el código 1. Este será el código que se guarda en la pila al introducir la palabra `wff`:
+
+```forth
+\ -- Alfabeto: wff. Formula correcta!
+01 CONSTANT wff
+```
+Ahora hay que ampliar `.symbol` para que se imprima la cadena `wff` si el símbolo leido de la pila es 1
+
+
+
 
 

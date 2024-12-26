@@ -64,3 +64,35 @@ p q  ok
 bye 
 ```
 
+Si en la pila no hay nada se produce un desbordamiento de la pila. Así que vamos a modificar `.symbol` para chequear la pila y que sólo se imprima el símbolo si la pila NO está vacia. En caso de estar vacía se imprime, de momento, la palabra "EMPTY!"
+
+Así queda la nueva palabra `.symbol`
+
+```forth
+\ -- Imprimir un simbolo desde la pila
+: .symbol depth 0=  \ -- Pila vacia?
+   IF 
+     ." EMPTY! "   \ -- Si esta vacia, imprimir mensaje 
+   ELSE 
+     emit space     \ -- Si no, imprimir el simbolo 
+   THEN 
+;
+```
+
+Lo probamos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+  ok
+.symbol EMPTY!  ok
+.symbol EMPTY!  ok
+p q  ok
+.symbol .symbol .symbol q p EMPTY!  ok
+bye
+```
+
+
+

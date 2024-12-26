@@ -202,3 +202,53 @@ bye
 ```
 
 Lo siguiente sería construir la negación, pero los teoremas iniciales sólo usan la implicación, así que hay que pasar a la construcción de la implicación... esto es algo que no tengo claro cómo implementarlo en forth...
+
+```forth
+02 CONSTANT ->
+CHAR ) CONSTANT ) \ -- Meter ')' en la pila
+CHAR ( CONSTANT ( \ -- Meter '(' en la pila
+```
+También he modificado la palabra `._symbol` para imprimir los nuevos símbolos
+
+
+```forth
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined )  redefined (  redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+  ok
+p q ( ) -> wff  ok
+.formula 
+wff -> ) ( q p  ok
+  ok
+\ --  Crear la formula wff ( p -> q )  ok
+) q -> p ( wff  ok
+.formula 
+wff ( p -> q )  ok
+bye 
+```
+
+Vamos a crear la siguiente fórmula: `wff ( p -> q )`
+
+```forth
+\ --- Palabras para hacer pruebas
+: fi ) q -> p ( wff ; \ -- Formula wff ( p -> q )
+```
+
+La probamos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined )  redefined (  redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+  ok
+fi  ok
+.formula 
+wff ( p -> q )  ok
+fi fi .formula 
+wff ( p -> q ) wff ( p -> q )  ok
+```
+
+Ahora en la pila podemos tener diferentes fórmulas. Necesitamos una función para leer la siguiente fórmula, y sacarla de la pila. Comenzamos primero por `.wff` que lo que hace es imprimir la siguiente fórmula. Al imprimirla se sacan sus caracteres de la pila.
+

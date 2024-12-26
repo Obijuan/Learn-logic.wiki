@@ -201,4 +201,4 @@ wff p  ok
 bye
 ```
 
-
+Lo siguiente sería construir la negación, pero los teoremas iniciales sólo usan la implicación, así que hay que pasar a la construcción de la implicación... esto es algo que no tengo claro cómo implementarlo en forth...

@@ -185,5 +185,20 @@ Ahora ya podemos crear las **reglas de construcción de fórmulas**. De momento 
 : wq q wff ; \ -- Construir la formula q
 ```
 
+Las construimos y luego comprobamos la pila:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+wp  ok
+.formula 
+wff p  ok
+wp   ok
+.formula 
+wff p  ok
+bye
+```
 
 

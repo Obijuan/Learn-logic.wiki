@@ -106,9 +106,46 @@ En nuestro sistema forth, el símbolo `wff` lo representaremos mediante el códi
 \ -- Alfabeto: wff. Formula correcta!
 01 CONSTANT wff
 ```
-Ahora hay que ampliar `.symbol` para que se imprima la cadena `wff` si el símbolo leido de la pila es 1
+Ahora hay que ampliar `.symbol` para que se imprima la cadena `wff` si el símbolo leido de la pila es 1. Para hacerlo más genérico y podelo extender en el futuro, creamos la palabra interna `._symbol` que imprime el símbolo de la pila, asumiendo que hay un símbolo en la pila (y que no está vacía). Utilizamos un `CASE`, que de momento sólo tiene dos casos, wff y default:
 
+```forth
+\ -- Imprimir el siguiente simbolo de la pila
+\ -- Se asume que la pila no esta vacia
+: ._symbol
+  CASE \ -- Segun el valor que haya en la pila
+    wff OF ." wff " ENDOF \ -- Es el simbolo wff
+    \ -- Si no es wff, imprimir el simbolo ascii
+    emit space \ -- Imprimir el simbolo
+    0 \ -- valor dummy para que lo elimina enccase
+  ENDCASE 
+;
+```
 
+Y ahora modificamos `.symbol` para llamar a `._symbol` cuando la pila NO está vacía:
 
+```forth
+\ -- Imprimir un simbolo desde la pila
+\ -- Se comprueba si la pila esta vacia o no
+: .symbol depth 0=  \ -- Pila vacia?
+   IF 
+     ." EMPTY! "   \ -- Si esta vacia, imprimir mensaje 
+   ELSE 
+     ._symbol     \ -- Si no, imprimir el simbolo 
+   THEN 
+;
+```
+
+Lo probamos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+wff p q  ok
+nl .symbol .symbol .symbol 
+q p wff  ok
+bye 
+```
 
 

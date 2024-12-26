@@ -148,4 +148,32 @@ q p wff  ok
 bye 
 ```
 
+Lo siguiente es definir la palabra `.formula` que imprime TODOS los símbolos que hay en la pila. Da igual si la fórmula está bien formada o no. Se imprime tal cual está. Esto nos permitirá comprobar si las fórmulas las estamos introduciendo bien en la pila
+
+```forth
+\ -- Imprimir la formula que hay en la pila
+: .formula 
+  BEGIN
+    depth 0= \ -- Pila vacia?
+    IF
+      EXIT \ -- Si esta vacia, salir del bucle
+    THEN
+    .symbol \ -- Imprimir el simbolo
+  AGAIN
+;
+```
+Lo probamos:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Log/2024-12-26$ gforth logic.fs
+redefined nl  Gforth 0.7.3, Copyright (C) 1995-2008 Free Software Foundation, Inc.
+Gforth comes with ABSOLUTELY NO WARRANTY; for details type `license'
+Type `bye' to exit
+.formula 
+ ok
+p q wff  ok
+.formula 
+wff q p  ok
+bye
+```
 

@@ -384,6 +384,7 @@ Listo! La fórmula está construida!!
 
 Primero tengo que lograr hacerlo "manualmente", y por último se crea la palabra w2
 
-La primera palabra es wff>R: llevar una formula bien formada a la pila R 
+La primera palabra es wff>R: llevar una formula bien formada a la pila R...
+He estado investigando... y la pila R se puede usar dentro de una palabra.... pero no entre palabras... por lo que en vez de la pila R hay que llevarlo a una variable de memoria...
 
 

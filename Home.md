@@ -177,3 +177,13 @@ wff q p  ok
 bye
 ```
 
+Ahora ya podemos crear las **reglas de construcción de fórmulas**. De momento sólo se pueden construir las fórmulas p y q:
+
+```forth
+\ -- Reglas de construccion de formulas
+: wp p wff ; \ -- Construir la formula p
+: wq q wff ; \ -- Construir la formula q
+```
+
+
+

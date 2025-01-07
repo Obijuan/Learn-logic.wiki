@@ -574,3 +574,37 @@ MM>
 ```
 
 Pero básicamente es lo mismo que hay en la web... Voy a buscar información sobre los comandos para encontrar más detalles...
+
+Así es como se muestran TODOS los pasos: `show proof idALT / all`
+
+```bash
+MM> show proof idALT / all
+ 1     wph=wph     $f wff ph
+ 2       wph=wph     $f wff ph
+ 3       wps=wph     $f wff ph
+ 4   4:wps=wi      $a wff ( ph -> ph )
+ 5 5:wph=wi      $a wff ( ph -> ( ph -> ph ) )
+ 6   wps=4       $a wff ( ph -> ph )
+ 7     wph=wph     $f wff ph
+ 8     wps=wph     $f wff ph
+ 9   min=ax-1    $a |- ( ph -> ( ph -> ph ) )
+10       wph=wph     $f wff ph
+11         wph=4       $a wff ( ph -> ph )
+12         wps=wph     $f wff ph
+13       wps=wi      $a wff ( ( ph -> ph ) -> ph )
+14     wph=wi      $a wff ( ph -> ( ( ph -> ph ) -> ph ) )
+15       wph=5       $a wff ( ph -> ( ph -> ph ) )
+16       wps=4       $a wff ( ph -> ph )
+17     wps=wi      $a wff ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
+18       wph=wph     $f wff ph
+19       wps=4       $a wff ( ph -> ph )
+20     min=ax-1    $a |- ( ph -> ( ( ph -> ph ) -> ph ) )
+21       wph=wph     $f wff ph
+22       wps=4       $a wff ( ph -> ph )
+23       wch=wph     $f wff ph
+24     maj=ax-2    $a |- ( ( ph -> ( ( ph -> ph ) -> ph ) ) -> ( ( ph -> ( ph
+                                                  -> ph ) ) -> ( ph -> ph ) ) )
+25   maj=ax-mp   $a |- ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
+26 idALT=ax-mp $a |- ( ph -> ph )
+MM>
+```

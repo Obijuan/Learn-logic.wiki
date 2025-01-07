@@ -1504,3 +1504,18 @@ La conclusión es correcta, pero me sobran también las señales (1) y (2)
 
 Conclusión: Me sobran 4 elementos de la pila: (7), (4), (1) y (2)... no tengo claro dónde se consumen... Tengo que leer más el libro de metamath para entenderlo
 
+```bash
+MM> show proof mp2 /all /lemmon
+ 1 wps           $f wff ps
+ 2 wch           $f wff ch
+ 3 mp2.2         $e |- ps
+ 4 wph           $f wff ph
+ 5 wps           $f wff ps
+ 6 wch           $f wff ch
+ 7 5,6 wi        $a wff ( ps -> ch )
+ 8 mp2.1         $e |- ph
+ 9 mp2.3         $e |- ( ph -> ( ps -> ch ) )
+10 4,7,8,9 ax-mp  $a |- ( ps -> ch )
+11 1,2,3,10 ax-mp  $a |- ch
+MM>
+```

@@ -496,4 +496,14 @@ All proofs in the database were verified in 3.49 s.
 MM>
 ```
 
+Le pedimos que nos muestre el teorema idALT:
+
+```bash
+MM> show statement idALT
+120 idALT $p |- ( ph -> ph ) $= ... $.
+MM> 
+```
+
+Ahí lo tenemos!!
+
 

@@ -399,5 +399,52 @@ Quiero centrarme en los fundamentos del primer paso. Parte del axioma 1: [ax-1](
 
 Por eso quiero examinar la prueba directamente desde el metamath, analizando todos los pasos detalladamente, a ver si doy con ello
 
+El repositorio donde está el ejecutable de metamath es este: https://github.com/metamath/metamath-exe. Clono este repositorio y ejecuto el script `build` para compilar:
 
-  
+```bash
+obijuan@JANEL:~/Develop/metamath/metamath-exe$ ./build.sh
+[...]
+```  
+
+Utiliza las autotools (que ya tengo instaladas) y tras unos segundos obtendo el ejecutable. Este es el aspecto del directorio:
+
+```bash
+obijuan@JANEL:~/Develop/metamath/metamath-exe$ ls
+aclocal.m4      config        CONTRIBUTING.md  Makefile.am  src
+autom4te.cache  config.h.in   doc              Makefile.in  tests
+build           configure     Doxyfile.diff    metamath     tools
+build.sh        configure.ac  LICENSE.TXT      README.TXT
+```
+
+Se ha creado el ejecutable `metamath`. Lo ejecutamos para probar:
+
+```bash
+obijuan@JANEL:~/Develop/metamath/metamath-exe$ ./metamath 
+Metamath - Version 0.199.pre 29-Jan-2022      Type HELP for help, EXIT to exit.
+MM> help
+Welcome to Metamath.  Here are some general guidelines.
+
+To make the most effective use of Metamath, you should become familiar
+with the Metamath book.  In particular, you will need to learn
+the syntax of the Metamath language.
+
+For help using the command line, type HELP CLI.
+For help invoking Metamath, type HELP INVOKE.
+For a summary of the Metamath language, type HELP LANGUAGE.
+For a summary of comment markup, type HELP VERIFY MARKUP.
+For help getting started, type HELP DEMO.
+For help exploring the data base, type HELP EXPLORE.
+For help creating a LaTeX file, type HELP TEX.
+For help creating Web pages, type HELP HTML.
+For help proving new theorems, type HELP PROOF_ASSISTANT.
+For a list of help topics, type HELP ? (to force an error message).
+For current program settings, type SHOW SETTINGS.
+For a simple but general-purpose ASCII file manipulator, type TOOLS.
+To exit Metamath, type EXIT (or its synonym QUIT).
+
+Copyright (C) 2020 Norman Megill  License terms:  GPL 2.0 or later
+
+MM> exit
+```
+
+

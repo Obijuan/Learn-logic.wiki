@@ -608,3 +608,64 @@ MM> show proof idALT / all
 26 idALT=ax-mp $a |- ( ph -> ph )
 MM>
 ```
+
+Con esta notación encuentro mas información:
+
+```bash
+MM> show proof idALT /all /lemmon
+ 1 wph           $f wff ph
+ 2 wph           $f wff ph
+ 3 wph           $f wff ph
+ 4 2,3 wi    @4: $a wff ( ph -> ph )
+ 5 1,4 wi    @5: $a wff ( ph -> ( ph -> ph ) )
+ 6 @4            $a wff ( ph -> ph )
+ 7 wph           $f wff ph
+ 8 wph           $f wff ph
+ 9 7,8 ax-1      $a |- ( ph -> ( ph -> ph ) )
+10 wph           $f wff ph
+11 @4            $a wff ( ph -> ph )
+12 wph           $f wff ph
+13 11,12 wi      $a wff ( ( ph -> ph ) -> ph )
+14 10,13 wi      $a wff ( ph -> ( ( ph -> ph ) -> ph ) )
+15 @5            $a wff ( ph -> ( ph -> ph ) )
+16 @4            $a wff ( ph -> ph )
+17 15,16 wi      $a wff ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
+18 wph           $f wff ph
+19 @4            $a wff ( ph -> ph )
+20 18,19 ax-1    $a |- ( ph -> ( ( ph -> ph ) -> ph ) )
+21 wph           $f wff ph
+22 @4            $a wff ( ph -> ph )
+23 wph           $f wff ph
+Press <return> for more, Q <return> to quit, S <return> to scroll to end... 
+24 21,22,23 ax-2  $a |- ( ( ph -> ( ( ph -> ph ) -> ph ) ) -> ( ( ph -> ( ph ->
+                                                     ph ) ) -> ( ph -> ph ) ) )
+25 14,17,20,24 ax-mp  $a |- ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
+26 5,6,9,25 ax-mp  $a |- ( ph -> ph )
+MM>
+```
+
+Me voy a fijar en el paso 4... ahí ya hacen la sustitución... Con este otro comando encuentro más información sobre ese paso:
+
+```bash
+MM> show proof idALT /detailed_step 4
+Proof step 4:  1:wps=wi $a wff ( ph -> ph )
+This step assigns source "wi" ($a) to target "wps" ($f).  This step also
+declares the local label 1, which is used later on.  The source assertion
+requires the hypotheses "wph" ($f, step 2) and "wps" ($f, step 3).  The parent
+assertion of the target hypothesis is "wi" ($a, step 5).
+The source assertion before substitution was:
+    wi $a wff ( ph -> ps )
+The following substitutions were made to the source assertion:
+    Variable  Substituted with
+     ph        ph
+     ps        ph
+The target hypothesis before substitution was:
+    wps $f wff ps
+The following substitution was made to the target hypothesis:
+    Variable  Substituted with
+     ps        ( ph -> ph )
+MM> 
+```
+
+Tengo que estudiar esto a fondo... aquí ya están hablando de sustituciones
+

@@ -669,3 +669,13 @@ MM>
 
 Tengo que estudiar esto a fondo... aquí ya están hablando de sustituciones
 
+Lo estoy leyendo a fondo... pero todavía hay cosas que no tengo claras... voy a leer el libro de metamath. Ahí es donde debe estar todo el turrón...
+
+El libro está en Latex, en este repositorio: https://github.com/metamath/metamath-book. El PDF no tengo claro dónde está alojado... Voy a intentar generarlo yo siguiendo las instrucciones:
+
+Joder... cómo odio Latex... como era de esperar da errores... y es imposible saber a qué son debidos...
+
+He encontrado el libro en PDF en este enlace: https://us.metamath.org/downloads/metamath.pdf
+
+Voy a leerlo con calma...
+

@@ -701,7 +701,7 @@ idALT $p |- ( ph -> ph ) $=
     ax-mp $.
 ```
 
-Que ya tiene un poco más de sentido... ahora lo puedo ir entendiendo poco a poco... Ahora hay 38 pasos... 
+Que ya tiene un poco más de sentido... ahora lo puedo ir entendiendo poco a poco... Ahora hay 40 pasos... 
 
 1. wph
 
@@ -856,12 +856,98 @@ Ahora se mete en la pila wff (wps -> wph)
 
 Este no tengo claro qué es lo que hace... lo tengo que analizar paso a paso...
 
-ax-1 $a |- ( ph -> ( ps -> ph ) ) $.
+Este axioma tiene 2 variables, ph (la primera) y ps (la segunda). Las variables se refieren a wffs. Por tanto, el axiona lo que dice es algo como: la primera wff implica que la segunda wff implica la primera wff... Es decir, que el axioma en realidad es como un "operador", similar a wi, pero con otra estructura
+
+La pila se interpreta así:
 
 
- 11.wph 12.wph 13.wph 14.wi 15.wph 16.wi 17.wi 18.wph 19.wph
-20.wph 21.wi 22.wi 23.wph 24.wph 25.wi 26.wi 27.wph 28.wph 29.wph 30.wi 31.ax-1 32.wph 33.wph 34.wph 35.wi 36.wph 37.ax-2 38.ax-mp
-ax-mp
+```
+--| (segunda wff) (10) wff ph   |--
+  | (primera wff) (9) wff ph    |
+  | (8) wff ( ph -> ph )        |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+El axioma lee primero de la cima de la pila la segunda wff:
+
+* wps = wff ph
+
+```
+--| (primera wff) (9) wff ph    |--
+  | (8) wff ( ph -> ph )        |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+Ahora se lee la primera variable:
+
+* wph = wff ph
+
+```
+--| (8) wff ( ph -> ph )        |--
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+Y ahora se deposita en la pila el axioma con los valores de sus wffs que hemos leido de la pila
+
+```
+--| (11) |- ( ph -> ( ph -> ph )) |--
+  | (8) wff ( ph -> ph )          |
+  | (5) wff ( ph -> (ph -> ph))   |
+  |-------------------------------|
+```
+
+A partir de ahora, para que ocupe menos y sea más legible, voy a usar las letras griegas para los resultados almacenados en la pila
+
+```
+--| (11) |- ( 𝜑 → ( 𝜑 → 𝜑 )) |--
+  | (8) wff ( 𝜑 → 𝜑 )        |
+  | (5) wff ( 𝜑 → (𝜑 → 𝜑))   |
+  |--------------------------|
+```
+
+12. wph 
+
+
+13.wph 
+
+14.wph 
+
+15.wi 
+
+16.wph 
+
+17.wi 
+
+18.wi 
+
+19.wph 
+
+20.wph
+
+21.wph 
+
+22.wi 
+23.wi 
+24.wph 
+25.wph 
+26.wi 
+27.wi 
+28.wph 
+29.wph 
+30.wph 
+31.wi 
+32.ax-1 
+33.wph 
+34.wph 
+35.wph 
+36.wi 
+37.wph 
+38.ax-2 
+39.ax-mp
+40. ax-mp
 
 
 

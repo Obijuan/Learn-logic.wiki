@@ -1303,3 +1303,204 @@ Hay algo que he hecho mal... quedan en la pila cosas sin consumir.... El primero
 
 Para entender lo que está ocurriendo voy a comprobar la demostración del teorema ax-1: https://us.metamath.org/mpeuni/ax-1.html
 
+Vaya... no se muestra porque no hay prueba... (es un axioma)...
+
+Entonces voy a ver si entiendo el primer teorema: [mp2](https://us.metamath.org/mpeuni/mp2.html)
+
+```bash
+MM> show statement mp2
+53 mp2.1 $e |- ph $.
+54 mp2.2 $e |- ps $.
+55 mp2.3 $e |- ( ph -> ( ps -> ch ) ) $.
+56 mp2 $p |- ch $= ... $.
+MM>
+```
+
+Mostramos la prueba:
+
+```bash
+MM> show proof mp2 /lemmon
+ 3 mp2.2         $e |- ps
+ 8 mp2.1         $e |- ph
+ 9 mp2.3         $e |- ( ph -> ( ps -> ch ) )
+10 8,9 ax-mp     $a |- ( ps -> ch )
+11 3,10 ax-mp    $a |- ch
+MM>
+```
+
+Voy a obtener la implementación de la prueba, decodificada:
+
+```bash
+MM> save proof idALT /normal    
+The proof of "idALT" has been reformatted and saved internally.
+Remember to use WRITE SOURCE to save changes permanently.
+MM> write source set.mm
+The input file will be renamed set.mm~1.
+Writing "set.mm"...
+224730 source statement(s) were written.
+MM>
+```
+
+Esta es la prueba:
+
+```
+${
+    mp2.1 $e |- ph $.
+    mp2.2 $e |- ps $.
+    mp2.3 $e |- ( ph -> ( ps -> ch ) ) $.
+    $( A double modus ponens inference.  (Contributed by NM, 5-Apr-1994.) $)
+    mp2 $p |- ch $=
+      wps wch mp2.2 wph wps wch wi mp2.1 mp2.3 ax-mp ax-mp $.
+  $}
+```
+Vamos a ver la prueba paso a paso:  wps wch mp2.2 wph wps wch wi mp2.1 mp2.3 ax-mp ax-mp
+
+1. wps
+
+```
+--| (1) wff ps
+  |--------
+```
+2. wch
+
+```
+--| (2) wch ch
+  | (1) wff ps
+  |------------
+```
+ 
+3. mp2.2 
+
+
+```
+--| (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+4. wph 
+
+```
+--| (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+5. wps 
+
+```
+--| (5) wff ps
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+6. wch 
+
+```
+--| (6) wff ch
+  | (5) wff ps
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+7. wi 
+
+```
+--| (7) wff (ps -> ch)
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+
+8.mp2.1
+
+```
+--| (8) |- ph
+  | (7) wff (ps -> ch)
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+9. mp2.3 
+
+```
+--| (9) |- ( ph -> ( ps -> ch ) )
+  | (8) |- ph
+  | (7) wff (ps -> ch)
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+10. ax-mp 
+
+```
+--| (maj) (9) |- ( ph -> ( ps -> ch ) )
+  | (min) (8) |- ph
+  | (7) wff (ps -> ch)
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+```
+--| (10) |- ( ps -> ch )
+  | (7) wff (ps -> ch)
+  | (4) wff ph
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+ok.. ocurre lo mismo... me aparecen expresiones de más en la pila. Aparecen 7 y 4... Si las quitamos (suponemos que se han consumido)
+
+```
+--| (10) |- ( ps -> ch )
+  | (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+Aplicamos el último ax-mp:
+
+```
+--| (maj) (10) |- ( ps -> ch )
+  | (min) (3) |- ps
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+
+```
+--| (11) |- ch
+  | (2) wch ch
+  | (1) wff ps
+  |------------
+```
+
+La conclusión es correcta, pero me sobran también las señales (1) y (2)
+
+Conclusión: Me sobran 4 elementos de la pila: (7), (4), (1) y (2)... no tengo claro dónde se consumen... Tengo que leer más el libro de metamath para entenderlo
+

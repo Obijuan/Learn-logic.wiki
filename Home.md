@@ -562,7 +562,7 @@ No entiendo lo que significa el código que hay antes del $.  : `AAABZBZFAACAFAB
 
 La prueba desde el metamath se ve con este comando:
 
-```
+```bash
 MM> show proof idALT
  9   min=ax-1    $a |- ( ph -> ( ph -> ph ) )
 20     min=ax-1    $a |- ( ph -> ( ( ph -> ph ) -> ph ) )

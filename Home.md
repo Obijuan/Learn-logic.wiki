@@ -679,3 +679,192 @@ He encontrado el libro en PDF en este enlace: https://us.metamath.org/downloads/
 
 Voy a leerlo con calma...
 
+He encontrado cómo decodificar las pruebas. Por defecto vienen codificadas con letras (que no entendía). En el libro he visto que dicen cómo decodificarlas:
+
+```bash
+MM> save proof idALT /normal    
+The proof of "idALT" has been reformatted and saved internally.
+Remember to use WRITE SOURCE to save changes permanently.
+MM> write source set.mm
+The input file will be renamed set.mm~1.
+Writing "set.mm"...
+224730 source statement(s) were written.
+MM>
+```
+
+Ahora si miro la prueba lo que aparece es esto:
+
+```bash
+idALT $p |- ( ph -> ph ) $=
+    wph wph wph wi wi wph wph wi wph wph ax-1 wph wph wph wi wph wi wi wph wph
+    wph wi wi wph wph wi wi wph wph wph wi ax-1 wph wph wph wi wph ax-2 ax-mp
+    ax-mp $.
+```
+
+Que ya tiene un poco más de sentido... ahora lo puedo ir entendiendo poco a poco... Ahora hay 38 pasos... 
+
+1. wph
+
+```
+--| (1) wff ph |--
+  |------------|
+```
+
+2. wph 
+```
+--| (2) wff ph |--
+  | (1) wff ph |
+  |------------|
+```
+
+3. wph 
+```
+--| (3) wff ph |--
+  | (2) wff ph |
+  | (1) wff ph |
+  |------------|
+```
+
+4. wi 
+
+Esta operación espera recibir el antecedente y el consecuente (que son wff genericos). Supone que se han introducido en ese orden en la pila: Primero el antecedente (wph), y luego el consecuente (wps). Es decir, que lo que hay en la pila ahora se interpreta así:
+
+```
+--| (wps) (3) wff ph |--
+  | (wph) (2) wff ph |
+  | (1) wff ph |
+  |------------|
+```
+
+wi Lee por tanto el primer elemento de la pila (el consecuente), y lo mete en su variable local del consecuente, que se denota por wps:
+
+* wps = wff ph  (De ahí la sustitución wps por wff)
+
+Ahora se lee el antecedente y se mete en su variable local wph
+
+* wph = wff ph
+
+Y ahora se mete el resultado en la pila. Lo hacemos en dos pasos para dejarlo CRISTALINO:
+
+Primero ponemos la expresión general que mete wi:
+
+```
+--| wff (ph -> ps) |--
+  | (1) wff ph     |
+  |----------------|
+```
+
+Y ahora con sus valores sustituidos (antecedente: ph, consecuente: ph)
+
+```
+--| (4) wff (ph -> ph) |--
+  | (1) wff ph   |
+  |--------------|
+```
+En la cima de la pila tenemos: wff (𝜑 → 𝜑). Es cierto que para construirla no hemos necesitado el concepto de "sustitución"
+
+5. wi 
+
+Ahora repetimos con lo que hay en la pila. Así es como lo interpreta wi: En la cima de la pila está wps (el consecuente), y luego el antecedente (wph), porque se han introducido en orden inverso:
+
+```
+--| (wps) (4) wff (ph -> ph) |--
+  | (wph) (1) wff ph       |
+  |------------------------|
+```
+
+wi lee el primer elemento de la pila (consecuente) y lo almacena en wps:
+
+* wps = wff (ph -> ph)
+
+wi lee el segundo elemento de la pila (antecedente) y lo almacena en wph:
+
+* wph = wff ph
+
+wi ahora mete en la pila el resultado: (antecedente) -> (consecuente):   (wph) -> (wph)
+
+```
+--| (5) wff ( wph -> wps )--
+  |----------------------|
+```
+Que al sustituirlo queda:
+
+```
+--| (5) wff ( ph -> (ph -> ph)) |--
+  |-----------------------------|
+```
+
+6. wph 
+
+```
+--| (6) wff ph                  |--
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+7. wph
+
+```
+--| (7) wff ph                  |--
+  | (6) wff ph                  |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+8. wi
+
+Interpretacion de la pila antes de ejecutar wi. En la cima el consecuente (wps), y después el antecedente (wph)
+
+```
+--| (wps) (7) wff ph            |--
+  | (wph) (6) wff ph            |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+* wps = wff ph
+* wph = wff ph
+
+Ahora se mete en la pila wff (wps -> wph)
+
+```
+--| (8) wff ( ph -> ph )        |--
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+9. wph
+```
+--| (9) wff ph                  |
+  | (8) wff ( ph -> ph )        |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+
+
+10. wph
+
+```
+--| (10) wff ph                 |--
+  | (9) wff ph                  |
+  | (8) wff ( ph -> ph )        |
+  | (5) wff ( ph -> (ph -> ph)) |
+  |-----------------------------|
+```
+ 
+11. ax-1
+
+Este no tengo claro qué es lo que hace... lo tengo que analizar paso a paso...
+
+ax-1 $a |- ( ph -> ( ps -> ph ) ) $.
+
+
+ 11.wph 12.wph 13.wph 14.wi 15.wph 16.wi 17.wi 18.wph 19.wph
+20.wph 21.wi 22.wi 23.wph 24.wph 25.wi 26.wi 27.wph 28.wph 29.wph 30.wi 31.ax-1 32.wph 33.wph 34.wph 35.wi 36.wph 37.ax-2 38.ax-mp
+ax-mp
+
+
+
+wph $f wff ph $.
+  $( Let variable ` ps ` be a wff. $)
+  wps $f wff ps $.

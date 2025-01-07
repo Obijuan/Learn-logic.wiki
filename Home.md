@@ -447,4 +447,29 @@ Copyright (C) 2020 Norman Megill  License terms:  GPL 2.0 or later
 MM> exit
 ```
 
+En este repo se encuentran las bases de datos con todos los teoremas y sus demostraciones: https://github.com/metamath/set.mm
+
+La que yo necesito es el fichero [set.mm](https://github.com/metamath/set.mm/raw/refs/heads/develop/set.mm). Lo bajo con `wget` en el mismo directorio donde tengo el ejecutable de metamath:
+
+```bash
+obijuan@JANEL:~/Develop/metamath/metamath-exe$ wget https://github.com/metamath/set.mm/raw/refs/heads/develop/set.mm
+--2025-01-07 10:44:11--  https://github.com/metamath/set.mm/raw/refs/heads/develop/set.mm
+Resolving github.com (github.com)... 140.82.121.4
+Connecting to github.com (github.com)|140.82.121.4|:443... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: https://raw.githubusercontent.com/metamath/set.mm/refs/heads/develop/set.mm [following]
+--2025-01-07 10:44:12--  https://raw.githubusercontent.com/metamath/set.mm/refs/heads/develop/set.mm
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.111.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 46266390 (44M) [text/plain]
+Saving to: ‘set.mm’
+
+set.mm             100%[=============>]  44.12M  21.1MB/s    in 2.1s    
+
+2025-01-07 10:44:16 (21.1 MB/s) - ‘set.mm’ saved [46266390/46266390]
+
+obijuan@JANEL:~/Develop/metamath/metamath-exe$
+```  
+
 

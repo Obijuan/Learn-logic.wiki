@@ -902,9 +902,9 @@ Y ahora se deposita en la pila el axioma con los valores de sus wffs que hemos l
 A partir de ahora, para que ocupe menos y sea más legible, voy a usar las letras griegas para los resultados almacenados en la pila
 
 ```
---| (11) |- ( 𝜑 → ( 𝜑 → 𝜑 )) |--
-  | (8) wff ( 𝜑 → 𝜑 )        |
-  | (5) wff ( 𝜑 → (𝜑 → 𝜑))   |
+--| (11) ⊢ ( 𝜑 → ( 𝜑 → 𝜑 )) |--
+  | (8) wff ( 𝜑 → 𝜑 )       |
+  | (5) wff ( 𝜑 → (𝜑 → 𝜑))  |
   |--------------------------|
 ```
 

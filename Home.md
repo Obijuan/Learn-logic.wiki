@@ -560,4 +560,17 @@ $( Alternate proof of ~ id .  This version is proved directly from the axioms
 
 No entiendo lo que significa el código que hay antes del $.  : `AAABZBZFAACAFABBGFBAFCAFADEE`  
 
+La prueba desde el metamath se ve con este comando:
 
+```
+MM> show proof idALT
+ 9   min=ax-1    $a |- ( ph -> ( ph -> ph ) )
+20     min=ax-1    $a |- ( ph -> ( ( ph -> ph ) -> ph ) )
+24     maj=ax-2    $a |- ( ( ph -> ( ( ph -> ph ) -> ph ) ) -> ( ( ph -> ( ph
+                                                  -> ph ) ) -> ( ph -> ph ) ) )
+25   maj=ax-mp   $a |- ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
+26 idALT=ax-mp $a |- ( ph -> ph )
+MM> 
+```
+
+Pero básicamente es lo mismo que hay en la web... Voy a buscar información sobre los comandos para encontrar más detalles...

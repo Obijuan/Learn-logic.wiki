@@ -387,4 +387,17 @@ Primero tengo que lograr hacerlo "manualmente", y por último se crea la palabra
 La primera palabra es wff>R: llevar una formula bien formada a la pila R...
 He estado investigando... y la pila R se puede usar dentro de una palabra.... pero no entre palabras... por lo que en vez de la pila R hay que llevarlo a una variable de memoria...
 
+## 2025-01-07
 
+Antes de continuar con lo dejado pendiente en el apartado anterior, quiero entender bien los fundamentos y metamath... Quiero comprender perfectamente la demostración de este teorema: 
+* [idALT](https://us.metamath.org/mpeuni/idALT.html): ⊢ (𝜑 → 𝜑)
+
+Quiero centrarme en los fundamentos del primer paso. Parte del axioma 1: [ax-1](https://us.metamath.org/mpeuni/ax-1.html)  
+
+* [ax-1](https://us.metamath.org/mpeuni/ax-1.html): ⊢ (𝜑 → (𝜓 → 𝜑)). Se afirma que la fórmula (wff) (𝜑 → (𝜓 → 𝜑)) es un teorema
+* Pero en el primer paso de la demostración, al aplicar el axioma 1, ponen: ⊢ (𝜑 → (𝜑 → 𝜑)). Es decir, que hacen una **sustitución**: 𝜓=𝜑. Para mí la lógica es: Partes del axioma 1, haces la sustitución, y lo que obtienes es la epresión de ese primer paso... pero en metamath no se menciona la regla de sustitución por ningún lado... y por eso no tengo clara esta parte... ni tampoco los fundamentos de esta "sustitución"
+
+Por eso quiero examinar la prueba directamente desde el metamath, analizando todos los pasos detalladamente, a ver si doy con ello
+
+
+  

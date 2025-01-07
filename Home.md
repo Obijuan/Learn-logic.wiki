@@ -636,7 +636,6 @@ MM> show proof idALT /all /lemmon
 21 wph           $f wff ph
 22 @4            $a wff ( ph -> ph )
 23 wph           $f wff ph
-Press <return> for more, Q <return> to quit, S <return> to scroll to end... 
 24 21,22,23 ax-2  $a |- ( ( ph -> ( ( ph -> ph ) -> ph ) ) -> ( ( ph -> ( ph ->
                                                      ph ) ) -> ( ph -> ph ) ) )
 25 14,17,20,24 ax-mp  $a |- ( ( ph -> ( ph -> ph ) ) -> ( ph -> ph ) )
@@ -1299,3 +1298,8 @@ A partir de ahora, para que ocupe menos y sea más legible, voy a usar las letra
   | (5) wff ( 𝜑 → (𝜑 → 𝜑))         |
   |---------------------------------|
 ```
+
+Hay algo que he hecho mal... quedan en la pila cosas sin consumir.... El primero problema se ve con los pasos 5 y 8, que quedan almacenados en el fondo de la pila... hay algo que no entiendo en pasos previos... Los pasos 18 y 27 tampoco se han consumido... En la aplicación de alguno de los axiomas parece que hay algo que no estoy haciendo bien...
+
+Para entender lo que está ocurriendo voy a comprobar la demostración del teorema ax-1: https://us.metamath.org/mpeuni/ax-1.html
+

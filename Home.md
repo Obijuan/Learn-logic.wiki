@@ -472,4 +472,28 @@ set.mm             100%[=============>]  44.12M  21.1MB/s    in 2.1s
 obijuan@JANEL:~/Develop/metamath/metamath-exe$
 ```  
 
+Lo leemos desde metamath:
+
+```bash
+obijuan@JANEL:~/Develop/metamath/metamath-exe$ ./metamath 
+Metamath - Version 0.199.pre 29-Jan-2022      Type HELP for help, EXIT to exit.
+MM> read set.mm
+Reading source file "set.mm"... 46266390 bytes
+46266390 bytes were read into the source buffer.
+The source has 224730 statements; 2854 are $a and 43911 are $p.
+No errors were found.  However, proofs were not checked.  Type VERIFY PROOF *
+if you want to check them.
+MM>
+```
+
+Lo verificamos, según indica en el propio metamath:
+
+```bash
+MM> verify proof *
+0 10%  20%  30%  40%  50%  60%  70%  80%  90% 100%
+..................................................
+All proofs in the database were verified in 3.49 s.
+MM>
+```
+
 

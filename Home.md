@@ -1520,3 +1520,276 @@ MM> show proof mp2 /all /lemmon
 MM>
 ```
 ## 2025-01-08
+
+Leyendo el libro de metamath estoy descubriendo muchas cosas. La sección "2.3 A Trial Run" contiene muchos detalles y ejemplos relevantes
+
+Voy a pedir más información sobre el axioma ax-mp, que es la regla que permite deducir teoremas: `show statement ax-mp /full`
+
+```bash
+MM> show statement ax-mp /full
+Statement 47 is located on line 660 of the file "set.mm".  Its statement number
+for HTML pages is 5.
+"Rule of Modus Ponens.  The postulated inference rule of propositional
+       calculus.  See, e.g., Rule 1 of [Hamilton] p. 73.  The rule says, "if
+       ` ph ` is true, and ` ph ` implies ` ps ` , then ` ps ` must also be
+       true".  This rule is sometimes called "detachment", since it detaches
+       the minor premise from the major premise.  "Modus ponens" is short for
+       "modus ponendo ponens", a Latin phrase that means "the mode that by
+       affirming affirms" - remark in [Sanford] p. 39.  This rule is similar to
+       the rule of modus tollens ~ mto .
+
+       Note:  In some web page displays such as the Statement List, the
+       symbols " ` & ` " and " ` => ` " informally indicate the relationship
+       between the hypotheses and the assertion (conclusion), abbreviating the
+       English words "and" and "implies".  They are not part of the formal
+       language.  (Contributed by NM, 30-Sep-1992.)"
+47 ax-mp $a |- ps $.
+Its mandatory hypotheses in RPN order are:
+  wph $f wff ph $.
+  wps $f wff ps $.
+  min $e |- ph $.
+  maj $e |- ( ph -> ps ) $.
+The statement and its hypotheses require the variables:  ps ph
+The variables it contains are:  ps ph
+MM> 
+```
+
+Lo interesante está al final. Vemos que dice que tiene 4 hipótesis obligatorias, en notación polaca. Es decir, que para llamar a ax-mp hay que introducirlas en ese orden: wph wps min maj... Y por tanto al ejecutarse `ax-mp` se obteienen en el orden inverso
+
+Efectivamente yo estaba suponiendo que tenían sólo 2 hypótesis, min y maj, pero NO, tienen 4. Entiendo que wph y wps son para leer de la pila las wff que están bien construidas. Min y maj son las mismas pero con el símbolo |- delante...
+
+Voy a repetir la prueba de **mp2**, a ver si ahora hemos avanzado algo
+
+Primero sacamos la prueba en version humana: ``
+
+```bash
+MM> show proof mp2 /lemmon /all
+ 1 wps           $f wff ps
+ 2 wch           $f wff ch
+ 3 mp2.2         $e |- ps
+ 4 wph           $f wff ph
+ 5 wps           $f wff ps
+ 6 wch           $f wff ch
+ 7 5,6 wi        $a wff ( ps -> ch )
+ 8 mp2.1         $e |- ph
+ 9 mp2.3         $e |- ( ph -> ( ps -> ch ) )
+10 4,7,8,9 ax-mp  $a |- ( ps -> ch )
+11 1,2,3,10 ax-mp  $a |- ch
+MM>
+```
+
+Pedimos más información sobre mp2
+
+```bash
+MM> show statement mp2 /full
+Statement 56 is located on line 716 of the file "set.mm".  Its statement number
+for HTML pages is 9.
+"A double modus ponens inference.  (Contributed by NM, 5-Apr-1994.)"
+56 mp2 $p |- ch $= ... $.
+Its mandatory hypotheses in RPN order are:
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  mp2.1 $e |- ph $.
+  mp2.2 $e |- ps $.
+  mp2.3 $e |- ( ph -> ( ps -> ch ) ) $.
+Its optional hypotheses are:  wth wta wet wze wsi wrh wmu wla wka
+The statement and its hypotheses require the variables:  ch ph ps
+These additional variables are allowed in its proof:  th ta et ze si rh mu la
+      ka
+The variables it contains are:  ch ph ps
+MM>
+```
+
+Nos fijamos que tiene **6 hipótesis obligatorias**... es decir, que para usar mp2 espera recibir 6 cosas en la pila
+
+La prueba en la base de datos es:  (Decodificada):
+
+```base
+mp2 $p |- ch $=
+      wps wch mp2.2 wph wps wch wi mp2.1 mp2.3 ax-mp ax-mp $.
+```
+
+Así que vamos al lío... Para estar seguros, voy a visualizar cada una de las fórmulas indicadas (con `show statement <label> /full`)
+En total hay 11 pasos, que coinciden con los mismos pasos mostrados con el comando `show proof mp2 /lemmon /all`
+
+1. wps 
+
+Pedimos información
+
+```bash
+MM> show statement wps /full
+Statement 22 is located on line 409 of the file "set.mm".
+"Let variable ` ps ` be a wff."
+22 wps $f wff ps $.
+MM>
+```
+
+No lee nada de la pila
+
+```
+--| wff 𝜓
+  |-------
+```
+
+2. wch
+
+```
+--| wff 𝜒
+  | wff 𝜓
+  |-------
+```
+ 
+3. mp2.2 
+
+```
+| ⊢ 𝜓
+| wff 𝜒
+| wff 𝜓
+|-------
+```
+
+4. wph 
+
+```
+| wff 𝜑
+| ⊢ 𝜓
+| wff 𝜒
+| wff 𝜓
+|-------
+```
+5. wps
+
+```
+| wff 𝜓
+| wff 𝜑
+| ⊢ 𝜓
+| wff 𝜒
+| wff 𝜓
+|-------
+```
+
+6. wch
+
+```
+(6)| wff 𝜒
+(5)| wff 𝜓
+(4)| wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+
+7. wi
+
+```
+MM> show statement wi /full
+Statement 43 is located on line 603 of the file "set.mm".  Its statement number
+for HTML pages is 4.
+[...]
+43 wi $a wff ( ph -> ps ) $.
+Its mandatory hypotheses in RPN order are:
+  wph $f wff ph $.
+  wps $f wff ps $.
+The statement and its hypotheses require the variables:  ph ps
+The variables it contains are:  ph ps
+MM> 
+```
+Tiene **2 hipótesis obligatorias**, que están en la pila. Primero se ha introducido wph y luego wps
+
+```
+(6)| wff 𝜒 (wps)
+(5)| wff 𝜓 (wph)
+(4)| wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+
+Ahora aplicamos wi:
+
+```
+(7)| wff (𝜓 → 𝜒)
+(4)| wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+
+8. mp2.1
+
+```
+(8)| ⊢ 𝜑 
+(7)| wff (𝜓 → 𝜒)
+(4)| wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+
+9. mp2.3
+
+```
+(9)| ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+(8)| ⊢ 𝜑 
+(7)| wff (𝜓 → 𝜒)
+(4)| wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+
+10. ax-mp
+
+Según la definición de ax-mp, los parametros que se introducen en la pila son:
+
+wph wps min maj 
+
+```
+(9)| (maj) ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+(8)| (min) ⊢ 𝜑 
+(7)| (wps) wff (𝜓 → 𝜒)
+(4)| (wph) wff 𝜑
+(3)| ⊢ 𝜓
+(2)| wff 𝜒
+(1)| wff 𝜓
+   |-------
+```
+Saca de la pila las 4 hipótesis superiores y deja la conclusión
+
+```
+(10)| ⊢ ( 𝜓 → 𝜒 )
+(3) | ⊢ 𝜓
+(2) | wff 𝜒
+(1) | wff 𝜓
+    |-------
+```
+
+11. ax-mp
+
+ax-mp espera recibir 4 parametros de la pila. Lo nombramos
+
+```
+(10)| (maj) ⊢ ( 𝜓 → 𝜒 )
+(3) | (min) ⊢ 𝜓
+(2) | (wps) wff 𝜒
+(1) | (wph) wff 𝜓
+    |-------
+```
+
+Y ahora aplicamos ax-mp
+
+```
+(11)| ⊢ 𝜒
+    |-------
+```
+
+En la pila ahora sólo queda 1 elemento, que es igual a lo que decía el teorema mp2... ¡Ahora si!
+Hemos llegado a la conclusión ⊢ 𝜒 utilizando sólo las reglas definidas en nuestro sistema... de manera mecánica. Ya entiendo perfectametne cómo funciona. Todavía me falta por aplicar los axiomas directamente, que no lo tengo claro...
+
+

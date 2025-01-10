@@ -1792,4 +1792,61 @@ Y ahora aplicamos ax-mp
 En la pila ahora sólo queda 1 elemento, que es igual a lo que decía el teorema mp2... ¡Ahora si!
 Hemos llegado a la conclusión ⊢ 𝜒 utilizando sólo las reglas definidas en nuestro sistema... de manera mecánica. Ya entiendo perfectametne cómo funciona. Todavía me falta por aplicar los axiomas directamente, que no lo tengo claro...
 
+## 2025-01-10
+
+El archivo `set.mm` con todos los teoremas es muy muy grande (46MB). He creado una versión más corta: `obijuan.mm`, que voy procesando poco a poco, y donde iré dejando sólo lo esencial, perfectamente documentado. En este repositorio NO estoy guardando set.mm, pero sí obijuan.mm. También he guardado el ejecutable para Linux: `metamath`. Esto facilitará las pruebas en un futuro... sin tener que compilarlo
+
+Cargamos la base de datos
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic/Metamath$ ./metamath 
+Metamath - Version 0.199.pre 29-Jan-2022      Type HELP for help, EXIT to exit.
+MM> read obijuan.mm
+Reading source file "obijuan.mm"... 55099 bytes
+55099 bytes were read into the source buffer.
+The source has 556 statements; 6 are $a and 148 are $p.
+No errors were found.  However, proofs were not checked.  Type VERIFY PROOF *
+if you want to check them.
+MM> verify proof *
+0 10%  20%  30%  40%  50%  60%  70%  80%  90% 100%
+..................................................
+All proofs in the database were verified in 0.00 s.
+```
+
+Examinamos la deducción **mp2** (inferencia)
+
+```bash
+MM> show statement mp2 /full
+Statement 23 is located on line 70 of the file "obijuan.mm".  Its statement
+number for HTML pages is 7.
+?Warning: Statement "mp2" has no comment
+23 mp2 $p |- ch $= ... $.
+Its mandatory hypotheses in RPN order are:
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  mp2.1 $e |- ph $.
+  mp2.2 $e |- ps $.
+  mp2.3 $e |- ( ph -> ( ps -> ch ) ) $.
+Its optional hypotheses are:  wth wta wet
+The statement and its hypotheses require the variables:  ch ph ps
+These additional variables are allowed in its proof:  th ta et
+The variables it contains are:  ch ph ps
+MM> show proof mp2 /all /lemmon
+ 1 wps           $f wff ps
+ 2 wch           $f wff ch
+ 3 mp2.2         $e |- ps
+ 4 wph           $f wff ph
+ 5 wps           $f wff ps
+ 6 wch           $f wff ch
+ 7 5,6 wi        $a wff ( ps -> ch )
+ 8 mp2.1         $e |- ph
+ 9 mp2.3         $e |- ( ph -> ( ps -> ch ) )
+10 4,7,8,9 ax-mp  $a |- ( ps -> ch )
+11 1,2,3,10 ax-mp  $a |- ch
+MM> 
+```
+
+
+
 

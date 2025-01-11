@@ -1847,6 +1847,20 @@ MM> show proof mp2 /all /lemmon
 MM> 
 ```
 
+## 2025-01-11
 
+En obijuan.mm he metido como símbolos terminales p, q y r, que representan proposiciones concretas. No se usan en las demostraciones pero me sirve para crear ejemplos aplicados, y entenderlo todo mejor
 
+He creado el axioma: |- ( p -> q ), y la deducción |- p => |- q. Esta deducción (teorema) la he llamado th-obi1
 
+Esta es su demostración:
+
+```
+MM> show proof th-obi1 /all /lemmon
+1 wpp            $a wff p
+2 wpq            $a wff q
+3 th-obi1.1      $e |- p
+4 ax-obi1        $a |- ( p -> q )
+5 1,2,3,4 ax-mp  $a |- q
+MM>
+```

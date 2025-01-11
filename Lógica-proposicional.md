@@ -29,7 +29,7 @@ En **Lógica** tratamos sobre **Proposiciones**. Las proposiciones las represent
 Para trabajar en lógica necesitamos crear nuestro propio lenguaje. Con él expresamos ideas genéricas sobre proposiciones.  
 Vamos a empezar por lo más básico. Para formar los enunciados en nuestro lenguaje necesitamos primero un **alfabeto**. Empezaremos utilizando uno muy básico
 
-* Alfabeto: {p, q,  ¬}
+* **Alfabeto**: {p, q,  ¬}
 
 🚧️ TODO 🚧️  
 

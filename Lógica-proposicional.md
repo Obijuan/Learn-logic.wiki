@@ -20,6 +20,9 @@ Estos son ejemplos de **Proposiciones**:
 * "*Un bit vale 3*"
 * "*Los objetos en el aire caen*"
 
+Da igual si es fácil o no determinar la verdad o falsedad de una proposición. Lo importante es que se pueda afirmar que es verdad o que es falso
+
+En **Lógica** tratamos sobre **Proposiciones**. Las proposiciones las representamos de forma genérica con las **variables proposicionales**, que las representamos mediante letras como *p* ó *q*
 
 🚧️ TODO 🚧️  
 

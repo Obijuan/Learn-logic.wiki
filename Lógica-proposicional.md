@@ -6,6 +6,15 @@ Dentro de los enunciados hay un grupo especial que se llaman **Proposiciones**. 
 
 Estos son ejemplos de enunciados que **NO son proposiciones**:
 
+* "*¡Fuera de mi casa!*". Estás exclamando para que alguien se vaya de tu casa, pero el enunciado en sí no podemos decir si es verdadero o falso
+* "*¿Qué hora es?*"
+* "*Cierra el libro y ven*"
+* "*¿Dos más dos es cuatro?*"
+* "*Este enunciado es falso*". Este enunciado sí parece una proposición, pero en realidad **NO** lo es porque es cierto y verdadero a la vez. Es una contradicción. Como no se puede asegurar que sea verdadero ni falso, NO es una proposición
+
+Estos son ejemplos de **Proposiciones**:
+
+
 🚧️ TODO 🚧️  
 
 # Bibliografía

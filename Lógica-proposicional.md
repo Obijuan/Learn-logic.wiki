@@ -14,6 +14,12 @@ Estos son ejemplos de enunciados que **NO son proposiciones**:
 
 Estos son ejemplos de **Proposiciones**:
 
+* "*Pepe es alto*". No sabemos si en verdad que Pepe es alto o bajo, pero sí se puede decir si el enunciado es verdadero o falso. En algunas circunstancias puede ser verdadero. En otras falso. Pero está claro que se le puede asignar uno de estos dos valores
+* "*Print es una instrucción del lenguaje Basic*"
+* "*Un Byte son 3 bits*" 
+* "*Un bit vale 3*"
+* "*Los objetos en el aire caen*"
+
 
 🚧️ TODO 🚧️  
 

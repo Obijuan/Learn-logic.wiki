@@ -24,6 +24,13 @@ Da igual si es fácil o no determinar la verdad o falsedad de una proposición. 
 
 En **Lógica** tratamos sobre **Proposiciones**. Las proposiciones las representamos de forma genérica con las **variables proposicionales**, que las representamos mediante letras como *p* ó *q*
 
+# LENGUAJES
+
+Para trabajar en lógica necesitamos crear nuestro propio lenguaje. Con él expresamos ideas genéricas sobre proposiciones.  
+Vamos a empezar por lo más básico. Para formar los enunciados en nuestro lenguaje necesitamos primero un **alfabeto**. Empezaremos utilizando uno muy básico
+
+* Alfabeto: {p, q,  ¬}
+
 🚧️ TODO 🚧️  
 
 # Bibliografía

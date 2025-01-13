@@ -2091,3 +2091,35 @@ Ahora que ya tengo implementado el axioma [ax-mp](https://us.metamath.org/mpeuni
 ⊢ 𝜒
 ```
 
+Recordamos algunas cosas. Estas son las hipótesis obligatorias (6)
+
+```bash
+MM> show statement mp2 /full
+[...]
+Its mandatory hypotheses in RPN order are:
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  mp2.1 $e |- ph $.
+  mp2.2 $e |- ps $.
+  mp2.3 $e |- ( ph -> ( ps -> ch ) ) $.
+```
+
+Por tanto, nuestra función mp2 tiene que tener 6 parámetros `mp2(wph, wps, wch, mp2_1, mp2_2, mp2_3)`
+
+Estos son todos los pasos de la demostración:
+
+```bash
+MM> show proof mp2 /all /lemmon
+ 1 wps           $f wff ps
+ 2 wch           $f wff ch
+ 3 mp2.2         $e |- ps
+ 4 wph           $f wff ph
+ 5 wps           $f wff ps
+ 6 wch           $f wff ch
+ 7 5,6 wi        $a wff ( ps -> ch )
+ 8 mp2.1         $e |- ph
+ 9 mp2.3         $e |- ( ph -> ( ps -> ch ) )
+10 4,7,8,9 ax-mp  $a |- ( ps -> ch )
+11 1,2,3,10 ax-mp  $a |- ch
+```

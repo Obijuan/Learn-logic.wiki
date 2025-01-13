@@ -1973,4 +1973,32 @@ obijuan@JANEL:~/Develop/Learn-logic$ /bin/python3 /home/obijuan/Develop/Learn-lo
 
 Lo estoy ejecutando directamente desde vscode, pinchando en la flechita para ejecutar el código python
 
+OK. Ya tengo la función hecha para convertir una fórmula en un teorema. A nivel sintáctico lo único que se hace es añadir el símbolo ⊢ a una wff, comprobando que efectivamente es una wff, y eliminando por tanto el "wff" inicial
+
+Ahora ya se pueden crear teoremas fácilmente simplemente llamando a la función theorem() y pasándole una wff:
+
+```python
+#-- Crear teorema ⊢ ( 𝜑 )
+w6 = theorem(wff1)
+debug_wff(w6)
+
+#-- Crear teorema ⊢ ( 𝜑 → 𝜓 )
+w7 = theorem(w3)
+debug_wff(w7)
+```
+
+Esta es la nueva salida del programa:
+
+```python
+------- Main---------
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• wff ( 𝜑 → 𝜓 )
+• wff ( 𝜑 → ( 𝜑 → 𝜓 ) )
+• wff ( p → q )
+• ⊢ 𝜑
+• ⊢ ( 𝜑 → 𝜓 )
+```
+
 

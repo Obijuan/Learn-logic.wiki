@@ -2001,4 +2001,82 @@ Esta es la nueva salida del programa:
 • ⊢ ( 𝜑 → 𝜓 )
 ```
 
+Ya tengo añadida la regla de inferencia ax-mp!! (Modus ponens) Funciona que te cagas!
 
+Este es el fragmento para hacer las pruebas de ax-mp:
+
+```python
+#----------- Prueba de ax-mp
+print("--- MODUS PONENS ----")
+
+#---- PRUEBA 1
+#-- Premisas
+wph = wφ()
+wps = wψ()
+min = theorem(wph)
+maj = theorem( wi(wph,wps) )
+
+#-- Conclusión
+ax_mp(wph, wps, min, maj, debug=True)
+print()
+
+#----- PRUEBA 2
+wph = w𝜓()
+wps = w𝜒()
+min = theorem(wph)
+maj = theorem( wi ( wph, wps) ) 
+ax_mp(wph, wps, min, maj, debug=True)
+print()
+
+#------ PRUEBA 3
+wph = wφ()
+wps = wi( w𝜓(), w𝜒())
+min = theorem(wph)
+maj = theorem( wi ( wph, wps) ) 
+ax_mp(wph, wps, min, maj, debug=True)
+print()
+
+#----- PRUEBA 4
+wph = wi (wφ(), w𝜒())
+wps = wi( w𝜓(), wφ())
+min = theorem(wph)
+maj = theorem( wi ( wph, wps) ) 
+ax_mp(wph, wps, min, maj, debug=True)
+print()
+```
+
+Y este es el resultado:
+
+```python
+------- Main---------
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• wff ( 𝜑 → 𝜓 )
+• wff ( 𝜑 → ( 𝜑 → 𝜓 ) )
+• wff ( p → q )
+• ⊢ 𝜑
+• ⊢ ( 𝜑 → 𝜓 )
+
+--- MODUS PONENS ----
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ 𝜓
+
+⊢ 𝜓
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ 𝜒
+
+⊢ 𝜑
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → 𝜒 )
+
+⊢ ( 𝜑 → 𝜒 )
+⊢ ( ( 𝜑 → 𝜒 ) → ( 𝜓 → 𝜑 ) )
+───────────────────────────
+⊢ ( 𝜓 → 𝜑 )
+
+```

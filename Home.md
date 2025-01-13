@@ -2123,3 +2123,154 @@ MM> show proof mp2 /all /lemmon
 10 4,7,8,9 ax-mp  $a |- ( ps -> ch )
 11 1,2,3,10 ax-mp  $a |- ch
 ```
+
+Ya tengo implementado el teorema mp()! Al invocarla con los parámetros correctos genera como salida el teorema conclusión!
+Lo interesante es que lo he implementado exactamente igual que la demostración de metamath. Por supuesto se puede simplificar, pero en esta primera pasada la implementamos igual. Este es el fragmento de la deducción del teorema:
+
+```python
+    print("DEMOSTRACION:")
+    step_1 = wps
+    step_2 = wch
+    step_3 = mp2_2
+    step_4 = wph
+    step_5 = wps
+    step_6 = wch
+    step_7 = wi (step_5, step_6) #  wff (𝜓 → 𝜒)
+    step_8 = mp2_1
+    step_9 = mp2_3
+    step_10 = ax_mp(step_4, step_7, step_8, step_9, debug=True)
+    print()
+    step_11 = ax_mp(step_1, step_2, step_3, step_10, debug=True)
+    print()
+
+    conclusion = step_11
+    print("CONCLUSION: ")
+    print(conclusion)
+
+    print()
+    return conclusion
+```
+
+He usado los mismos nombre que en la prueba original. Tiene en total 11 paso.
+
+Este es el código que se invoca para realizar la demostración:
+
+```python
+#------------- MP2
+print("--- TEOREMA: MP2 ----")
+
+wph = wφ()
+wps = w𝜓()
+wch = w𝜒()
+mp2_1 = theorem(wph)  #-- ⊢ 𝜑 
+mp2_2 = theorem(wps)  #-- ⊢ 𝜓
+mp2_3 = theorem(wi(wph, wi(wps, wch))) #-- ⊢ (𝜑 → (𝜓 → 𝜒))
+mp2(wph, wps, wch, mp2_1, mp2_2, mp2_3)
+```
+
+Esto es lo que aparece en la consola:
+
+
+```bash
+--- TEOREMA: MP2 ----
+HIPOTESIS:
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• ⊢ 𝜑
+• ⊢ 𝜓
+• ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+DEMOSTRACION:
+⊢ 𝜑
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → 𝜒 )
+
+⊢ 𝜓
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ 𝜒
+
+CONCLUSION: 
+⊢ 𝜒
+```
+
+FUNCIONA! Estoy flipando mucho... y es muy muy fácil!
+Voy a simplificar la demo, porque no hacen falta tantos pasos
+
+Esta es la nueva demostración. Sólo se necesitan 2 pasos (correspondientes a los 2 modus ponens)
+
+```python
+print("DEMOSTRACION:")
+    step_1  = ax_mp(wph,            # • wff 𝜑
+                    wi(wps, wch),   # • wff ( 𝜓 → 𝜒 )
+                    mp2_1,          # ⊢ 𝜑
+                    mp2_3,          # ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+                    debug=True)  
+                        # Conclusion: ⊢ ( 𝜓 → 𝜒 )
+
+    step_2 = ax_mp(wps,             # • wff 𝜓
+                   wch,             # • wff 𝜒
+                   mp2_2,           # ⊢ 𝜓
+                   step_1,          # ⊢ ( 𝜓 → 𝜒 )
+                   debug=True)
+                       # Conclusion: ⊢ 𝜒
+    print("q.e.d")
+    print()
+
+    conclusion = step_2
+    print("══════════")
+    print("RESUMEN: ")
+    print(f"{mp2_1}")
+    print(f"{mp2_2}")
+    print(f"{mp2_3}")
+    print(f"{"─"*len(mp2_3)}") #-- Dibujar linea
+    print(conclusion)
+    print()
+
+    return conclusion
+```
+
+Este es el resultado:
+
+```python
+--- TEOREMA: MP2 ----
+HIPOTESIS:
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• mp2.1: ⊢ 𝜑
+• mp2.2: ⊢ 𝜓
+• mp2.3: ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+DEMOSTRACION:
+══════════
+🟢️ ax-mp: 
+• wff 𝜑
+• wff ( 𝜓 → 𝜒 )
+⊢ 𝜑
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → 𝜒 )
+
+══════════
+🟢️ ax-mp: 
+• wff 𝜓
+• wff 𝜒
+⊢ 𝜓
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ 𝜒
+
+q.e.d
+
+══════════
+RESUMEN: 
+⊢ 𝜑
+⊢ 𝜓
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ 𝜒
+```
+

@@ -1897,4 +1897,80 @@ def w𝜑() -> str:
     return w
 ```
 
+Esta es la función para construir la implicación
+
+```python
+def wi(wa : str, wc : str) -> str:
+    """Si wa y wc son fórmulas bien formadas (wff), """
+    """entonces (wa → wc) es una fórmula bien formada (wff)"""
+
+    #-- Obtener la fórmula antecedente
+    𝜑 = assert_wff(wa)
+    
+    #-- Obtener la fórmula consecuente
+    𝜓 = assert_wff(wc)
+
+    #-- Crear la cadena wff
+    w = f"wff ( {𝜑} → {𝜓} )"
+    
+    return w
+```
+
+Para el antecedente y el consecuente lo que hace es obtener primero las fórmulas (a las que les quita el wff inicial) y generar como salida la fórmula de implicación correcta. Al obtener las fórmulas se detectan errores si no comienzan por "wff "
+
+Así es como lo probamos:
+
+```pprint("------- Main---------")
+wff1 = wφ()
+wff2 = wψ()
+wff3 = wχ()
+debug_wff(wff1)
+debug_wff(wff2)
+debug_wff(wff3)
+
+#-- Crear wff ( 𝜑 → 𝜓 )
+w3 = wi(wff1, wff2)
+debug_wff( w3 )
+
+#-- Crear wff ( 𝜑 → ( 𝜑 → 𝜓 ) )
+w4 = wi(wff1, w3)
+debug_wff(w4)
+
+#-- Crear wff ( p → q )
+w5 = wi(wp(), wq())
+debug_wff(w5)
+
+print()
+```
+
+Este es el resultado al ejecutar el programa completo (que tiene test unitarios y más cosas...)
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic$ /bin/python3 /home/obijuan/Develop/Learn-logic/Log/2025-01-13/metamath.py
+-------Test unitarios-------
+-- Variables proposicionales: 
+✅️ wp. Test 1
+✅️ wq. Test 1
+✅️ wr. Test 1
+-- Variables de fórmulas: 
+✅️ w𝜑. Test 1
+✅️ w𝜓. Test 1
+✅️ w𝜒. Test 1
+-- Implicación: 
+✅️ wi. Test 1
+✅️ wi. Test 2
+✅️ wi. Test 2
+✅️ wi. Test 3
+
+------- Main---------
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• wff ( 𝜑 → 𝜓 )
+• wff ( 𝜑 → ( 𝜑 → 𝜓 ) )
+• wff ( p → q )
+```
+
+Lo estoy ejecutando directamente desde vscode, pinchando en la flechita para ejecutar el código python
+
 

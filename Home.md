@@ -2080,3 +2080,14 @@ Y este es el resultado:
 ⊢ ( 𝜓 → 𝜑 )
 
 ```
+
+Ahora que ya tengo implementado el axioma [ax-mp](https://us.metamath.org/mpeuni/ax-mp.html), puedo empezar a construir la demostración de la deducción [mp2](https://us.metamath.org/mpeuni/mp2.html):  
+
+```
+⊢ 𝜑
+⊢ 𝜓
+⊢ (𝜑 → (𝜓 → 𝜒))
+───────────────
+⊢ 𝜒
+```
+

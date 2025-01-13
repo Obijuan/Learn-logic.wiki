@@ -1864,3 +1864,37 @@ MM> show proof th-obi1 /all /lemmon
 5 1,2,3,4 ax-mp  $a |- q
 MM>
 ```
+
+## 2025-01-13
+
+Se me ha ocurrido que para entender bien las demostraciones de metamath puedo intentar una implementación en python. Cuando lo tengo implementado y lo entienda bien, lo puedo pasar a forth... La idea es hacerlo lo más parecido a metamath, pero con python. Tal vez, en fez de usar la pila, use parámetros... lo tengo que ir viendo sobre la marcha. Voy a hacer experimentos en el log, y cuando lo tenga más claro, lo meteré como una página propia en la wiki
+
+Ya tengo una primera versión, que genera las proposiciones p,q y r, las variables de fórmulas: 𝜑, 𝜓, 𝜒 y la implicación
+
+Estoy trabajando únicamente con cadenas. Así por ejemplo, esta es la función equivalente a wph:
+
+```python
+def wp() -> str:
+    """La proposición p es una fórmula bien formada (wff)"""
+
+    #-- Crear la cadena wff
+    w = f"wff p"
+
+    #-- Retornar la cadena wff
+    return w
+```
+
+Esta es la misma, pero trabajando con la variable de fórmulas 𝜑
+
+```python
+def w𝜑() -> str:
+    """La variable 𝜑 es una fórmula bien formada (wff)"""
+
+    #-- Crear la cadena wff
+    w = f"wff 𝜑"
+
+    #-- Retornar la cadena wff
+    return w
+```
+
+

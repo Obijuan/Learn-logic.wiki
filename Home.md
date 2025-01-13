@@ -2305,3 +2305,59 @@ https://us.metamath.org/mpeuni/mp2b.html
 8 mp2b.3         # ⊢ ( 𝜓 → 𝜒 )
 9 1,2,7,8 ax-mp  # ⊢ 𝜒
 ```
+
+Listo!:
+
+```bash
+--- TEOREMA: MP2B ----
+HIPOTESIS:
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+• mpb2.1: ⊢ 𝜑
+• mpb2.2: ⊢ ( 𝜑 → 𝜓 )
+• mpb2.3: ⊢ ( 𝜓 → 𝜒 )
+
+DEMOSTRACION:
+📜️ Paso 1:
+══════════
+🟢️ ax-mp: 
+• wff 𝜑
+• wff 𝜓
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ 𝜓
+
+📜️ Paso 2:
+══════════
+🟢️ ax-mp: 
+• wff 𝜓
+• wff 𝜒
+⊢ 𝜓
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ 𝜒
+
+q.e.d
+
+══════════
+RESUMEN: 
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ 𝜒
+```
+🚧️ TODO 🚧️
+Teoremas a implementar:
+
+* [a1i](https://us.metamath.org/mpeuni/a1i.html)  
+* [a2i](https://us.metamath.org/mpeuni/a2i.html)  
+* [mpd](https://us.metamath.org/mpeuni/mpd.html)  
+* [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
+* [syl](https://us.metamath.org/mpeuni/syl.html)  
+* [mpi](https://us.metamath.org/mpeuni/mpi.html)  
+* [ax-1](https://us.metamath.org/mpeuni/ax-1.html)  
+* [id](https://us.metamath.org/mpeuni/id.html)  
+* [idALT](https://us.metamath.org/mpeuni/idALT.html)  

@@ -2245,6 +2245,7 @@ HIPOTESIS:
 • mp2.3: ⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
 
 DEMOSTRACION:
+📜️ Paso 1:
 ══════════
 🟢️ ax-mp: 
 • wff 𝜑
@@ -2254,6 +2255,7 @@ DEMOSTRACION:
 ───────────────────
 ⊢ ( 𝜓 → 𝜒 )
 
+📜️ Paso 1:
 ══════════
 🟢️ ax-mp: 
 • wff 𝜓

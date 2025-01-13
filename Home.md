@@ -2276,3 +2276,32 @@ RESUMEN:
 ⊢ 𝜒
 ```
 
+### Teorema mp2b
+
+https://us.metamath.org/mpeuni/mp2b.html
+
+* Hipótesis obligatorias: `show statement /full`
+
+```
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────────
+⊢ 𝜒    
+```
+* Demostración: `show proof mp2b /all /lemmon`
+
+```
+1 wps            # • wff 𝜓
+2 wch            # • wff 𝜒
+3 wph            # • wff 𝜑
+4 wps            # • wff 𝜓
+5 mp2b.1         # ⊢ 𝜑
+6 mp2b.2         # ⊢ ( 𝜑 → 𝜓 )
+7 3,4,5,6 ax-mp  # ⊢ 𝜓
+8 mp2b.3         # ⊢ ( 𝜓 → 𝜒 )
+9 1,2,7,8 ax-mp  # ⊢ 𝜒
+```

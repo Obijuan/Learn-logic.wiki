@@ -2422,6 +2422,14 @@ Ya está implementado el teorema a1i
 
 * [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  
 
+* Hipótesis: `show statement ax-2 /full`
+
+```bash
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+```
+
 
 ## TODO
 🚧️ TODO 🚧️  

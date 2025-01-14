@@ -2373,17 +2373,24 @@ RESUMEN:
 9 1,4,5,8 ax-mp  $a |- ( ps -> ph )
 ```
 
+Para implementar este teorema necesitamos primero el axioma [ax-1](https://us.metamath.org/mpeuni/ax-1.html)  
+
+* Hipotesis: `show statement ax-1 /full`
+
+```
+  wph $f wff ph $.
+  wps $f wff ps $.
+```
+
 ## TODO
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
-* [a1i](https://us.metamath.org/mpeuni/a1i.html)  
 * [a2i](https://us.metamath.org/mpeuni/a2i.html)  
 * [mpd](https://us.metamath.org/mpeuni/mpd.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
-* [ax-1](https://us.metamath.org/mpeuni/ax-1.html)  
 * [id](https://us.metamath.org/mpeuni/id.html)  
 * [idALT](https://us.metamath.org/mpeuni/idALT.html)  
 * [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  

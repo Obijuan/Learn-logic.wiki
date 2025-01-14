@@ -2441,11 +2441,16 @@ Ya está implementado:
 ⊢ ( ( 𝜑 → ( 𝜓 → 𝜒 ) ) → ( ( 𝜑 → 𝜓 ) → ( 𝜑 → 𝜒 ) ) )
 ```
 
+### a2i
+
+* [a2i](https://us.metamath.org/mpeuni/a2i.html)  
+
+
+
 ## TODO
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
-* [a2i](https://us.metamath.org/mpeuni/a2i.html)  
 * [mpd](https://us.metamath.org/mpeuni/mpd.html)  
 * [id](https://us.metamath.org/mpeuni/id.html)  
 * [idALT](https://us.metamath.org/mpeuni/idALT.html)  
@@ -2460,3 +2465,4 @@ Teoremas a implementar:
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  
 * [notnot](https://us.metamath.org/mpeuni/notnot.html)  
 * [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
+

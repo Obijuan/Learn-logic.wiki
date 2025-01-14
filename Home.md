@@ -2424,14 +2424,14 @@ Ya está implementado el teorema a1i
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
+* [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  
 * [a2i](https://us.metamath.org/mpeuni/a2i.html)  
 * [mpd](https://us.metamath.org/mpeuni/mpd.html)  
+* [id](https://us.metamath.org/mpeuni/id.html)  
+* [idALT](https://us.metamath.org/mpeuni/idALT.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
-* [id](https://us.metamath.org/mpeuni/id.html)  
-* [idALT](https://us.metamath.org/mpeuni/idALT.html)  
-* [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  
 * [a2d](https://us.metamath.org/mpeuni/a2d.html)  
 * [com12](https://us.metamath.org/mpeuni/com12.html)  
 * [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  

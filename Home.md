@@ -2429,7 +2429,17 @@ Ya está implementado el teorema a1i
   wps $f wff ps $.
   wch $f wff ch $.
 ```
+Ya está implementado:
 
+```bash
+══════════
+🟢️ ax-2: 
+• wff 𝜑
+• wff 𝜓
+• wff 𝜒
+───────────────────────────────────────────────────
+⊢ ( ( 𝜑 → ( 𝜓 → 𝜒 ) ) → ( ( 𝜑 → 𝜓 ) → ( 𝜑 → 𝜒 ) ) )
+```
 
 ## TODO
 🚧️ TODO 🚧️  

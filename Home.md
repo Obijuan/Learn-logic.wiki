@@ -2445,7 +2445,37 @@ Ya está implementado:
 
 * [a2i](https://us.metamath.org/mpeuni/a2i.html)  
 
+* Hipotesis: `show statement a2i /full`
 
+```bash
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  a2i.1 $e |- ( ph -> ( ps -> ch ) ) $.
+```
+
+* Demostración: `show proof a2i /all /lemmon`
+``` 
+ 1 wph           $f wff ph
+ 2 wps           $f wff ps
+ 3 wch           $f wff ch
+ 4 2,3 wi        $a wff ( ps -> ch )
+ 5 1,4 wi        $a wff ( ph -> ( ps -> ch ) )
+ 6 wph           $f wff ph
+ 7 wps           $f wff ps
+ 8 6,7 wi        $a wff ( ph -> ps )
+ 9 wph           $f wff ph
+10 wch           $f wff ch
+11 9,10 wi       $a wff ( ph -> ch )
+12 8,11 wi       $a wff ( ( ph -> ps ) -> ( ph -> ch ) )
+13 a2i.1         $e |- ( ph -> ( ps -> ch ) )
+14 wph           $f wff ph
+15 wps           $f wff ps
+16 wch           $f wff ch
+17 14,15,16 ax-2  $a |- ( ( ph -> ( ps -> ch ) ) -> ( ( ph -> ps ) -> ( ph ->
+                                                                       ch ) ) )
+18 5,12,13,17 ax-mp  $a |- ( ( ph -> ps ) -> ( ph -> ch ) )
+```
 
 ## TODO
 🚧️ TODO 🚧️  

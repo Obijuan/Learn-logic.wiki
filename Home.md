@@ -2503,11 +2503,41 @@ Esta es la demostración:
 ⊢ ( ( 𝜑 → 𝜓 ) → ( 𝜑 → 𝜒 ) )
 ```
 
+### mpd
+
+Este teorema es muy interesante porque es el primero que depende de otro teorema para su demostración (y no sólo los axiomas). Vamos a ver cómo se gestiona estoy con metamat en python
+
+* **Link**: [mpd](https://us.metamath.org/mpeuni/mpd.html)
+* Hipotesis: `show statement mpd /full`
+```
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  mpd.1 $e |- ( ph -> ps ) $.
+  mpd.2 $e |- ( ph -> ( ps -> ch ) ) $.
+```
+* Demostración: `show proof mpd /all /lemmon`
+```
+ 1 wph           $f wff ph
+ 2 wps           $f wff ps
+ 3 1,2 wi        $a wff ( ph -> ps )
+ 4 wph           $f wff ph
+ 5 wch           $f wff ch
+ 6 4,5 wi        $a wff ( ph -> ch )
+ 7 mpd.1         $e |- ( ph -> ps )
+ 8 wph           $f wff ph
+ 9 wps           $f wff ps
+10 wch           $f wff ch
+11 mpd.2         $e |- ( ph -> ( ps -> ch ) )
+12 8,9,10,11 a2i  $p |- ( ( ph -> ps ) -> ( ph -> ch ) )
+13 3,6,7,12 ax-mp  $a |- ( ph -> ch )
+```
+
 ## TODO
+
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
-* [mpd](https://us.metamath.org/mpeuni/mpd.html)  
 * [id](https://us.metamath.org/mpeuni/id.html)  
 * [idALT](https://us.metamath.org/mpeuni/idALT.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  

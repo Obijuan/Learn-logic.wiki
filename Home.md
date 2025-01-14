@@ -2369,4 +2369,4 @@ Teoremas a implementar:
 * [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  
 * [notnot](https://us.metamath.org/mpeuni/notnot.html)  
-* [bijust0](https://us.metamath.org/mpeuni/bijust0.html)  
+* [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    

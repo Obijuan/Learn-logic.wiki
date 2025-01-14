@@ -2418,13 +2418,15 @@ Ya está implementado el teorema a1i
 ⊢ ( 𝜓 → 𝜑 )
 ```
 
+### ax-2
+
+* [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  
 
 
 ## TODO
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
-* [ax-2](https://us.metamath.org/mpeuni/ax-2.html)  
 * [a2i](https://us.metamath.org/mpeuni/a2i.html)  
 * [mpd](https://us.metamath.org/mpeuni/mpd.html)  
 * [id](https://us.metamath.org/mpeuni/id.html)  

@@ -2349,7 +2349,7 @@ RESUMEN:
 ───────────
 ⊢ 𝜒
 ```
-🚧️ TODO 🚧️
+🚧️ TODO 🚧️  
 Teoremas a implementar:
 
 * [a1i](https://us.metamath.org/mpeuni/a1i.html)  

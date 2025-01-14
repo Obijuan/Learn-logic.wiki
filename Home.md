@@ -2349,6 +2349,31 @@ RESUMEN:
 ───────────
 ⊢ 𝜒
 ```
+
+## 2025-01-14
+
+### a1i
+
+* Hipotesis: `show statement a1i /full`
+```
+  wph $f wff ph $.
+  wps $f wff ps $.
+  a1i.1 $e |- ph $.
+```
+* Demostración: `show proof a1i /all /lemmon`
+``` 
+1 wph            $f wff ph
+2 wps            $f wff ps
+3 wph            $f wff ph
+4 2,3 wi         $a wff ( ps -> ph )
+5 a1i.1          $e |- ph
+6 wph            $f wff ph
+7 wps            $f wff ps
+8 6,7 ax-1       $a |- ( ph -> ( ps -> ph ) )
+9 1,4,5,8 ax-mp  $a |- ( ps -> ph )
+```
+
+## TODO
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 

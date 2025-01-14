@@ -2382,6 +2382,19 @@ Para implementar este teorema necesitamos primero el axioma [ax-1](https://us.me
   wps $f wff ps $.
 ```
 
+OK.. ya lo tengo:
+
+```
+══════════
+🟢️ ax-1: 
+• wff 𝜑
+• wff 𝜓
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜑 ) )
+```
+
+
+
 ## TODO
 🚧️ TODO 🚧️  
 Teoremas a implementar:

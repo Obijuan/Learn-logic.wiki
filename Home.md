@@ -2611,7 +2611,35 @@ MM>
 
 * [con4d](https://us.metamath.org/mpeuni/con4d.html)  
 
+* Hipótesis:
 
+```bash
+MM> show statement con4d /full
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  con4d.1 $e |- ( ph -> ( -. ps -> -. ch ) ) $.
+```
+
+* Demostración:
+
+```bash
+MM> show proof con4d /all /lemmon
+ 1 wph           $f wff ph
+ 2 wps           $f wff ps
+ 3 2 wn          $a wff -. ps
+ 4 wch           $f wff ch
+ 5 4 wn          $a wff -. ch
+ 6 3,5 wi        $a wff ( -. ps -> -. ch )
+ 7 wch           $f wff ch
+ 8 wps           $f wff ps
+ 9 7,8 wi        $a wff ( ch -> ps )
+10 con4d.1       $e |- ( ph -> ( -. ps -> -. ch ) )
+11 wps           $f wff ps
+12 wch           $f wff ch
+13 11,12 con4    $p |- ( ( -. ps -> -. ch ) -> ( ch -> ps ) )
+14 1,6,9,10,13 syl  $p |- ( ph -> ( ch -> ps ) )
+```
 
 ## TODO
 

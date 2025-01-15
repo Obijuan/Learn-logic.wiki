@@ -2589,6 +2589,26 @@ OK... ya tengo el axioma implementado
 
 Este teorema es en realidad un alias para el axioma 3
 
+* Hipotesis:
+
+```bash
+MM> show statement con4 /full
+  wph $f wff ph $.
+  wps $f wff ps $.
+```
+
+* Demostracion:
+
+```bash
+MM> show proof con4 /all /lemmon
+1 wph            $f wff ph
+2 wps            $f wff ps
+3 1,2 ax-3       $a |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )
+MM>
+```
+
+
+
 ## TODO
 
 🚧️ TODO 🚧️  

@@ -2671,6 +2671,35 @@ MM> show proof con4d /all /lemmon
 13 11,12 con4    $p |- ( ( -. ps -> -. ch ) -> ( ch -> ps ) )
 14 1,6,9,10,13 syl  $p |- ( ph -> ( ch -> ps ) )
 ```
+### a1d
+
+* Link: [a1d](https://us.metamath.org/mpeuni/a1d.html)
+
+* Hipótesis:
+
+```bash
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  a1d.1 $e |- ( ph -> ps ) $.
+```
+
+* Demostración:
+
+```bash
+MM> show proof a1d /all /lemmon
+ 1 wph           $f wff ph
+ 2 wps           $f wff ps
+ 3 wch           $f wff ch
+ 4 wps           $f wff ps
+ 5 3,4 wi        $a wff ( ch -> ps )
+ 6 a1d.1         $e |- ( ph -> ps )
+ 7 wps           $f wff ps
+ 8 wch           $f wff ch
+ 9 7,8 ax-1      $a |- ( ps -> ( ch -> ps ) )
+10 1,2,5,6,9 syl  $p |- ( ph -> ( ch -> ps ) )
+```
+
 
 ## TODO
 

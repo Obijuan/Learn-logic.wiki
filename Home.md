@@ -2572,13 +2572,14 @@ wff 𝜑
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
+* [ax-3](https://us.metamath.org/mpeuni/ax-3.html)
+* [con4](https://us.metamath.org/mpeuni/con4.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
 * [a2d](https://us.metamath.org/mpeuni/a2d.html)  
 * [com12](https://us.metamath.org/mpeuni/com12.html)  
 * [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  
-* [con4](https://us.metamath.org/mpeuni/con4.html)  
 * [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  
 * [notnot](https://us.metamath.org/mpeuni/notnot.html)  

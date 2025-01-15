@@ -2594,7 +2594,6 @@ OK... ya tengo el axioma implementado
 
 Teoremas a implementar:
 
-* [ax-3](https://us.metamath.org/mpeuni/ax-3.html)
 * [con4](https://us.metamath.org/mpeuni/con4.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  

@@ -2583,6 +2583,12 @@ OK... ya tengo el axioma implementado
 ⊢ ( ( ¬𝜑 → ¬𝜓 ) → ( 𝜓 → 𝜑 ) )
 ```
 
+### con4
+
+* [con4](https://us.metamath.org/mpeuni/con4.html)  
+
+Este teorema es en realidad un alias para el axioma 3
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -2594,7 +2600,7 @@ OK... ya tengo el axioma implementado
 
 Teoremas a implementar:
 
-* [con4](https://us.metamath.org/mpeuni/con4.html)  
+* [con4i](https://us.metamath.org/mpeuni/con4i.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  

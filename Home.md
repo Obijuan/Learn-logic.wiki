@@ -2532,14 +2532,46 @@ Este teorema es muy interesante porque es el primero que depende de otro teorema
 12 8,9,10,11 a2i  $p |- ( ( ph -> ps ) -> ( ph -> ch ) )
 13 3,6,7,12 ax-mp  $a |- ( ph -> ch )
 ```
+### id
+
+* [id](https://us.metamath.org/mpeuni/id.html)  
+
+Ya tengo la demostración lista
+
+```bash
+───────────────┤ TEOREMA id ├────────────────
+wff 𝜑
+─────
+⊢ ( 𝜑 → 𝜑 )
+
+🟢️ Paso 1: ax_1
+wff 𝜑
+wff 𝜑
+─────
+⊢ ( 𝜑 → ( 𝜑 → 𝜑 ) )
+
+🟢️ Paso 2: ax_1
+wff 𝜑
+wff ( 𝜑 → 𝜑 )
+─────────────
+⊢ ( 𝜑 → ( ( 𝜑 → 𝜑 ) → 𝜑 ) )
+
+🟢️ Paso 3: mpd
+wff 𝜑
+wff ( 𝜑 → 𝜑 )
+wff 𝜑
+⊢ ( 𝜑 → ( 𝜑 → 𝜑 ) )
+⊢ ( 𝜑 → ( ( 𝜑 → 𝜑 ) → 𝜑 ) )
+───────────────────────────
+⊢ ( 𝜑 → 𝜑 )
+✅️ Prueba correcta
+```
 
 ## TODO
 
 🚧️ TODO 🚧️  
 Teoremas a implementar:
 
-* [id](https://us.metamath.org/mpeuni/id.html)  
-* [idALT](https://us.metamath.org/mpeuni/idALT.html)  
 * [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html)  
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  

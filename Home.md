@@ -2607,6 +2607,37 @@ MM> show proof con4 /all /lemmon
 MM>
 ```
 
+### syl
+
+* [syl](https://us.metamath.org/mpeuni/syl.html) 
+
+* Hipótesis:
+
+```bash
+  wph $f wff ph $.
+  wps $f wff ps $.
+  wch $f wff ch $.
+  syl.1 $e |- ( ph -> ps ) $.
+  syl.2 $e |- ( ps -> ch ) $
+```
+
+* Demostración:
+
+```bash
+MM> show proof syl /all /lemmon
+ 1 wph           $f wff ph
+ 2 wps           $f wff ps
+ 3 wch           $f wff ch
+ 4 syl.1         $e |- ( ph -> ps )
+ 5 wps           $f wff ps
+ 6 wch           $f wff ch
+ 7 5,6 wi        $a wff ( ps -> ch )
+ 8 wph           $f wff ph
+ 9 syl.2         $e |- ( ps -> ch )
+10 7,8,9 a1i     $p |- ( ph -> ( ps -> ch ) )
+11 1,2,3,4,10 mpd  $p |- ( ph -> ch )
+```
+
 ### cond4
 
 * [con4d](https://us.metamath.org/mpeuni/con4d.html)  
@@ -2659,7 +2690,7 @@ Teoremas a implementar:
 * [jarli](https://us.metamath.org/mpeuni/jarli.html)  
 * [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
-* [syl](https://us.metamath.org/mpeuni/syl.html) 
+
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)

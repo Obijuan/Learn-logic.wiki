@@ -2573,7 +2573,15 @@ wff 𝜑
 
 Es el momento de implementar el axioma 3:
 
+* [ax-3](https://us.metamath.org/mpeuni/ax-3.html)  
 
+Para ello tengo primero implementar wn
+
+OK... ya tengo el axioma implementado
+
+```
+⊢ ( ( ¬𝜑 → ¬𝜓 ) → ( 𝜓 → 𝜑 ) )
+```
 
 ## TODO
 

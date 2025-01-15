@@ -2607,6 +2607,10 @@ MM> show proof con4 /all /lemmon
 MM>
 ```
 
+### cond4
+
+* [con4d](https://us.metamath.org/mpeuni/con4d.html)  
+
 
 
 ## TODO
@@ -2621,14 +2625,13 @@ MM>
 Teoremas a implementar:
 
 
+* [a1d](https://us.metamath.org/mpeuni/a1d.html) 
+* [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
+* [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
 * [jarli](https://us.metamath.org/mpeuni/jarli.html)  
 * [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
-* [a1d](https://us.metamath.org/mpeuni/a1d.html)  
 * [syl](https://us.metamath.org/mpeuni/syl.html) 
-* [con4d](https://us.metamath.org/mpeuni/con4d.html)  
-* [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
-* [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)

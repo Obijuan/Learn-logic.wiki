@@ -2620,15 +2620,32 @@ MM>
 
 Teoremas a implementar:
 
-* [con4i](https://us.metamath.org/mpeuni/con4i.html)  
-* [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
-* [syl](https://us.metamath.org/mpeuni/syl.html)  
+
+* [jarli](https://us.metamath.org/mpeuni/jarli.html)  
+* [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
+* [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
+* [a1d](https://us.metamath.org/mpeuni/a1d.html)  
+* [syl](https://us.metamath.org/mpeuni/syl.html) 
+* [con4d](https://us.metamath.org/mpeuni/con4d.html)  
+* [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
+* [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
+* [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
+* [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
+* [notnotr](https://us.metamath.org/mpeuni/notnotr.html)
+* [con2d](https://us.metamath.org/mpeuni/con2d.html)  
+* [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
+* [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
+* [con2i](https://us.metamath.org/mpeuni/con2i.html)  
+* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
+
+
+### Pending...
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
 * [a2d](https://us.metamath.org/mpeuni/a2d.html)  
 * [com12](https://us.metamath.org/mpeuni/com12.html)  
 * [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  
 * [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  
-* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
+
 * [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
 

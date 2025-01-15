@@ -2579,7 +2579,7 @@ Para ello tengo primero implementar wn
 
 OK... ya tengo el axioma implementado
 
-```
+```bash
 ⊢ ( ( ¬𝜑 → ¬𝜓 ) → ( 𝜓 → 𝜑 ) )
 ```
 

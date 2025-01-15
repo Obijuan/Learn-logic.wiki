@@ -2567,6 +2567,14 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+## 2025-01-15
+
+### ax-3
+
+Es el momento de implementar el axioma 3:
+
+
+
 ## TODO
 
 🚧️ TODO 🚧️  

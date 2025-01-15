@@ -2570,6 +2570,12 @@ wff 𝜑
 ## TODO
 
 🚧️ TODO 🚧️  
+
+* Llevar metamath.py a un directorio fuera de logs
+* Implementar ax-3
+* Implementar primer teorema que incluye negación (con4?)
+* Implementar y estudiar los teoremas del bicondicional
+
 Teoremas a implementar:
 
 * [ax-3](https://us.metamath.org/mpeuni/ax-3.html)

@@ -2758,6 +2758,8 @@ wff 𝜓
 🚧️ TODO 🚧️  
 
 * Implementar y estudiar los teoremas del bicondicional
+* Las demostraciones se implementan mediante funciones python...
+  ¿Podriamos unificarlas en una estructura de datos?
 
 Teoremas a implementar:
 

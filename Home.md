@@ -2706,13 +2706,10 @@ MM> show proof a1d /all /lemmon
 🚧️ TODO 🚧️  
 
 * Llevar metamath.py a un directorio fuera de logs
-* Implementar ax-3
-* Implementar primer teorema que incluye negación (con4?)
 * Implementar y estudiar los teoremas del bicondicional
 
 Teoremas a implementar:
 
-* [a1d](https://us.metamath.org/mpeuni/a1d.html) 
 * [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
 * [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
 * [jarli](https://us.metamath.org/mpeuni/jarli.html)  

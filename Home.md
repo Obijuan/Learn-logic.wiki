@@ -2700,12 +2700,48 @@ MM> show proof a1d /all /lemmon
 10 1,2,5,6,9 syl  $p |- ( ph -> ( ch -> ps ) )
 ```
 
+## 2025-01-16
+
+Metamath.py lo he metido en el directorio metamath
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic$ /bin/python3 /home/obijuan/Develop/Learn-logic/Metamath/metamath.py
+
+
+───────────────┤ TEOREMA a1d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: ax_1
+wff 𝜓
+wff 𝜒
+─────
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+
+obijuan@JANEL:~/Develop/Learn-logic$
+```
+
+Ahora voy a refactorizar los axiomas para que comporten igual que los teoremas, y así unificarlo todo
+
 
 ## TODO
 
 🚧️ TODO 🚧️  
 
-* Llevar metamath.py a un directorio fuera de logs
 * Implementar y estudiar los teoremas del bicondicional
 
 Teoremas a implementar:

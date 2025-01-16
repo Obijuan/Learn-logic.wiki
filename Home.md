@@ -2753,6 +2753,14 @@ wff 𝜓
 ✅️ Prueba correcta
 ```
 
+### Metamath2
+
+Ahora que ya tengo claro el funcionamiento, y soy capaz de crear las pruebas mediante funciones python... estoy pensando que igual empiezo una nueva versión desde cero (metamath2) que utilice la pila... y hacerla de esa manera similar al metamath original. Así las pruebas se podrían importar directamente de la base de datos de metamath...
+
+Creo que así puedo estudiar los teoremas con mayor velocidad. A partir de la versión de pila también puedo crear las funciones de la versión anterior, que utilizan parámetros... Sobre la marcha lo voy viendo
+
+Lo primero que necesito es una pila en python. Y aunque seguro que ya hay muchos modulos que la implementan, lo voy a hacer directamente a pelo usando una lista...
+
 ## TODO
 
 🚧️ TODO 🚧️  

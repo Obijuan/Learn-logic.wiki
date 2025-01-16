@@ -2736,7 +2736,7 @@ obijuan@JANEL:~/Develop/Learn-logic$
 ```
 
 Ahora voy a refactorizar los axiomas para que comporten igual que los teoremas, y así unificarlo todo
-
+¡Listo! Faltaría por unificar el ax-mp... lo voy a pensar...
 
 ## TODO
 

@@ -2736,7 +2736,22 @@ obijuan@JANEL:~/Develop/Learn-logic$
 ```
 
 Ahora voy a refactorizar los axiomas para que comporten igual que los teoremas, y así unificarlo todo
-¡Listo! Faltaría por unificar el ax-mp... lo voy a pensar...
+¡Listo! Faltaría por unificar el ax-mp... lo voy a pensar...  
+¡Listo! el ax-mp ya está unificado con todos los demás!!
+
+```bash
+obijuan@JANEL:~/Develop/Learn-logic$ /bin/python3 /home/obijuan/Develop/Learn-logic/Metamath/metamath.py
+
+
+───────────────┤ TEOREMA ax-mp ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ 𝜓
+✅️ Prueba correcta
+```
 
 ## TODO
 

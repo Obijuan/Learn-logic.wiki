@@ -2894,6 +2894,45 @@ wff ( 𝜒 → 𝜓 )
 
 Ahora que ya lo tengo listo, y que las pruebas se entienden muy bien, es el momento de seguir avanzando con los teoremas
 
+### pm2.21d
+
+* [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
+
+```bash
+───────────────┤ TEOREMA pm2.21d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ¬𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 1: a1d
+wff 𝜑
+wff ¬𝜓
+wff ¬𝜒
+⊢ ( 𝜑 → ¬𝜓 )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+
+🟢️ Paso 2: con4d
+wff 𝜑
+wff 𝜒
+wff 𝜓
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+✅️ Prueba correcta
+```
+
+### pm2.21
+
+* [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
+
+```bash
+```
+
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -2904,8 +2943,6 @@ Ahora que ya lo tengo listo, y que las pruebas se entienden muy bien, es el mome
 
 Teoremas a implementar:
 
-* [pm2.21d](https://us.metamath.org/mpeuni/pm2.21d.html)  
-* [pm2.21](https://us.metamath.org/mpeuni/pm2.21.html)  
 * [jarli](https://us.metamath.org/mpeuni/jarli.html)  
 * [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)

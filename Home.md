@@ -3019,6 +3019,33 @@ wff 𝜒
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
 
 ```bash
+───────────────┤ TEOREMA sylcom ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜓 → ( 𝜒 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜃 ) )
+
+🟢️ Paso 1: a2i
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜓 → ( 𝜒 → 𝜃 ) )
+───────────────────────────
+⊢ ( ( 𝜓 → 𝜒 ) → ( 𝜓 → 𝜃 ) )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff ( 𝜓 → 𝜒 )
+wff ( 𝜓 → 𝜃 )
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( ( 𝜓 → 𝜒 ) → ( 𝜓 → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜃 ) )
+✅️ Prueba correcta
 ```
 
 ## TODO
@@ -3030,8 +3057,6 @@ wff 𝜒
   ¿Podriamos unificarlas en una estructura de datos?
 
 Teoremas a implementar:
-
-
 
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  

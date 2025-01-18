@@ -3376,11 +3376,28 @@ wff 𝜓
 
 ### notnot
 
-```bash
+* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
 
+```bash
+───────────────┤ TEOREMA notnot ├────────────────
+wff 𝜑
+─────────────
+⊢ ( 𝜑 → ¬¬𝜑 )
+
+🟢️ Paso 1: id
+wff ¬𝜑
+─────────────
+⊢ ( ¬𝜑 → ¬𝜑 )
+
+🟢️ Paso 2: con2i
+wff ¬𝜑
+wff 𝜑
+⊢ ( ¬𝜑 → ¬𝜑 )
+─────────────
+⊢ ( 𝜑 → ¬¬𝜑 )
+✅️ Prueba correcta
 ```
 
-* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
 
 
 
@@ -3389,9 +3406,6 @@ wff 𝜓
 🚧️ TODO 🚧️  
 
 * Implementar y estudiar los teoremas del bicondicional
-
-Teoremas a implementar:
-
 
 ### Pending...
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  

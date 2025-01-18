@@ -3055,6 +3055,43 @@ wff ( 𝜓 → 𝜃 )
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 
 ```bash
+───────────────┤ TEOREMA pm2.18d ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → ( ¬𝜓 → 𝜓 ) )
+────────────────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 1: id
+wff 𝜑
+───────────
+⊢ ( 𝜑 → 𝜑 )
+
+🟢️ Paso 2: pm2.21
+wff 𝜓
+wff ¬𝜑
+─────────────────────
+⊢ ( ¬𝜓 → ( 𝜓 → ¬𝜑 ) )
+
+🟢️ Paso 3: sylcom
+wff 𝜑
+wff ¬𝜓
+wff 𝜓
+wff ¬𝜑
+⊢ ( 𝜑 → ( ¬𝜓 → 𝜓 ) )
+⊢ ( ¬𝜓 → ( 𝜓 → ¬𝜑 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜑 ) )
+
+🟢️ Paso 4: mt4d
+wff 𝜑
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜑 )
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜑 ) )
+─────────────────────
+⊢ ( 𝜑 → 𝜓 )
+✅️ Prueba correcta
 ```
 
 ## TODO
@@ -3066,7 +3103,6 @@ wff ( 𝜓 → 𝜃 )
   ¿Podriamos unificarlas en una estructura de datos?
 
 Teoremas a implementar:
-
 
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)

@@ -2834,6 +2834,34 @@ Como vemos, salen todos los pasos... Tal vez demasiado.. Cada paso se correspond
 
 Voy a intentar cambiar el kernel de metamath2 para que se puedan ver menos pasos... y así entender mejor las demostraciones
 
+Listo... ya está refactorizado para eliminar la información de los pasos hipótesis, wi y wn:
+
+```bash
+───────────────┤ TEOREMA a1d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 9: ax-1
+wff 𝜓
+wff 𝜒
+───────────────────
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 10: syl
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  

@@ -3314,7 +3314,7 @@ wff ¬𝜓
 ✅️ Prueba correcta
 ```
 
-### mt2d
+### nsyl3
 
 * [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
 

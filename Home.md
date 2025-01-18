@@ -3148,6 +3148,34 @@ wff 𝜑
 * [syl5com](https://us.metamath.org/mpeuni/syl5com.html)  
 
 ```bash
+───────────────┤ TEOREMA syl5com ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → ( 𝜓 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜃 ) )
+
+🟢️ Paso 1: a1d
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 2: sylcom
+wff 𝜑
+wff 𝜒
+wff 𝜓
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+⊢ ( 𝜒 → ( 𝜓 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜃 ) )
+✅️ Prueba correcta
 ```
 
 ## TODO

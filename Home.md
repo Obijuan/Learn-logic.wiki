@@ -3178,6 +3178,44 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
+### com12
+
+* [com12](https://us.metamath.org/mpeuni/com12.html)  
+
+```bash
+───────────────┤ TEOREMA com12 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+
+🟢️ Paso 1: id
+wff 𝜓
+───────────
+⊢ ( 𝜓 → 𝜓 )
+
+🟢️ Paso 2: syl5com
+wff 𝜓
+wff 𝜓
+wff 𝜑
+wff 𝜒
+⊢ ( 𝜓 → 𝜓 )
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+✅️ Prueba correcta
+```
+
+### syl5
+
+* [syl5](https://us.metamath.org/mpeuni/syl5.html)  
+
+```bash
+
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -3186,7 +3224,7 @@ wff 𝜃
 
 Teoremas a implementar:
 
-* [syl5](https://us.metamath.org/mpeuni/syl5.html)  
+
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
 * [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
@@ -3197,7 +3235,7 @@ Teoremas a implementar:
 ### Pending...
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
 * [a2d](https://us.metamath.org/mpeuni/a2d.html)  
-* [com12](https://us.metamath.org/mpeuni/com12.html)  
+
 * [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  
 * [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  

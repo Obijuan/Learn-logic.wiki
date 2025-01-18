@@ -2862,6 +2862,8 @@ wff ( 𝜒 → 𝜓 )
 ✅️ Prueba correcta
 ```
 
+Tal vez tenga que renumerar los pasos, para indicar los mostrados y no los pasos reales (de la demostracion tan detallada...)
+
 ## TODO
 
 🚧️ TODO 🚧️  

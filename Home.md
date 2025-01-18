@@ -3050,6 +3050,13 @@ wff ( 𝜓 → 𝜃 )
 ✅️ Prueba correcta
 ```
 
+### pm2.18d
+
+* [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
+
+```bash
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -3060,7 +3067,7 @@ wff ( 𝜓 → 𝜃 )
 
 Teoremas a implementar:
 
-* [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
+
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  

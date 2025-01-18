@@ -3118,18 +3118,40 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### notnotr
+
+* [notnotr](https://us.metamath.org/mpeuni/notnotr.html)
+
+```bash
+───────────────┤ TEOREMA notnotr ├────────────────
+wff 𝜑
+─────────────
+⊢ ( ¬¬𝜑 → 𝜑 )
+
+🟢️ Paso 1: pm2.18
+wff 𝜑
+────────────────────
+⊢ ( ( ¬𝜑 → 𝜑 ) → 𝜑 )
+
+🟢️ Paso 2: jarli
+wff ¬𝜑
+wff 𝜑
+wff 𝜑
+⊢ ( ( ¬𝜑 → 𝜑 ) → 𝜑 )
+────────────────────
+⊢ ( ¬¬𝜑 → 𝜑 )
+✅️ Prueba correcta
+```
+
+
 ## TODO
 
 🚧️ TODO 🚧️  
 
 * Implementar y estudiar los teoremas del bicondicional
-* Las demostraciones se implementan mediante funciones python...
-  ¿Podriamos unificarlas en una estructura de datos?
 
 Teoremas a implementar:
 
-
-* [notnotr](https://us.metamath.org/mpeuni/notnotr.html)
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
 * [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  

@@ -3014,6 +3014,13 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### sylcom
+
+* [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
+
+```bash
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -3025,7 +3032,7 @@ wff 𝜒
 Teoremas a implementar:
 
 
-* [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
+
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)

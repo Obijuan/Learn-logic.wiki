@@ -2981,6 +2981,39 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### mt4d
+
+* [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
+
+```bash
+───────────────┤ TEOREMA mt4d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+─────────────────────
+⊢ ( 𝜑 → 𝜒 )
+
+🟢️ Paso 1: con4d
+wff 𝜑
+wff 𝜒
+wff 𝜓
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 2: mpd
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → 𝜒 )
+✅️ Prueba correcta
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -2991,7 +3024,7 @@ wff 𝜒
 
 Teoremas a implementar:
 
-* [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
+
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  
 * [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  

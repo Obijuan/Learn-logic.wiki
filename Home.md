@@ -3398,7 +3398,9 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### Bicondicional
 
+Llega el momento de estudiar la definición que introduce el bicondicional, e implementar sus teoremas derivados
 
 
 ## TODO

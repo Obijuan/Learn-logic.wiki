@@ -3152,6 +3152,7 @@ wff 𝜑
 
 Teoremas a implementar:
 
+* [syl5com](https://us.metamath.org/mpeuni/syl5com.html)  
 * [syl5](https://us.metamath.org/mpeuni/syl5.html)  
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  

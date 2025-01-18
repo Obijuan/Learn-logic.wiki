@@ -3213,6 +3213,41 @@ wff 𝜒
 * [syl5](https://us.metamath.org/mpeuni/syl5.html)  
 
 ```bash
+───────────────┤ TEOREMA syl5 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → ( 𝜓 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜃 ) )
+
+🟢️ Paso 1: syl5com
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → ( 𝜓 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜃 ) )
+
+🟢️ Paso 2: com12
+wff 𝜑
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜒 → 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜃 ) )
+✅️ Prueba correcta
+```
+
+### con2d
+
+* [con2d](https://us.metamath.org/mpeuni/con2d.html)  
+
+```bash
 
 ```
 
@@ -3225,7 +3260,7 @@ wff 𝜒
 Teoremas a implementar:
 
 
-* [con2d](https://us.metamath.org/mpeuni/con2d.html)  
+
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
 * [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
 * [con2i](https://us.metamath.org/mpeuni/con2i.html)  

@@ -2864,6 +2864,36 @@ wff ( 𝜒 → 𝜓 )
 
 Tal vez tenga que renumerar los pasos, para indicar los mostrados y no los pasos reales (de la demostracion tan detallada...)
 
+Listo!!
+
+```bash
+───────────────┤ TEOREMA a1d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: ax-1
+wff 𝜓
+wff 𝜒
+───────────────────
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+Ahora que ya lo tengo listo, y que las pruebas se entienden muy bien, es el momento de seguir avanzando con los teoremas
+
 ## TODO
 
 🚧️ TODO 🚧️  

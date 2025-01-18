@@ -2761,6 +2761,79 @@ Creo que así puedo estudiar los teoremas con mayor velocidad. A partir de la ve
 
 Lo primero que necesito es una pila en python. Y aunque seguro que ya hay muchos modulos que la implementan, lo voy a hacer directamente a pelo usando una lista...
 
+## 2025-01-18
+
+Ya tengo el nucleo de metamath2 listo! Está de puta madre porque puedo meter la misma demostración que en metamath, pero en el formato json de metamath2 (Sólo hay que hacer un cambio de nombre de las hipótesis de teoremas, pero es mínima)
+
+El último teorema implementado en metamath2.py es **a1d**:
+
+```bash
+───────────────┤ TEOREMA a1d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: wph
+wff 𝜑
+
+🟢️ Paso 2: wps
+wff 𝜓
+
+🟢️ Paso 3: wch
+wff 𝜒
+
+🟢️ Paso 4: wps
+wff 𝜓
+
+🟢️ Paso 5: wi
+wff 𝜒
+wff 𝜓
+─────────────
+wff ( 𝜒 → 𝜓 )
+
+🟢️ Paso 6: hyp.1
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 7: wps
+wff 𝜓
+
+🟢️ Paso 8: wch
+wff 𝜒
+
+🟢️ Paso 9: ax-1
+wff 𝜓
+wff 𝜒
+───────────────────
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 10: syl
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → ( 𝜒 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+Como vemos, salen todos los pasos... Tal vez demasiado.. Cada paso se corresponde con el paso real almacenado en el json. Para el caso de **a1d** esta es la estructura:
+
+```json
+"a1d": {
+  "hyp": ["wff 𝜑", "wff 𝜓", "wff 𝜒",
+          "⊢ ( 𝜑 → 𝜓 )"],
+  "conc": "⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )",
+  "proof": ["wph", "wps", "wch", "wps", "wi", "hyp.1", "wps", "wch",
+            "ax-1", "syl"]
+}
+```
+
+Voy a intentar cambiar el kernel de metamath2 para que se puedan ver menos pasos... y así entender mejor las demostraciones
+
 ## TODO
 
 🚧️ TODO 🚧️  

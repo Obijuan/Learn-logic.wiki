@@ -3400,7 +3400,7 @@ wff 𝜑
 
 ### Bicondicional
 
-Llega el momento de estudiar la definición que introduce el bicondicional, e implementar sus teoremas derivados
+Llega el momento de estudiar la definición que introduce el bicondicional, e implementar sus teoremas derivados. Primero hay que implementar el teorema bijust0 (203) y todas sus dependencias. Estos teoremas no tienen el símbolo del bicondicional todavía, pero son necesarios para llegar a los axiomas
 
 
 ## TODO
@@ -3411,25 +3411,25 @@ Llega el momento de estudiar la definición que introduce el bicondicional, e im
 
 ### Pending...
 
-* [pm2.18i](https://us.metamath.org/mpeuni/pm2.18i.html)  
-* [con4i](https://us.metamath.org/mpeuni/con4i.html)  
-* [nsyl2](https://us.metamath.org/mpeuni/nsyl2.html)  
-* [con1i](https://us.metamath.org/mpeuni/con1i.html)  
-* [nsyl4](https://us.metamath.org/mpeuni/nsyl4.html)  
-* [pm2.61i](https://us.metamath.org/mpeuni/pm2.61i.html)  
-* [nsyl](https://us.metamath.org/mpeuni/nsyl.html)  
-* [con3i](https://us.metamath.org/mpeuni/con3i.html)  
-* [pm2.65i](https://us.metamath.org/mpeuni/pm2.65i.html)  
-* [mt2](https://us.metamath.org/mpeuni/mt2.html)  
-* [a2d](https://us.metamath.org/mpeuni/a2d.html)  
-* [mpdd](https://us.metamath.org/mpeuni/mpdd.html)  
-* [syld](https://us.metamath.org/mpeuni/syld.html)  
-* [syl6](https://us.metamath.org/mpeuni/syl6.html)  
-* [con1d](https://us.metamath.org/mpeuni/con1d.html)  
-* [pm2.61d](https://us.metamath.org/mpeuni/pm2.61d.html)  
-* [pm2.61d1](https://us.metamath.org/mpeuni/pm2.61d1.html)  
-* [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
-* [ja](https://us.metamath.org/mpeuni/ja.html)  
-* [pm2.01](https://us.metamath.org/mpeuni/pm2.01.html)  
-* [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
+* (16) [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
+* (29) [a2d](https://us.metamath.org/mpeuni/a2d.html)  
+* (35) [syl6](https://us.metamath.org/mpeuni/syl6.html)  
+* (43) [mpdd](https://us.metamath.org/mpeuni/mpdd.html)  
+* (47) [syld](https://us.metamath.org/mpeuni/syld.html)  
+* (114) [con4i](https://us.metamath.org/mpeuni/con4i.html)  
+* (129) [pm2.18i](https://us.metamath.org/mpeuni/pm2.18i.html)  
+* (140) [nsyl](https://us.metamath.org/mpeuni/nsyl.html)  
+* (141) [nsyl2](https://us.metamath.org/mpeuni/nsyl2.html)  
+* (145) [con1d](https://us.metamath.org/mpeuni/con1d.html)  
+* (147) [con1i](https://us.metamath.org/mpeuni/con1i.html)  
+* (154) [con3i](https://us.metamath.org/mpeuni/con3i.html)  
+* (158) [nsyl4](https://us.metamath.org/mpeuni/nsyl4.html)  
+* (179) [pm2.61d](https://us.metamath.org/mpeuni/pm2.61d.html)  
+* (180) [pm2.61d1](https://us.metamath.org/mpeuni/pm2.61d1.html)  
+* (182) [pm2.61i](https://us.metamath.org/mpeuni/pm2.61i.html)  
+* (186) [ja](https://us.metamath.org/mpeuni/ja.html)  
+* (193) [pm2.65i](https://us.metamath.org/mpeuni/pm2.65i.html)  
+* (199) [mt2](https://us.metamath.org/mpeuni/mt2.html)  
+* (188) [pm2.01](https://us.metamath.org/mpeuni/pm2.01.html)  
+* (203) [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
 

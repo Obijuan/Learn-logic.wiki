@@ -3094,6 +3094,13 @@ wff 𝜓
 ✅️ Prueba correcta
 ```
 
+### pm2.18
+
+* [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
+
+```bash
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -3104,7 +3111,7 @@ wff 𝜓
 
 Teoremas a implementar:
 
-* [pm2.18](https://us.metamath.org/mpeuni/pm2.18.html)  
+
 * [notnotr](https://us.metamath.org/mpeuni/notnotr.html)
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  

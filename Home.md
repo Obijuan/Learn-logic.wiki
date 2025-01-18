@@ -3248,6 +3248,44 @@ wff 𝜃
 * [con2d](https://us.metamath.org/mpeuni/con2d.html)  
 
 ```bash
+───────────────┤ TEOREMA con2d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → ¬𝜒 ) )
+────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ¬𝜓 ) )
+
+🟢️ Paso 1: notnotr
+wff 𝜓
+─────────────
+⊢ ( ¬¬𝜓 → 𝜓 )
+
+🟢️ Paso 2: syl5
+wff ¬¬𝜓
+wff 𝜓
+wff 𝜑
+wff ¬𝜒
+⊢ ( ¬¬𝜓 → 𝜓 )
+⊢ ( 𝜑 → ( 𝜓 → ¬𝜒 ) )
+──────────────────────
+⊢ ( 𝜑 → ( ¬¬𝜓 → ¬𝜒 ) )
+
+🟢️ Paso 3: con4d
+wff 𝜑
+wff ¬𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( ¬¬𝜓 → ¬𝜒 ) )
+──────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ¬𝜓 ) )
+✅️ Prueba correcta
+```
+
+### mt2d
+
+* [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
+
+```bash
 
 ```
 
@@ -3259,9 +3297,6 @@ wff 𝜃
 
 Teoremas a implementar:
 
-
-
-* [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
 * [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
 * [con2i](https://us.metamath.org/mpeuni/con2i.html)  
 * [notnot](https://us.metamath.org/mpeuni/notnot.html)  
@@ -3270,7 +3305,6 @@ Teoremas a implementar:
 ### Pending...
 * [mpi](https://us.metamath.org/mpeuni/mpi.html)  
 * [a2d](https://us.metamath.org/mpeuni/a2d.html)  
-
 * [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  
 * [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
 * [pm2.24ii](https://us.metamath.org/mpeuni/pm2.24ii.html)  

@@ -2951,6 +2951,35 @@ wff 𝜓
 ✅️ Prueba correcta
 ```
 
+### jarli
+
+* [jarli](https://us.metamath.org/mpeuni/jarli.html)  
+
+```bash
+───────────────┤ TEOREMA jarli ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 → 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( ¬𝜑 → 𝜒 )
+
+🟢️ Paso 1: pm2.21
+wff 𝜑
+wff 𝜓
+────────────────────
+⊢ ( ¬𝜑 → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 2: syl
+wff ¬𝜑
+wff ( 𝜑 → 𝜓 )
+wff 𝜒
+⊢ ( ¬𝜑 → ( 𝜑 → 𝜓 ) )
+⊢ ( ( 𝜑 → 𝜓 ) → 𝜒 )
+────────────────────
+⊢ ( ¬𝜑 → 𝜒 )
+✅️ Prueba correcta
+```
 
 ## TODO
 
@@ -2962,7 +2991,6 @@ wff 𝜓
 
 Teoremas a implementar:
 
-* [jarli](https://us.metamath.org/mpeuni/jarli.html)  
 * [mt4d](https://us.metamath.org/mpeuni/mt4d.html)  
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
 * [pm2.18d](https://us.metamath.org/mpeuni/pm2.18d.html)  

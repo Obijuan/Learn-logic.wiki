@@ -3286,8 +3286,59 @@ wff 𝜒
 * [mt2d](https://us.metamath.org/mpeuni/mt2d.html)  
 
 ```bash
+───────────────┤ TEOREMA mt2d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜒 )
+⊢ ( 𝜑 → ( 𝜓 → ¬𝜒 ) )
+────────────────────
+⊢ ( 𝜑 → ¬𝜓 )
+
+🟢️ Paso 1: con2d
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → ¬𝜒 ) )
+────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ¬𝜓 ) )
+
+🟢️ Paso 2: mpd
+wff 𝜑
+wff 𝜒
+wff ¬𝜓
+⊢ ( 𝜑 → 𝜒 )
+⊢ ( 𝜑 → ( 𝜒 → ¬𝜓 ) )
+────────────────────
+⊢ ( 𝜑 → ¬𝜓 )
+✅️ Prueba correcta
+```
+
+### mt2d
+
+* [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
+
+```bash
 
 ```
+
+### con2i
+
+* [con2i](https://us.metamath.org/mpeuni/con2i.html)  
+
+```bash
+
+```
+
+### notnot
+
+```bash
+
+```
+
+* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
+
+
 
 ## TODO
 
@@ -3296,10 +3347,6 @@ wff 𝜒
 * Implementar y estudiar los teoremas del bicondicional
 
 Teoremas a implementar:
-
-* [nsyl3](https://us.metamath.org/mpeuni/nsyl3.html)  
-* [con2i](https://us.metamath.org/mpeuni/con2i.html)  
-* [notnot](https://us.metamath.org/mpeuni/notnot.html)  
 
 
 ### Pending...

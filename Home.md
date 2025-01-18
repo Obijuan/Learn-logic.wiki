@@ -3018,6 +3018,8 @@ wff 𝜒
 
 * [sylcom](https://us.metamath.org/mpeuni/sylcom.html)
 
+Este es el primer teorema que introduce la wff 𝜃. Ya está añadido en metamath2
+
 ```bash
 ───────────────┤ TEOREMA sylcom ├────────────────
 wff 𝜑

@@ -4106,9 +4106,11 @@ wff ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) )
 ✅️ Prueba correcta
 ```
 
-
+### Bicondicional ↔
 
 🚧️ TODO 🚧️  
+
+ (𝜑 ↔ 𝜓) (the definiendum i.e. the thing being defined) with ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) 
 
 * Implementar wb
 * [df-bi](https://us.metamath.org/mpeuni/df-bi.html)  

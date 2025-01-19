@@ -3903,7 +3903,29 @@ wff 𝜒
 * (182) [pm2.61i](https://us.metamath.org/mpeuni/pm2.61i.html)  
 
 ```bash
+───────────────┤ TEOREMA pm2.61i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( ¬𝜑 → 𝜓 )
+────────────
+⊢ 𝜓
 
+🟢️ Paso 1: nsyl4
+wff 𝜑
+wff 𝜓
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( ¬𝜑 → 𝜓 )
+────────────
+⊢ ( ¬𝜓 → 𝜓 )
+
+🟢️ Paso 2: pm2.18i
+wff 𝜓
+⊢ ( ¬𝜓 → 𝜓 )
+────────────
+⊢ 𝜓
+✅️ Prueba correcta
 ```
 ### ja
 

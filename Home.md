@@ -4002,7 +4002,29 @@ wff ¬𝜑
 * (199) [mt2](https://us.metamath.org/mpeuni/mt2.html)  
 
 ```bash
+───────────────┤ TEOREMA mt2 ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ 𝜓
+⊢ ( 𝜑 → ¬𝜓 )
+────────────
+⊢ ¬𝜑
 
+🟢️ Paso 1: a1i
+wff 𝜓
+wff 𝜑
+⊢ 𝜓
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 2: pm2.65i
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 → ¬𝜓 )
+────────────
+⊢ ¬𝜑
+✅️ Prueba correcta
 ```
 
 ### pm2.01

@@ -3965,7 +3965,36 @@ wff 𝜒
 * (193) [pm2.65i](https://us.metamath.org/mpeuni/pm2.65i.html)  
 
 ```bash
+───────────────┤ TEOREMA pm2.65i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 → ¬𝜓 )
+────────────
+⊢ ¬𝜑
 
+🟢️ Paso 1: con2i
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → ¬𝜓 )
+────────────
+⊢ ( 𝜓 → ¬𝜑 )
+
+🟢️ Paso 2: con3i
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+─────────────
+⊢ ( ¬𝜓 → ¬𝜑 )
+
+🟢️ Paso 3: pm2.61i
+wff 𝜓
+wff ¬𝜑
+⊢ ( 𝜓 → ¬𝜑 )
+⊢ ( ¬𝜓 → ¬𝜑 )
+─────────────
+⊢ ¬𝜑
+✅️ Prueba correcta
 ```
 
 ### mt2

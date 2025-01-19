@@ -4108,14 +4108,39 @@ wff ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) )
 
 ### Bicondicional ↔
 
-🚧️ TODO 🚧️  
+La definición que se utiliza para el bicondicional es `¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) `. Es decir, que la fórmula `(𝜑 ↔ 𝜓)` es equivalente a la indicada.
 
- (𝜑 ↔ 𝜓) (the definiendum i.e. the thing being defined) with ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) 
+Voy a hacer las tablas de verdad
 
-* Implementar wb
-* [df-bi](https://us.metamath.org/mpeuni/df-bi.html)  
+| 𝜑 | 𝜓 | (𝜑 ↔ 𝜓) | 
+|---|----|---------|
+| 0 | 0  |   1     |
+| 0 | 1  |   0     |
+| 1 | 0  |   0     |
+| 1 | 1  |   1     |
+
+| 𝜑 | 𝜓 | (𝜑 → 𝜓) | (𝜓 → 𝜑) | ¬ (𝜓 → 𝜑) | ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) | ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) |
+|---|---|----------|---------|------------|------------------------|--------------------------|
+| 0 | 0 | 1        | 1       |  0         |  0                     | 1                        |
+| 0 | 1 | 1        | 0       |  1         |  1                     | 0                        |
+| 1 | 0 | 0        | 1       |  0         |  1                     | 0                        |
+| 1 | 1 | 1        | 1       |  0         |  0                     | 1                        |
+
+Efectivamente comprobamos que son equivalentes
+
+### df-bi
+
+* [df-bi](https://us.metamath.org/mpeuni/df-bi.html)
+
 
 ### Pending...
+
+🚧️ TODO 🚧️  
+
+* Implementar wb
+
+
+
 
 
 

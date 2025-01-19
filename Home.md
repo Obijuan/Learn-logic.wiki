@@ -3404,7 +3404,99 @@ Llega el momento de estudiar la definición que introduce el bicondicional, e im
 
 ## 2025-01-19
 
-### 
+### imim2i
+
+* (16) [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
+
+```bash
+───────────────┤ TEOREMA imim2i ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────────────
+⊢ ( ( 𝜒 → 𝜑 ) → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: a1i
+wff ( 𝜑 → 𝜓 )
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 2: a2i
+wff 𝜒
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜒 → ( 𝜑 → 𝜓 ) )
+───────────────────────────
+⊢ ( ( 𝜒 → 𝜑 ) → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+### a2d
+
+* (29) [a2d](https://us.metamath.org/mpeuni/a2d.html)  
+
+```bash
+
+```
+
+### syl6
+
+* (35) [syl6](https://us.metamath.org/mpeuni/syl6.html)  
+
+```bash
+
+```
+
+### mpdd
+
+* (43) [mpdd](https://us.metamath.org/mpeuni/mpdd.html)  
+
+```bash
+
+```
+
+### syld
+
+* (47) [syld](https://us.metamath.org/mpeuni/syld.html)  
+
+```bash
+
+```
+
+### con4i
+
+* (114) [con4i](https://us.metamath.org/mpeuni/con4i.html)  
+
+```bash
+
+```
+
+### pm2.18i
+
+* (129) [pm2.18i](https://us.metamath.org/mpeuni/pm2.18i.html)  
+
+```bash
+
+```
+
+### nsyl
+
+* (140) [nsyl](https://us.metamath.org/mpeuni/nsyl.html)  
+
+```bash
+
+```
+
+### nsyl2
+
+* (141) [nsyl2](https://us.metamath.org/mpeuni/nsyl2.html)  
+
+```bash
+
+```
 
 ## TODO
 
@@ -3414,15 +3506,7 @@ Llega el momento de estudiar la definición que introduce el bicondicional, e im
 
 ### Pending...
 
-* (16) [imim2i](https://us.metamath.org/mpeuni/imim2i.html)  
-* (29) [a2d](https://us.metamath.org/mpeuni/a2d.html)  
-* (35) [syl6](https://us.metamath.org/mpeuni/syl6.html)  
-* (43) [mpdd](https://us.metamath.org/mpeuni/mpdd.html)  
-* (47) [syld](https://us.metamath.org/mpeuni/syld.html)  
-* (114) [con4i](https://us.metamath.org/mpeuni/con4i.html)  
-* (129) [pm2.18i](https://us.metamath.org/mpeuni/pm2.18i.html)  
-* (140) [nsyl](https://us.metamath.org/mpeuni/nsyl.html)  
-* (141) [nsyl2](https://us.metamath.org/mpeuni/nsyl2.html)  
+
 * (145) [con1d](https://us.metamath.org/mpeuni/con1d.html)  
 * (147) [con1i](https://us.metamath.org/mpeuni/con1i.html)  
 * (154) [con3i](https://us.metamath.org/mpeuni/con3i.html)  

@@ -4152,6 +4152,19 @@ Que es exactamente el teorema [bijust](https://us.metamath.org/mpeuni/bijust.htm
 
 Esta definición hay que implementarla como un **axioma**
 
+Primero implementamos `wb`:
+
+```bash
+───────────────┤ TEOREMA wb ├────────────────
+wff 𝜑
+wff 𝜓
+─────────────
+wff ( 𝜑 ↔ 𝜓 )
+✅️ Prueba correcta
+```
+
+
+
 ### Pending...
 
 🚧️ TODO 🚧️  

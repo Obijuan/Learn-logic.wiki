@@ -4150,6 +4150,7 @@ Que es exactamente el teorema [bijust](https://us.metamath.org/mpeuni/bijust.htm
  ⊢ ¬ ((¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))) → ¬ (¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))))
 ```
 
+Esta definición hay que implementarla como un **axioma**
 
 ### Pending...
 

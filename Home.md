@@ -3629,7 +3629,31 @@ wff 𝜑
 * (140) [nsyl](https://us.metamath.org/mpeuni/nsyl.html)  
 
 ```bash
+───────────────┤ TEOREMA nsyl ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ¬𝜓 )
+⊢ ( 𝜒 → 𝜓 )
+────────────
+⊢ ( 𝜑 → ¬𝜒 )
 
+🟢️ Paso 1: nsyl3
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ¬𝜓 )
+⊢ ( 𝜒 → 𝜓 )
+────────────
+⊢ ( 𝜒 → ¬𝜑 )
+
+🟢️ Paso 2: con2i
+wff 𝜒
+wff 𝜑
+⊢ ( 𝜒 → ¬𝜑 )
+────────────
+⊢ ( 𝜑 → ¬𝜒 )
+✅️ Prueba correcta
 ```
 
 ### nsyl2

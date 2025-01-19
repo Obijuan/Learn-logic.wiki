@@ -4110,7 +4110,8 @@ wff ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) )
 
 🚧️ TODO 🚧️  
 
-* Implementar y estudiar los teoremas del bicondicional
+* Implementar wb
+* [df-bi](https://us.metamath.org/mpeuni/df-bi.html)  
 
 ### Pending...
 

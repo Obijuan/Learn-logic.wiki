@@ -3731,7 +3731,27 @@ wff ¬𝜒
 * (147) [con1i](https://us.metamath.org/mpeuni/con1i.html)  
 
 ```bash
+───────────────┤ TEOREMA con1i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( ¬𝜑 → 𝜓 )
+────────────
+⊢ ( ¬𝜓 → 𝜑 )
 
+🟢️ Paso 1: id
+wff ¬𝜓
+─────────────
+⊢ ( ¬𝜓 → ¬𝜓 )
+
+🟢️ Paso 2: nsyl2
+wff ¬𝜓
+wff 𝜓
+wff 𝜑
+⊢ ( ¬𝜓 → ¬𝜓 )
+⊢ ( ¬𝜑 → 𝜓 )
+─────────────
+⊢ ( ¬𝜓 → 𝜑 )
+✅️ Prueba correcta
 ```
 
 ### con3i

@@ -4183,7 +4183,8 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 
 🚧️ TODO 🚧️  
 
-* Implementar wb
+
+* (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 
 
 

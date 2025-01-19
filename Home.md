@@ -4108,7 +4108,7 @@ wff ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) )
 
 ### Bicondicional ↔
 
-La definición que se utiliza para el bicondicional es `¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) `. Es decir, que la fórmula `(𝜑 ↔ 𝜓)` es equivalente a la indicada.
+La definición que se utiliza para el bicondicional es `¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))`. Es decir, que la fórmula `(𝜑 ↔ 𝜓)` es equivalente a la indicada.
 
 Voy a hacer las tablas de verdad
 
@@ -4131,6 +4131,24 @@ Efectivamente comprobamos que son equivalentes
 ### df-bi
 
 * [df-bi](https://us.metamath.org/mpeuni/df-bi.html)
+
+La definición utilizada para el bicondicional es este teorema:
+
+```
+⊢ ¬ (((𝜑 ↔ 𝜓) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))) → ¬ (¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → (𝜑 ↔ 𝜓)))
+```
+
+Si en esta fórmula sustituimos `(𝜑 ↔ 𝜓)` por su definición `¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))` lo que obtenemos es:
+
+```
+⊢ ¬ ((¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))) → ¬ (¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))))
+```
+
+Que es exactamente el teorema [bijust](https://us.metamath.org/mpeuni/bijust.html), que ya está demostrado
+
+```
+ ⊢ ¬ ((¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))) → ¬ (¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑)) → ¬ ((𝜑 → 𝜓) → ¬ (𝜓 → 𝜑))))
+```
 
 
 ### Pending...

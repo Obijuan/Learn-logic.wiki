@@ -3402,6 +3402,9 @@ wff 𝜑
 
 Llega el momento de estudiar la definición que introduce el bicondicional, e implementar sus teoremas derivados. Primero hay que implementar el teorema bijust0 (203) y todas sus dependencias. Estos teoremas no tienen el símbolo del bicondicional todavía, pero son necesarios para llegar a los axiomas
 
+## 2025-01-19
+
+### 
 
 ## TODO
 

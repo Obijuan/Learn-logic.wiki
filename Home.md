@@ -3688,6 +3688,101 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### con1d
+
+* (145) [con1d](https://us.metamath.org/mpeuni/con1d.html)  
+
+```bash
+
+```
+
+### con1i
+
+* (147) [con1i](https://us.metamath.org/mpeuni/con1i.html)  
+
+```bash
+
+```
+
+### con3i
+
+* (154) [con3i](https://us.metamath.org/mpeuni/con3i.html)  
+
+```bash
+
+```
+
+### nsyl4
+
+* (158) [nsyl4](https://us.metamath.org/mpeuni/nsyl4.html)  
+
+
+```bash
+
+```
+
+### pm2.61d
+
+* (179) [pm2.61d](https://us.metamath.org/mpeuni/pm2.61d.html)  
+
+```bash
+
+```
+### pm2.61d1
+
+* (180) [pm2.61d1](https://us.metamath.org/mpeuni/pm2.61d1.html)  
+
+```bash
+
+```
+
+### pm2.61i
+
+* (182) [pm2.61i](https://us.metamath.org/mpeuni/pm2.61i.html)  
+
+```bash
+
+```
+### ja
+
+* (186) [ja](https://us.metamath.org/mpeuni/ja.html)  
+
+```bash
+
+```
+
+### pm2.65i
+
+* (193) [pm2.65i](https://us.metamath.org/mpeuni/pm2.65i.html)  
+
+```bash
+
+```
+
+### mt2
+
+* (199) [mt2](https://us.metamath.org/mpeuni/mt2.html)  
+
+```bash
+
+```
+
+### pm2.01
+
+* (188) [pm2.01](https://us.metamath.org/mpeuni/pm2.01.html)  
+
+```bash
+
+```
+
+### bijust0
+
+* (203) [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
+
+```bash
+
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  
@@ -3697,16 +3792,5 @@ wff 𝜑
 ### Pending...
 
 
-* (145) [con1d](https://us.metamath.org/mpeuni/con1d.html)  
-* (147) [con1i](https://us.metamath.org/mpeuni/con1i.html)  
-* (154) [con3i](https://us.metamath.org/mpeuni/con3i.html)  
-* (158) [nsyl4](https://us.metamath.org/mpeuni/nsyl4.html)  
-* (179) [pm2.61d](https://us.metamath.org/mpeuni/pm2.61d.html)  
-* (180) [pm2.61d1](https://us.metamath.org/mpeuni/pm2.61d1.html)  
-* (182) [pm2.61i](https://us.metamath.org/mpeuni/pm2.61i.html)  
-* (186) [ja](https://us.metamath.org/mpeuni/ja.html)  
-* (193) [pm2.65i](https://us.metamath.org/mpeuni/pm2.65i.html)  
-* (199) [mt2](https://us.metamath.org/mpeuni/mt2.html)  
-* (188) [pm2.01](https://us.metamath.org/mpeuni/pm2.01.html)  
-* (203) [bijust0](https://us.metamath.org/mpeuni/bijust0.html) (y todas sus dependencias!)    
+
 

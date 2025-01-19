@@ -4088,6 +4088,14 @@ wff ( 𝜑 → 𝜑 )
 ✅️ Prueba correcta
 ```
 
+### bijust
+
+* [bijust](https://us.metamath.org/mpeuni/bijust.html)  
+
+```bash
+
+```
+
 ## TODO
 
 🚧️ TODO 🚧️  

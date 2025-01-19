@@ -3759,7 +3759,27 @@ wff 𝜑
 * (154) [con3i](https://us.metamath.org/mpeuni/con3i.html)  
 
 ```bash
+───────────────┤ TEOREMA con3i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+─────────────
+⊢ ( ¬𝜓 → ¬𝜑 )
 
+🟢️ Paso 1: id
+wff ¬𝜓
+─────────────
+⊢ ( ¬𝜓 → ¬𝜓 )
+
+🟢️ Paso 2: nsyl
+wff ¬𝜓
+wff 𝜓
+wff 𝜑
+⊢ ( ¬𝜓 → ¬𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+─────────────
+⊢ ( ¬𝜓 → ¬𝜑 )
+✅️ Prueba correcta
 ```
 
 ### nsyl4

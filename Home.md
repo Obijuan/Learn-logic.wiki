@@ -3786,6 +3786,17 @@ wff 𝜑
 
 * (158) [nsyl4](https://us.metamath.org/mpeuni/nsyl4.html)  
 
+He tenido que ampliar obijuan.mm. Estos son los comandos a poner para decodificar los nuevos teoremas:
+
+save proof idALT /normal
+
+```
+read obijuan.mm
+save proof * /normal
+write source obijuan.mm
+exit
+```
+
 
 ```bash
 

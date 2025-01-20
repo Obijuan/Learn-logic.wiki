@@ -4526,7 +4526,38 @@ wff 𝜑
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  
 
 ```bash
+───────────────┤ TEOREMA 2th ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ 𝜑
+⊢ 𝜓
+───────────
+⊢ ( 𝜑 ↔ 𝜓 )
 
+🟢️ Paso 1: a1i
+wff 𝜓
+wff 𝜑
+⊢ 𝜓
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 2: a1i
+wff 𝜑
+wff 𝜓
+⊢ 𝜑
+───────────
+⊢ ( 𝜓 → 𝜑 )
+
+🟢️ Paso 3: impbii
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜑 )
+───────────
+⊢ ( 𝜑 ↔ 𝜓 )
+✅️ Prueba correcta
 ```
 
 ### notnotb

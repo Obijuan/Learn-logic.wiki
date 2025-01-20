@@ -4186,17 +4186,52 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 * (152) [con3d](https://us.metamath.org/mpeuni/con3d.html)  
 
 ```bash
+───────────────┤ TEOREMA con3d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
 
+🟢️ Paso 1: notnotr
+wff 𝜓
+─────────────
+⊢ ( ¬¬𝜓 → 𝜓 )
+
+🟢️ Paso 2: syl5
+wff ¬¬𝜓
+wff 𝜓
+wff 𝜑
+wff 𝜒
+⊢ ( ¬¬𝜓 → 𝜓 )
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬¬𝜓 → 𝜒 ) )
+
+🟢️ Paso 3: con1d
+wff 𝜑
+wff ¬𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( ¬¬𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+✅️ Prueba correcta
+-----------------------
 ```
 
+### con3rr3
+
+* (155) [con3rr3](https://us.metamath.org/mpeuni/con3rr3.html)  
+
+```bash
+
+```
 
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-
-
-* (155) [con3rr3](https://us.metamath.org/mpeuni/con3rr3.html)  
 * (164) [impi](https://us.metamath.org/mpeuni/impi.html) 
 * (165) [expi](https://us.metamath.org/mpeuni/expi.html) 
 * (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  

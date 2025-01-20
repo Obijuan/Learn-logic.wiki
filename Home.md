@@ -4564,7 +4564,29 @@ wff 𝜓
 
 
 ```bash
+───────────────┤ TEOREMA notnotb ├────────────────
+wff 𝜑
+─────────────
+⊢ ( 𝜑 ↔ ¬¬𝜑 )
 
+🟢️ Paso 1: notnot
+wff 𝜑
+─────────────
+⊢ ( 𝜑 → ¬¬𝜑 )
+
+🟢️ Paso 2: notnotr
+wff 𝜑
+─────────────
+⊢ ( ¬¬𝜑 → 𝜑 )
+
+🟢️ Paso 3: impbii
+wff 𝜑
+wff ¬¬𝜑
+⊢ ( 𝜑 → ¬¬𝜑 )
+⊢ ( ¬¬𝜑 → 𝜑 )
+─────────────
+⊢ ( 𝜑 ↔ ¬¬𝜑 )
+✅️ Prueba correcta
 ```
 
 ### con34b
@@ -4572,7 +4594,6 @@ wff 𝜓
 * (315) [con34b](https://us.metamath.org/mpeuni/con34b.html)  
 
 ```bash
-
 
 ```
 

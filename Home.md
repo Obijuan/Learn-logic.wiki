@@ -4183,7 +4183,7 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 
 ### com12
 
-* (32) [com12](https://us.metamath.org/mpeuni/com12.html)  
+* (152) [con3d](https://us.metamath.org/mpeuni/con3d.html)  
 
 ```bash
 
@@ -4195,7 +4195,7 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 🚧️ TODO 🚧️  
 
 
-* (152) [con3d](https://us.metamath.org/mpeuni/con3d.html)  
+
 * (155) [con3rr3](https://us.metamath.org/mpeuni/con3rr3.html)  
 * (164) [impi](https://us.metamath.org/mpeuni/impi.html) 
 * (165) [expi](https://us.metamath.org/mpeuni/expi.html) 

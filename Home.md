@@ -4687,6 +4687,13 @@ wff ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
 
 ### Pending...
 
+* (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
+* (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  
+* (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
+* (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  
+* (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
+* (800) [pm3.35](https://us.metamath.org/mpeuni/pm3.35.html)  
+
 🚧️ TODO 🚧️  
 
 

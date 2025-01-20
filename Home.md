@@ -4724,9 +4724,50 @@ wff ( 𝜒 → 𝜏 )
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### syl2imc
 
 * (41) [syl2imc](https://us.metamath.org/mpeuni/syl2imc.html)  
+
+```bash
+───────────────┤ TEOREMA syl2imc ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → 𝜃 )
+⊢ ( 𝜓 → ( 𝜃 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜏 ) )
+
+🟢️ Paso 1: syl2im
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → 𝜃 )
+⊢ ( 𝜓 → ( 𝜃 → 𝜏 ) )
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+
+🟢️ Paso 2: com12
+wff 𝜑
+wff 𝜒
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+⊢ ( 𝜒 → ( 𝜑 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜏 ) )
+✅️ Prueba correcta
+-----------------------
+```
+
+### Pending...
+
 * (52) [pm2.43i](https://us.metamath.org/mpeuni/pm2.43i.html)  
 * (64) [imim3i](https://us.metamath.org/mpeuni/imim3i.html)  
 * (70) [syl6c](https://us.metamath.org/mpeuni/syl6c.html)  

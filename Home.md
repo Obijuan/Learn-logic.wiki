@@ -4651,6 +4651,8 @@ wff ( ¬𝜓 → ¬𝜑 )
 
 Llega el momento de introducir el operador ∧ y sus teoremas derivados
 
+Este operador se define como `¬( 𝜑 → ¬𝜓 )`. La fórmula `(𝜑 ∧ 𝜓)` se sustituye por la indicada
+
 ### wa
 
 * [wa](https://us.metamath.org/mpeuni/wa.html)  
@@ -4663,6 +4665,16 @@ wff 𝜓
 wff ( 𝜑 ∧ 𝜓 )
 ✅️ Prueba correcta
 ```
+
+### df-an 
+
+* [df-an](https://us.metamath.org/mpeuni/df-an.html)  
+
+
+```bash
+
+```
+
 
 ### Pending...
 

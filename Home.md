@@ -4684,10 +4684,48 @@ wff ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
 ✅️ Prueba correcta
 ```
 
+### syl2im
+
+* (40) [syl2im](https://us.metamath.org/mpeuni/syl2im.html)  
+
+```bash
+───────────────┤ TEOREMA syl2im ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜒 → 𝜃 )
+⊢ ( 𝜓 → ( 𝜃 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+
+🟢️ Paso 1: syl5
+wff 𝜒
+wff 𝜃
+wff 𝜓
+wff 𝜏
+⊢ ( 𝜒 → 𝜃 )
+⊢ ( 𝜓 → ( 𝜃 → 𝜏 ) )
+⊢ ( 𝜓 → ( 𝜒 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜓 → ( 𝜒 → 𝜏 ) )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜏 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → ( 𝜒 → 𝜏 ) )
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜏 ) )
+✅️ Prueba correcta
+```
 
 ### Pending...
 
-* (40) [syl2im](https://us.metamath.org/mpeuni/syl2im.html)  
 * (41) [syl2imc](https://us.metamath.org/mpeuni/syl2imc.html)  
 * (52) [pm2.43i](https://us.metamath.org/mpeuni/pm2.43i.html)  
 * (64) [imim3i](https://us.metamath.org/mpeuni/imim3i.html)  

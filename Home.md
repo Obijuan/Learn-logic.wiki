@@ -4225,14 +4225,48 @@ wff 𝜒
 * (155) [con3rr3](https://us.metamath.org/mpeuni/con3rr3.html)  
 
 ```bash
+───────────────┤ TEOREMA con3rr3 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( ¬𝜒 → ( 𝜑 → ¬𝜓 ) )
+
+🟢️ Paso 1: con3d
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+
+🟢️ Paso 2: com12
+wff 𝜑
+wff ¬𝜒
+wff ¬𝜓
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+─────────────────────
+⊢ ( ¬𝜒 → ( 𝜑 → ¬𝜓 ) )
+✅️ Prueba correcta
+-----------------------
+```
+
+### impi
+
+* (164) [impi](https://us.metamath.org/mpeuni/impi.html) 
+
+```bash
 
 ```
+
 
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-* (164) [impi](https://us.metamath.org/mpeuni/impi.html) 
+
 * (165) [expi](https://us.metamath.org/mpeuni/expi.html) 
 * (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  

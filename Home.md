@@ -4466,15 +4466,45 @@ wff ( 𝜑 ↔ 𝜓 )
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
 
 ```bash
+───────────────┤ TEOREMA impbii ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜑 )
+───────────
+⊢ ( 𝜑 ↔ 𝜓 )
+
+🟢️ Paso 1: impbi
+wff 𝜑
+wff 𝜓
+───────────────────────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) → ( ( 𝜓 → 𝜑 ) → ( 𝜑 ↔ 𝜓 ) ) )
+
+🟢️ Paso 2: mp2
+wff ( 𝜑 → 𝜓 )
+wff ( 𝜓 → 𝜑 )
+wff ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜑 )
+⊢ ( ( 𝜑 → 𝜓 ) → ( ( 𝜓 → 𝜑 ) → ( 𝜑 ↔ 𝜓 ) ) )
+───────────────────────────────────────────
+⊢ ( 𝜑 ↔ 𝜓 )
+✅️ Prueba correcta
+```
+
+### biid
+
+* (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
+
+```bash
 
 ```
+
 
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-
-* (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  
 * (314) [notnotb](https://us.metamath.org/mpeuni/notnotb.html)  
 * (315) [con34b](https://us.metamath.org/mpeuni/con34b.html)  

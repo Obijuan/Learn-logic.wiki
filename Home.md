@@ -4187,7 +4187,7 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 * (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  
 * (314) [notnotb](https://us.metamath.org/mpeuni/notnotb.html)  
-
+* (315) [con34b](https://us.metamath.org/mpeuni/con34b.html)  
 
 
 

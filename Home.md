@@ -4647,6 +4647,17 @@ wff ( ¬𝜓 → ¬𝜑 )
 ⊢ ( ( 𝜑 → 𝜓 ) ↔ ( ¬𝜓 → ¬𝜑 ) )
 ✅️ Prueba correcta
 ```
+### Operador AND (∧)
+
+Llega el momento de introducir el operador ∧ y sus teoremas derivados
+
+### wa
+
+* [wa](https://us.metamath.org/mpeuni/wa.html)  
+
+```bash
+
+```
 
 ### Pending...
 

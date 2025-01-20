@@ -4181,7 +4181,7 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 
 ## 2025-01-19
 
-### com12
+### com3d
 
 * (152) [con3d](https://us.metamath.org/mpeuni/con3d.html)  
 

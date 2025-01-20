@@ -4183,7 +4183,14 @@ wff ¬( ( ( 𝜑 ↔ 𝜓 ) → ¬( ( 𝜑 → 𝜓 ) → ¬( 𝜓 → 𝜑 ) ) 
 
 🚧️ TODO 🚧️  
 
-
+* (32) [com12](https://us.metamath.org/mpeuni/com12.html) 
+* (152) [con3d](https://us.metamath.org/mpeuni/con3d.html)  
+* (155) [con3rr3](https://us.metamath.org/mpeuni/con3rr3.html)  
+* (164) [impi](https://us.metamath.org/mpeuni/impi.html) 
+* (165) [expi](https://us.metamath.org/mpeuni/expi.html) 
+* (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  
+* (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
+* (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
 * (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  
 * (314) [notnotb](https://us.metamath.org/mpeuni/notnotb.html)  

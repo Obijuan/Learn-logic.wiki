@@ -4393,11 +4393,37 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### simprim
+
+* (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  
+
+```bash
+───────────────┤ TEOREMA simprim ├────────────────
+wff 𝜑
+wff 𝜓
+─────────────────────
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜓 )
+
+🟢️ Paso 1: idd
+wff 𝜑
+wff 𝜓
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜓 ) )
+
+🟢️ Paso 2: impi
+wff 𝜑
+wff 𝜓
+wff 𝜓
+⊢ ( 𝜑 → ( 𝜓 → 𝜓 ) )
+─────────────────────
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜓 )
+✅️ Prueba correcta
+```
+
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-* (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
 * (260) [biid](https://us.metamath.org/mpeuni/biid.html)  

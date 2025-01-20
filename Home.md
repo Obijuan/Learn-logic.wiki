@@ -4461,11 +4461,19 @@ wff ( 𝜑 ↔ 𝜓 )
 ✅️ Prueba correcta
 ```
 
+### impbii
+
+* (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
+
+```bash
+
+```
+
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-* (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
+
 * (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  
 * (314) [notnotb](https://us.metamath.org/mpeuni/notnotb.html)  

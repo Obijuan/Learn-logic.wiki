@@ -4766,9 +4766,39 @@ wff 𝜏
 -----------------------
 ```
 
-### Pending...
+### pm2.43i
 
 * (52) [pm2.43i](https://us.metamath.org/mpeuni/pm2.43i.html)  
+
+```bash
+───────────────┤ TEOREMA pm2.43i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → ( 𝜑 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 1: id
+wff 𝜑
+⊢ ( 𝜑 → 𝜑 )
+───────────
+⊢ ( 𝜑 → 𝜑 )
+
+🟢️ Paso 2: mpd
+wff 𝜑
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜑 )
+⊢ ( 𝜑 → ( 𝜑 → 𝜓 ) )
+⊢ ( 𝜑 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → 𝜓 )
+✅️ Prueba correcta
+```
+
+
+### Pending...
+
 * (64) [imim3i](https://us.metamath.org/mpeuni/imim3i.html)  
 * (70) [syl6c](https://us.metamath.org/mpeuni/syl6c.html)  
 * (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  

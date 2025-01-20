@@ -4420,11 +4420,18 @@ wff 𝜓
 ✅️ Prueba correcta
 ```
 
+### impbi
+
+* (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
+
+```bash
+
+```
+
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-* (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 
 * (260) [biid](https://us.metamath.org/mpeuni/biid.html)  
 * (263) [2th](https://us.metamath.org/mpeuni/2th.html)  

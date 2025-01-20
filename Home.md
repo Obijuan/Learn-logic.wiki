@@ -4694,6 +4694,18 @@ wff ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
 * (800) [pm3.35](https://us.metamath.org/mpeuni/pm3.35.html)  
 
+### Operador or
+
+* (844) [wo](https://us.metamath.org/mpeuni/wo.html)  
+* (845) [df-or](https://us.metamath.org/mpeuni/df-or.html)  
+* (867) [orcom](https://us.metamath.org/mpeuni/orcom.html)  
+* (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
+* (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
+
+### Operaciones combinadas
+* (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  
+
+
 🚧️ TODO 🚧️  
 
 

@@ -4368,6 +4368,31 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### idd
+
+* (22) [idd](https://us.metamath.org/mpeuni/idd.html)  
+
+```bash
+───────────────┤ TEOREMA idd ├────────────────
+wff 𝜑
+wff 𝜓
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜓 ) )
+
+🟢️ Paso 1: id
+wff 𝜓
+───────────
+⊢ ( 𝜓 → 𝜓 )
+
+🟢️ Paso 2: a1i
+wff ( 𝜓 → 𝜓 )
+wff 𝜑
+⊢ ( 𝜓 → 𝜓 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
 ### Pending...
 
 🚧️ TODO 🚧️  

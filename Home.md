@@ -4284,6 +4284,22 @@ wff ( 𝜑 → ¬𝜓 )
 -----------------------
 ```
 
+### pm2.27
+
+* (42) [pm2.27](https://us.metamath.org/mpeuni/pm2.27.html)  
+
+```bash
+
+```
+
+### pm3.2im
+
+* (160) [pm3.2im](https://us.metamath.org/mpeuni/pm3.2im.html)  
+
+```bash
+
+```
+
 ### expi
 
 * (165) [expi](https://us.metamath.org/mpeuni/expi.html) 

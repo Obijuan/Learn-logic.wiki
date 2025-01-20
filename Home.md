@@ -4656,7 +4656,12 @@ Llega el momento de introducir el operador ∧ y sus teoremas derivados
 * [wa](https://us.metamath.org/mpeuni/wa.html)  
 
 ```bash
-
+───────────────┤ TEOREMA wa ├────────────────
+wff 𝜑
+wff 𝜓
+─────────────
+wff ( 𝜑 ∧ 𝜓 )
+✅️ Prueba correcta
 ```
 
 ### Pending...

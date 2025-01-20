@@ -4284,13 +4284,18 @@ wff ( 𝜑 → ¬𝜓 )
 -----------------------
 ```
 
+### expi
+
+* (165) [expi](https://us.metamath.org/mpeuni/expi.html) 
+
+```bash
+
+```
 
 ### Pending...
 
 🚧️ TODO 🚧️  
 
-
-* (165) [expi](https://us.metamath.org/mpeuni/expi.html) 
 * (166) [simprim](https://us.metamath.org/mpeuni/simprim.html)  
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html) 

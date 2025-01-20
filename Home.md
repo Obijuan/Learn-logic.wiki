@@ -4804,7 +4804,6 @@ wff 𝜓
 * (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  
 * (86) [com23](https://us.metamath.org/mpeuni/com23.html)  
 * (108) [pm2.86d](https://us.metamath.org/mpeuni/pm2.86d.html)  
-* (115) [](https://us.metamath.org/mpeuni/con4bid.html)  
 * (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html)  

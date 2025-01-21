@@ -5136,12 +5136,40 @@ wff 𝜃
 * (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  
 
 ```bash
+───────────────┤ TEOREMA simplim ├────────────────
+wff 𝜑
+wff 𝜓
+────────────────────
+⊢ ( ¬( 𝜑 → 𝜓 ) → 𝜑 )
+
+🟢️ Paso 1: pm2.21
+wff 𝜑
+wff 𝜓
+⊢ ( ¬𝜑 → ( 𝜑 → 𝜓 ) )
+────────────────────
+⊢ ( ¬𝜑 → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 2: con1i
+wff 𝜑
+wff ( 𝜑 → 𝜓 )
+⊢ ( ¬𝜑 → ( 𝜑 → 𝜓 ) )
+⊢ ( ¬( 𝜑 → 𝜓 ) → 𝜑 )
+────────────────────
+⊢ ( ¬( 𝜑 → 𝜓 ) → 𝜑 )
+✅️ Prueba correcta
+```
+
+### impbidd
+
+* (209) [impbidd](https://us.metamath.org/mpeuni/impbidd.html)
+
+```bash
 
 ```
 
+
 ### Pending...
 
-* (209) [impbidd](https://us.metamath.org/mpeuni/impbidd.html)
 * (210) [impbid21d](https://us.metamath.org/mpeuni/impbid21d.html)    
 * (211) [impbid](https://us.metamath.org/mpeuni/impbid.html)  
 * (214) [biimp](https://us.metamath.org/mpeuni/biimp.html)  

@@ -4832,6 +4832,14 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### imim2
+
+* (58) [imim2](https://us.metamath.org/mpeuni/imim2.html)  
+
+```bash
+
+```
+
 ### syldd
 
 * (72) [syldd](https://us.metamath.org/mpeuni/syldd.html)

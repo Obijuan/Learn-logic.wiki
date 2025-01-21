@@ -4832,6 +4832,22 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### syldd
+
+* (72) [syldd](https://us.metamath.org/mpeuni/syldd.html)
+
+```bash
+
+```
+
+### syl5d
+
+* (73) [syl5d](https://us.metamath.org/mpeuni/syl5d.html)  
+
+```bash
+
+```
+
 ### syl6c
 
 * (70) [syl6c](https://us.metamath.org/mpeuni/syl6c.html)  

@@ -5164,13 +5164,47 @@ wff ( 𝜑 → 𝜓 )
 * (209) [impbidd](https://us.metamath.org/mpeuni/impbidd.html)
 
 ```bash
+───────────────┤ TEOREMA impbidd ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜃 → 𝜒 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 ↔ 𝜃 ) ) )
+
+🟢️ Paso 1: impbi
+wff 𝜒
+wff 𝜃
+⊢ ( ( 𝜒 → 𝜃 ) → ( ( 𝜃 → 𝜒 ) → ( 𝜒 ↔ 𝜃 ) ) )
+───────────────────────────────────────────
+⊢ ( ( 𝜒 → 𝜃 ) → ( ( 𝜃 → 𝜒 ) → ( 𝜒 ↔ 𝜃 ) ) )
+
+🟢️ Paso 2: syl6c
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜃 )
+wff ( 𝜃 → 𝜒 )
+wff ( 𝜒 ↔ 𝜃 )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜃 → 𝜒 ) ) )
+⊢ ( ( 𝜒 → 𝜃 ) → ( ( 𝜃 → 𝜒 ) → ( 𝜒 ↔ 𝜃 ) ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 ↔ 𝜃 ) ) )
+───────────────────────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 ↔ 𝜃 ) ) )
+✅️ Prueba correcta
+```
+### impbid21d
+
+* (210) [impbid21d](https://us.metamath.org/mpeuni/impbid21d.html)    
+
+```bash
 
 ```
 
-
 ### Pending...
 
-* (210) [impbid21d](https://us.metamath.org/mpeuni/impbid21d.html)    
 * (211) [impbid](https://us.metamath.org/mpeuni/impbid.html)  
 * (214) [biimp](https://us.metamath.org/mpeuni/biimp.html)  
 * (215) [biimpi](https://us.metamath.org/mpeuni/biimpi.html)  

@@ -5093,13 +5093,55 @@ wff 𝜃
 * (108) [pm2.86d](https://us.metamath.org/mpeuni/pm2.86d.html)  
 
 ```bash
+───────────────┤ TEOREMA pm2.86d ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( ( 𝜓 → 𝜒 ) → ( 𝜓 → 𝜃 ) ) )
+───────────────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+
+🟢️ Paso 1: ax-1
+wff 𝜒
+wff 𝜓
+⊢ ( 𝜒 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 2: syl5
+wff 𝜒
+wff ( 𝜓 → 𝜒 )
+wff 𝜑
+wff ( 𝜓 → 𝜃 )
+⊢ ( 𝜒 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( ( 𝜓 → 𝜒 ) → ( 𝜓 → 𝜃 ) ) )
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+───────────────────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+
+🟢️ Paso 3: com23
+wff 𝜑
+wff 𝜒
+wff 𝜓
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+✅️ Prueba correcta
+```
+### simplim
+
+* (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  
+
+```bash
 
 ```
 
-
 ### Pending...
 
-* (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  
+
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html)  
 * (209) [impbidd](https://us.metamath.org/mpeuni/impbidd.html)

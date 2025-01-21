@@ -5053,10 +5053,52 @@ wff 𝜏
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### com23
 
 * (86) [com23](https://us.metamath.org/mpeuni/com23.html)  
+
+```bash
+───────────────┤ TEOREMA com23 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+
+🟢️ Paso 1: pm2.27
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜒 → ( ( 𝜒 → 𝜃 ) → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜒 → ( ( 𝜒 → 𝜃 ) → 𝜃 ) )
+
+🟢️ Paso 2: syl9
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜃 )
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+⊢ ( 𝜒 → ( ( 𝜒 → 𝜃 ) → 𝜃 ) )
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜒 → ( 𝜓 → 𝜃 ) ) )
+✅️ Prueba correcta
+```
+
+### pm2.86d
+
 * (108) [pm2.86d](https://us.metamath.org/mpeuni/pm2.86d.html)  
+
+```bash
+
+```
+
+
+### Pending...
+
 * (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  
 * (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
 * (208) [impbii](https://us.metamath.org/mpeuni/impbii.html)  

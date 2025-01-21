@@ -4795,11 +4795,45 @@ wff 𝜓
 ⊢ ( 𝜑 → 𝜓 )
 ✅️ Prueba correcta
 ```
+## 2025-01-21
 
+### imim3i
+
+* (64) [imim3i](https://us.metamath.org/mpeuni/imim3i.html)  
+
+```bash
+───────────────┤ TEOREMA imim3i ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────────────────────────────
+⊢ ( ( 𝜃 → 𝜑 ) → ( ( 𝜃 → 𝜓 ) → ( 𝜃 → 𝜒 ) ) )
+
+🟢️ Paso 1: imim2i
+wff 𝜑
+wff ( 𝜓 → 𝜒 )
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( ( 𝜃 → 𝜑 ) → ( 𝜃 → ( 𝜓 → 𝜒 ) ) )
+───────────────────────────────────
+⊢ ( ( 𝜃 → 𝜑 ) → ( 𝜃 → ( 𝜓 → 𝜒 ) ) )
+
+🟢️ Paso 2: a2d
+wff ( 𝜃 → 𝜑 )
+wff 𝜃
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜃 → 𝜑 ) → ( 𝜃 → ( 𝜓 → 𝜒 ) ) )
+⊢ ( ( 𝜃 → 𝜑 ) → ( ( 𝜃 → 𝜓 ) → ( 𝜃 → 𝜒 ) ) )
+───────────────────────────────────────────
+⊢ ( ( 𝜃 → 𝜑 ) → ( ( 𝜃 → 𝜓 ) → ( 𝜃 → 𝜒 ) ) )
+✅️ Prueba correcta
+```
 
 ### Pending...
 
-* (64) [imim3i](https://us.metamath.org/mpeuni/imim3i.html)  
 * (70) [syl6c](https://us.metamath.org/mpeuni/syl6c.html)  
 * (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  
 * (86) [com23](https://us.metamath.org/mpeuni/com23.html)  

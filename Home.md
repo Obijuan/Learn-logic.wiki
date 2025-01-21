@@ -4832,9 +4832,49 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### syl6c
 
 * (70) [syl6c](https://us.metamath.org/mpeuni/syl6c.html)  
+
+```bash
+───────────────┤ TEOREMA syl6c ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( 𝜓 → 𝜃 ) )
+⊢ ( 𝜒 → ( 𝜃 → 𝜏 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜏 ) )
+
+🟢️ Paso 1: syl6
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff ( 𝜃 → 𝜏 )
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜒 → ( 𝜃 → 𝜏 ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜃 → 𝜏 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜃 → 𝜏 ) ) )
+
+🟢️ Paso 2: mpdd
+wff 𝜑
+wff 𝜓
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜓 → 𝜃 ) )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜃 → 𝜏 ) ) )
+⊢ ( 𝜑 → ( 𝜓 → 𝜏 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜏 ) )
+✅️ Prueba correcta
+```
+
+### Pending...
+
 * (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  
 * (86) [com23](https://us.metamath.org/mpeuni/com23.html)  
 * (108) [pm2.86d](https://us.metamath.org/mpeuni/pm2.86d.html)  

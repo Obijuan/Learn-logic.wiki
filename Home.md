@@ -5141,9 +5141,6 @@ wff 𝜃
 
 ### Pending...
 
-
-* (207) [impbi](https://us.metamath.org/mpeuni/impbi.html)  
-* (208) [impbii](https://us.metamath.org/mpeuni/impbii.html)  
 * (209) [impbidd](https://us.metamath.org/mpeuni/impbidd.html)
 * (210) [impbid21d](https://us.metamath.org/mpeuni/impbid21d.html)    
 * (211) [impbid](https://us.metamath.org/mpeuni/impbid.html)  

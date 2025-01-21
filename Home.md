@@ -4831,6 +4831,13 @@ wff 𝜒
 ⊢ ( ( 𝜃 → 𝜑 ) → ( ( 𝜃 → 𝜓 ) → ( 𝜃 → 𝜒 ) ) )
 ✅️ Prueba correcta
 ```
+###
+
+* (57) [imim2d](https://us.metamath.org/mpeuni/imim2d.html)  
+
+```bash
+
+```
 
 ### imim2
 

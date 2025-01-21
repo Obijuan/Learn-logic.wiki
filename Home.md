@@ -5015,11 +5015,46 @@ wff 𝜏
 ✅️ Prueba correcta
 ```
 
+### syl9
 
+* (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  
+
+```bash
+───────────────┤ TEOREMA syl9 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜃 → ( 𝜒 → 𝜏 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜓 → 𝜏 ) ) )
+
+🟢️ Paso 1: a1i
+wff ( 𝜃 → ( 𝜒 → 𝜏 ) )
+wff 𝜑
+⊢ ( 𝜃 → ( 𝜒 → 𝜏 ) )
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜒 → 𝜏 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜒 → 𝜏 ) ) )
+
+🟢️ Paso 2: syl5d
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜒 → 𝜏 ) ) )
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜓 → 𝜏 ) ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜃 → ( 𝜓 → 𝜏 ) ) )
+✅️ Prueba correcta
+```
 
 ### Pending...
 
-* (77) [syl9](https://us.metamath.org/mpeuni/syl9.html)  
 * (86) [com23](https://us.metamath.org/mpeuni/com23.html)  
 * (108) [pm2.86d](https://us.metamath.org/mpeuni/pm2.86d.html)  
 * (167) [simplim](https://us.metamath.org/mpeuni/simplim.html)  

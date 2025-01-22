@@ -5664,12 +5664,51 @@ wff ( 𝜓 → 𝜑 )
 ✅️ Prueba correcta
 ```
 
+### bicom1
+
+* (220) [bicom1](https://us.metamath.org/mpeuni/bicom1.html)  
+
+```bash
+───────────────┤ TEOREMA bicom1 ├────────────────
+wff 𝜑
+wff 𝜓
+───────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜓 ↔ 𝜑 ) )
+
+🟢️ Paso 1: biimpr
+wff 𝜑
+wff 𝜓
+───────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜓 → 𝜑 ) )
+
+🟢️ Paso 2: biimp
+wff 𝜑
+wff 𝜓
+───────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 3: impbid
+wff ( 𝜑 ↔ 𝜓 )
+wff 𝜓
+wff 𝜑
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜓 → 𝜑 ) )
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜑 → 𝜓 ) )
+───────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜓 ↔ 𝜑 ) )
+✅️ Prueba correcta
+```
+
+### bicom
+
+* (221) [bicom](https://us.metamath.org/mpeuni/bicom.html)  
+
+```bash
+
+```
+
 
 ### Pending...
 
-
-* (220) [bicom1](https://us.metamath.org/mpeuni/bicom1.html)  
-* (221) [bicom](https://us.metamath.org/mpeuni/bicom.html)  
 * (222) [bicomd](https://us.metamath.org/mpeuni/bicomd.html)
 * (223) [bicomi](https://us.metamath.org/mpeuni/bicomi.html)  
 * (222) [bicomd](https://us.metamath.org/mpeuni/bicomd.html)  

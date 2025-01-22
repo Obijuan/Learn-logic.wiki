@@ -5787,9 +5787,9 @@ wff ( 𝜓 ↔ 𝜑 )
 ✅️ Prueba correcta
 ```
 
-### bicomd
+### impcon4bid
 
-* (222) [bicomd](https://us.metamath.org/mpeuni/bicomd.html)  
+* (226) [impcon4bid](https://us.metamath.org/mpeuni/impcon4bid.html)  
 
 ```bash
 
@@ -5797,7 +5797,6 @@ wff ( 𝜓 ↔ 𝜑 )
 
 ### Pending...
 
-* (226) [impcon4bid](https://us.metamath.org/mpeuni/impcon4bid.html)  
 * (227) [biimpri](https://us.metamath.org/mpeuni/biimpri.html)  
 * (228) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
 * (229) [mpbi](https://us.metamath.org/mpeuni/mpbi.html)  

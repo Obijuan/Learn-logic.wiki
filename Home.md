@@ -5444,6 +5444,80 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### mto
+
+* (196) [mto](https://us.metamath.org/mpeuni/mto.html)  
+
+```bash
+───────────────┤ TEOREMA mto ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ¬𝜓
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ ¬𝜑
+
+🟢️ Paso 1: a1i
+wff ¬𝜓
+wff 𝜑
+⊢ ¬𝜓
+────────────
+⊢ ( 𝜑 → ¬𝜓 )
+
+🟢️ Paso 2: pm2.65i
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 → ¬𝜓 )
+────────────
+⊢ ¬𝜑
+✅️ Prueba correcta
+```
+
+### pm2.21i
+
+* (119) [pm2.21i](https://us.metamath.org/mpeuni/pm2.21i.html)  
+
+```bash
+───────────────┤ TEOREMA pm2.21i ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ¬𝜑
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 1: a1i
+wff ¬𝜑
+wff ¬𝜓
+⊢ ¬𝜑
+─────────────
+⊢ ( ¬𝜓 → ¬𝜑 )
+
+🟢️ Paso 2: con4i
+wff 𝜓
+wff 𝜑
+⊢ ( ¬𝜓 → ¬𝜑 )
+─────────────
+⊢ ( 𝜑 → 𝜓 )
+✅️ Prueba correcta
+```
+
+### notnotri
+
+* (131) [notnotri](https://us.metamath.org/mpeuni/notnotri.html)  
+
+```bash
+
+```
+
+### mt3
+
+* (200) [mt3](https://us.metamath.org/mpeuni/mt3.html)  
+
+```bash
+
+```
+
 ### dfbi1
 
 * (212) [dfbi1](https://us.metamath.org/mpeuni/dfbi1.html)  

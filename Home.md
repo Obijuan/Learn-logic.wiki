@@ -6071,12 +6071,47 @@ wff 𝜃
 * (245) [syl5ibr](https://us.metamath.org/mpeuni/syl5ibr.html)  
 
 ```bash
+───────────────┤ TEOREMA syl5ibr ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → 𝜃 )
+⊢ ( 𝜒 → ( 𝜓 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 1: bicomd
+wff 𝜒
+wff 𝜓
+wff 𝜃
+⊢ ( 𝜒 → ( 𝜓 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜃 ↔ 𝜓 ) )
+
+🟢️ Paso 2: syl5ib
+wff 𝜑
+wff 𝜃
+wff 𝜒
+wff 𝜓
+⊢ ( 𝜑 → 𝜃 )
+⊢ ( 𝜒 → ( 𝜃 ↔ 𝜓 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+### biimprd
+
+* (247) [biimprd](https://us.metamath.org/mpeuni/biimprd.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (247) [biimprd](https://us.metamath.org/mpeuni/biimprd.html)  
+
 * (269) [pm5.74](https://us.metamath.org/mpeuni/pm5.74.html)  
 * (270) [pm5.74i](https://us.metamath.org/mpeuni/pm5.74i.html) 
 * (271) [pm5.74ri](https://us.metamath.org/mpeuni/pm5.74ri.html)  

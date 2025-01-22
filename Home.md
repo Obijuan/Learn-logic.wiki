@@ -5385,12 +5385,43 @@ wff 𝜒
 * (217) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
 
 ```bash
+───────────────┤ TEOREMA sylib ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+
+🟢️ Paso 1: biimpi
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜓 → 𝜒 )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+✅️ Prueba correcta
+```
+
+### sylbb
+
+* (218) [sylbb](https://us.metamath.org/mpeuni/sylbb.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (218) [sylbb](https://us.metamath.org/mpeuni/sylbb.html)  
 * (219) [biimpr](https://us.metamath.org/mpeuni/biimpr.html)  
 * (220) [bicom1](https://us.metamath.org/mpeuni/bicom1.html)  
 * (221) [bicom](https://us.metamath.org/mpeuni/bicom.html)  

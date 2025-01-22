@@ -6005,7 +6005,29 @@ wff 𝜑
 * (228) [biimpd](https://us.metamath.org/mpeuni/biimpd.html)  
 
 ```bash
+───────────────┤ TEOREMA biimpd ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
 
+🟢️ Paso 1: biimp
+wff 𝜓
+wff 𝜒
+───────────────────────────
+⊢ ( ( 𝜓 ↔ 𝜒 ) → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff ( 𝜓 ↔ 𝜒 )
+wff ( 𝜓 → 𝜒 )
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( ( 𝜓 ↔ 𝜒 ) → ( 𝜓 → 𝜒 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+✅️ Prueba correcta
 ```
 
 ### syl5ib

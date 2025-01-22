@@ -5973,13 +5973,44 @@ wff 𝜒
 * (235) [sylbbr](https://us.metamath.org/mpeuni/sylbbr.html)  
 
 ```bash
+───────────────┤ TEOREMA sylbbr ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜒 → 𝜑 )
+
+🟢️ Paso 1: biimpri
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜒 → 𝜓 )
+
+🟢️ Paso 2: sylibr
+wff 𝜒
+wff 𝜓
+wff 𝜑
+⊢ ( 𝜒 → 𝜓 )
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜒 → 𝜑 )
+✅️ Prueba correcta
+```
+
+### syl5ib
+
+* (243) [syl5ib](https://us.metamath.org/mpeuni/syl5ib.html)  
+
+```bash
 
 ```
 
+
 ### Pending...
 
-
-* (243) [syl5ib](https://us.metamath.org/mpeuni/syl5ib.html)  
 * (245) [syl5ibr](https://us.metamath.org/mpeuni/syl5ibr.html)  
 * (247) [biimprd](https://us.metamath.org/mpeuni/biimprd.html)  
 * (269) [pm5.74](https://us.metamath.org/mpeuni/pm5.74.html)  

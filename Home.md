@@ -6000,6 +6000,14 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### biimpd
+
+* (228) [biimpd](https://us.metamath.org/mpeuni/biimpd.html)  
+
+```bash
+
+```
+
 ### syl5ib
 
 * (243) [syl5ib](https://us.metamath.org/mpeuni/syl5ib.html)  

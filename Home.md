@@ -5911,12 +5911,41 @@ wff 𝜓
 * (230) [mpbir](https://us.metamath.org/mpeuni/mpbir.html)  
 
 ```bash
+───────────────┤ TEOREMA mpbir ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ 𝜑
+
+🟢️ Paso 1: biimpri
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜓 → 𝜑 )
+
+🟢️ Paso 2: ax-mp
+wff 𝜓
+wff 𝜑
+⊢ 𝜓
+⊢ ( 𝜓 → 𝜑 )
+───────────
+⊢ 𝜑
+✅️ Prueba correcta
+```
+
+### sylibr
+
+* (233) [sylibr](https://us.metamath.org/mpeuni/sylibr.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (233) [sylibr](https://us.metamath.org/mpeuni/sylibr.html)  
 * (235) [sylbbr](https://us.metamath.org/mpeuni/sylbbr.html)  
 * (243) [syl5ib](https://us.metamath.org/mpeuni/syl5ib.html)  
 * (245) [syl5ibr](https://us.metamath.org/mpeuni/syl5ibr.html)  

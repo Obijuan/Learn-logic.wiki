@@ -5853,12 +5853,41 @@ wff 𝜑
 * (228) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
 
 ```bash
+───────────────┤ TEOREMA biimpri ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜓 → 𝜑 )
+
+🟢️ Paso 1: bicomi
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜓 ↔ 𝜑 )
+
+🟢️ Paso 2: biimpi
+wff 𝜓
+wff 𝜑
+⊢ ( 𝜓 ↔ 𝜑 )
+───────────
+⊢ ( 𝜓 → 𝜑 )
+✅️ Prueba correcta
+```
+
+### mpbi
+
+* (229) [mpbi](https://us.metamath.org/mpeuni/mpbi.html)  
+
+```bash
 
 ```
 
+
 ### Pending...
 
-* (229) [mpbi](https://us.metamath.org/mpeuni/mpbi.html)  
+
 * (230) [mpbir](https://us.metamath.org/mpeuni/mpbir.html)  
 * (233) [sylibr](https://us.metamath.org/mpeuni/sylibr.html)  
 * (235) [sylbbr](https://us.metamath.org/mpeuni/sylbbr.html)  

@@ -5537,7 +5537,27 @@ wff 𝜓
 * (131) [notnotri](https://us.metamath.org/mpeuni/notnotri.html)  
 
 ```bash
+───────────────┤ TEOREMA notnotri ├────────────────
+wff 𝜑
+⊢ ¬¬𝜑
+─────
+⊢ 𝜑
 
+🟢️ Paso 1: pm2.21i
+wff ¬𝜑
+wff ¬¬¬𝜑
+⊢ ¬¬𝜑
+───────────────
+⊢ ( ¬𝜑 → ¬¬¬𝜑 )
+
+🟢️ Paso 2: mt4
+wff ¬¬𝜑
+wff 𝜑
+⊢ ¬¬𝜑
+⊢ ( ¬𝜑 → ¬¬¬𝜑 )
+───────────────
+⊢ 𝜑
+✅️ Prueba correcta
 ```
 
 ### mt3

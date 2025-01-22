@@ -5348,11 +5348,48 @@ wff ( 𝜑 → 𝜓 )
 ✅️ Prueba correcta
 ```
 
-### Pending...
-
+### sylbi
 
 * (216) [sylbi](https://us.metamath.org/mpeuni/sylbi.html)  
+
+```bash
+───────────────┤ TEOREMA sylbi ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+
+🟢️ Paso 1: biimpi
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+✅️ Prueba correcta
+```
+
+### sylib
+
 * (217) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
+
+```bash
+
+```
+
+### Pending...
+
 * (218) [sylbb](https://us.metamath.org/mpeuni/sylbb.html)  
 * (219) [biimpr](https://us.metamath.org/mpeuni/biimpr.html)  
 * (220) [bicom1](https://us.metamath.org/mpeuni/bicom1.html)  

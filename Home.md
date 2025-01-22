@@ -5735,14 +5735,40 @@ wff ( 𝜓 ↔ 𝜑 )
 * (222) [bicomd](https://us.metamath.org/mpeuni/bicomd.html)
 
 ```bash
+───────────────┤ TEOREMA bicomd ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜓 ) )
+
+🟢️ Paso 1: bicom
+wff 𝜓
+wff 𝜒
+───────────────────────────
+⊢ ( ( 𝜓 ↔ 𝜒 ) ↔ ( 𝜒 ↔ 𝜓 ) )
+
+🟢️ Paso 2: sylib
+wff 𝜑
+wff ( 𝜓 ↔ 𝜒 )
+wff ( 𝜒 ↔ 𝜓 )
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( ( 𝜓 ↔ 𝜒 ) ↔ ( 𝜒 ↔ 𝜓 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜓 ) )
+✅️ Prueba correcta
+```
+### bicomi
+
+* (223) [bicomi](https://us.metamath.org/mpeuni/bicomi.html)  
+
+```bash
 
 ```
 
-
 ### Pending...
 
-
-* (223) [bicomi](https://us.metamath.org/mpeuni/bicomi.html)  
 * (222) [bicomd](https://us.metamath.org/mpeuni/bicomd.html)  
 * (226) [impcon4bid](https://us.metamath.org/mpeuni/impcon4bid.html)  
 * (227) [biimpri](https://us.metamath.org/mpeuni/biimpri.html)  

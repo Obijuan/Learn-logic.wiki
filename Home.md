@@ -6266,12 +6266,41 @@ wff ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
 * (271) [pm5.74ri](https://us.metamath.org/mpeuni/pm5.74ri.html)  
 
 ```bash
+───────────────┤ TEOREMA pm5.74ri ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+
+🟢️ Paso 1: pm5.74
+wff 𝜑
+wff 𝜓
+wff 𝜒
+───────────────────────────────────────────────────
+⊢ ( ( 𝜑 → ( 𝜓 ↔ 𝜒 ) ) ↔ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) ) )
+
+🟢️ Paso 2: mpbir
+wff ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+wff ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
+⊢ ( ( 𝜑 → ( 𝜓 ↔ 𝜒 ) ) ↔ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) ) )
+───────────────────────────────────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+✅️ Prueba correcta
+```
+
+### bitri
+
+* (274) [bitri](https://us.metamath.org/mpeuni/bitri.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (274) [bitri](https://us.metamath.org/mpeuni/bitri.html)  
 * (278) [bitrd](https://us.metamath.org/mpeuni/bitrd.html)  
 * (282) [bitrid](https://us.metamath.org/mpeuni/bitrid.html)  
 * (284) [bitr3id](https://us.metamath.org/mpeuni/bitr3id.html)  

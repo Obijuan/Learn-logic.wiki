@@ -5320,9 +5320,37 @@ wff ( 𝜑 → 𝜓 )
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### biimpi
 
 * (215) [biimpi](https://us.metamath.org/mpeuni/biimpi.html)  
+
+```bash
+───────────────┤ TEOREMA biimpi ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 1: biimp
+wff 𝜑
+wff 𝜓
+───────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜑 → 𝜓 ) )
+
+🟢️ Paso 2: ax-mp
+wff ( 𝜑 ↔ 𝜓 )
+wff ( 𝜑 → 𝜓 )
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( ( 𝜑 ↔ 𝜓 ) → ( 𝜑 → 𝜓 ) )
+───────────────────────────
+⊢ ( 𝜑 → 𝜓 )
+✅️ Prueba correcta
+```
+
+### Pending...
+
+
 * (216) [sylbi](https://us.metamath.org/mpeuni/sylbi.html)  
 * (217) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
 * (218) [sylbb](https://us.metamath.org/mpeuni/sylbb.html)  

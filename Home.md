@@ -5502,6 +5502,36 @@ wff 𝜑
 ✅️ Prueba correcta
 ```
 
+### mt4
+
+* (116) [mt4](https://us.metamath.org/mpeuni/mt4.html)  
+
+```bash
+───────────────┤ TEOREMA mt4 ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ 𝜑
+⊢ ( ¬𝜓 → ¬𝜑 )
+─────────────
+⊢ 𝜓
+
+🟢️ Paso 1: con4i
+wff 𝜓
+wff 𝜑
+⊢ ( ¬𝜓 → ¬𝜑 )
+─────────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 2: ax-mp
+wff 𝜑
+wff 𝜓
+⊢ 𝜑
+⊢ ( 𝜑 → 𝜓 )
+───────────
+⊢ 𝜓
+✅️ Prueba correcta
+```
+
 ### notnotri
 
 * (131) [notnotri](https://us.metamath.org/mpeuni/notnotri.html)  

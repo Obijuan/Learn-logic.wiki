@@ -6106,13 +6106,41 @@ wff 𝜓
 * (247) [biimprd](https://us.metamath.org/mpeuni/biimprd.html)  
 
 ```bash
+───────────────┤ TEOREMA biimprd ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: id
+wff 𝜒
+───────────
+⊢ ( 𝜒 → 𝜒 )
+
+🟢️ Paso 2: syl5ibr
+wff 𝜒
+wff 𝜓
+wff 𝜑
+wff 𝜒
+⊢ ( 𝜒 → 𝜒 )
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+### pm5.74
+
+* (269) [pm5.74](https://us.metamath.org/mpeuni/pm5.74.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-
-* (269) [pm5.74](https://us.metamath.org/mpeuni/pm5.74.html)  
 * (270) [pm5.74i](https://us.metamath.org/mpeuni/pm5.74i.html) 
 * (271) [pm5.74ri](https://us.metamath.org/mpeuni/pm5.74ri.html)  
 * (274) [bitri](https://us.metamath.org/mpeuni/bitri.html)  

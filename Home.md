@@ -5444,6 +5444,14 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
+### dfbi1
+
+* (212) [dfbi1](https://us.metamath.org/mpeuni/dfbi1.html)  
+
+```bash
+
+```
+
 ### biimpr
 
 * (219) [biimpr](https://us.metamath.org/mpeuni/biimpr.html)  

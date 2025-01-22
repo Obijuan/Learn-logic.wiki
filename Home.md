@@ -5792,12 +5792,44 @@ wff ( 𝜓 ↔ 𝜑 )
 * (226) [impcon4bid](https://us.metamath.org/mpeuni/impcon4bid.html)  
 
 ```bash
+───────────────┤ TEOREMA impcon4bid ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+
+🟢️ Paso 1: con4d
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 2: impbid
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( 𝜒 → 𝜓 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+✅️ Prueba correcta
+```
+
+### biimpri
+
+* (227) [biimpri](https://us.metamath.org/mpeuni/biimpri.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (227) [biimpri](https://us.metamath.org/mpeuni/biimpri.html)  
 * (228) [sylib](https://us.metamath.org/mpeuni/sylib.html)  
 * (229) [mpbi](https://us.metamath.org/mpeuni/mpbi.html)  
 * (230) [mpbir](https://us.metamath.org/mpeuni/mpbir.html)  

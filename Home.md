@@ -6296,12 +6296,54 @@ wff ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
 * (274) [bitri](https://us.metamath.org/mpeuni/bitri.html)  
 
 ```bash
+───────────────┤ TEOREMA bitri  ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜑 ↔ 𝜒 )
+
+🟢️ Paso 1: sylbb
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+
+🟢️ Paso 2: sylbbr
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+───────────
+⊢ ( 𝜒 → 𝜑 )
+
+🟢️ Paso 3: impbii
+wff 𝜑
+wff 𝜒
+⊢ ( 𝜑 → 𝜒 )
+⊢ ( 𝜒 → 𝜑 )
+───────────
+⊢ ( 𝜑 ↔ 𝜒 )
+✅️ Prueba correcta
+```
+
+### bitrd
+
+* (278) [bitrd](https://us.metamath.org/mpeuni/bitrd.html)  
+
+```bash
 
 ```
 
+
 ### Pending...
 
-* (278) [bitrd](https://us.metamath.org/mpeuni/bitrd.html)  
 * (282) [bitrid](https://us.metamath.org/mpeuni/bitrid.html)  
 * (284) [bitr3id](https://us.metamath.org/mpeuni/bitr3id.html)  
 * (286) [bitrdi](https://us.metamath.org/mpeuni/bitrdi.html)  

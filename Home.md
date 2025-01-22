@@ -6338,13 +6338,61 @@ wff 𝜒
 * (278) [bitrd](https://us.metamath.org/mpeuni/bitrd.html)  
 
 ```bash
+───────────────┤ TEOREMA bitrd ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜃 ) )
+
+🟢️ Paso 1: pm5.74i
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
+
+🟢️ Paso 2: pm5.74i
+wff 𝜑
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜃 ) )
+───────────────────────────
+⊢ ( ( 𝜑 → 𝜒 ) ↔ ( 𝜑 → 𝜃 ) )
+
+🟢️ Paso 3: bitri
+wff ( 𝜑 → 𝜓 )
+wff ( 𝜑 → 𝜒 )
+wff ( 𝜑 → 𝜃 )
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜒 ) )
+⊢ ( ( 𝜑 → 𝜒 ) ↔ ( 𝜑 → 𝜃 ) )
+───────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜃 ) )
+
+🟢️ Paso 4: pm5.74ri
+wff 𝜑
+wff 𝜓
+wff 𝜃
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜃 ) )
+✅️ Prueba correcta
+```
+
+### bitrid
+
+* (282) [bitrid](https://us.metamath.org/mpeuni/bitrid.html)  
+
+```bash
 
 ```
 
-
 ### Pending...
 
-* (282) [bitrid](https://us.metamath.org/mpeuni/bitrid.html)  
 * (284) [bitr3id](https://us.metamath.org/mpeuni/bitr3id.html)  
 * (286) [bitrdi](https://us.metamath.org/mpeuni/bitrdi.html)  
 * (312) [3bitr3g](https://us.metamath.org/mpeuni/3bitr3g.html)   

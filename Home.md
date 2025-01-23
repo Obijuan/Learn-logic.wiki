@@ -6968,11 +6968,40 @@ wff 𝜒
 * (413) [ex](https://us.metamath.org/mpeuni/ex.html)  
 
 ```bash
+───────────────┤ TEOREMA ex ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
 
+🟢️ Paso 1: df-an
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+
+🟢️ Paso 2: sylbir
+wff ¬( 𝜑 → ¬𝜓 )
+wff ( 𝜑 ∧ 𝜓 )
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+─────────────────────────────
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜒 )
+
+🟢️ Paso 3: expi
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜒 )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+✅️ Prueba correcta
 ```
 
 ### Pending
-
 
 * (414) [expcom](https://us.metamath.org/mpeuni/expcom.html)  
 * (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  

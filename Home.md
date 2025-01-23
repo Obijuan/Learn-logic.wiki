@@ -6781,12 +6781,41 @@ wff 𝜒
 * (335) [imbi2i](https://us.metamath.org/mpeuni/imbi2i.html)  
 
 ```bash
+───────────────┤ TEOREMA imbi2i ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────────────────────
+⊢ ( ( 𝜒 → 𝜑 ) ↔ ( 𝜒 → 𝜓 ) )
+
+🟢️ Paso 1: a1i
+wff ( 𝜑 ↔ 𝜓 )
+wff 𝜒
+⊢ ( 𝜑 ↔ 𝜓 )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 ↔ 𝜓 ) )
+
+🟢️ Paso 2: pm5.74i
+wff 𝜒
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜒 → ( 𝜑 ↔ 𝜓 ) )
+───────────────────────────
+⊢ ( ( 𝜒 → 𝜑 ) ↔ ( 𝜒 → 𝜓 ) )
+✅️ Prueba correcta
+```
+
+### con2bii
+
+* (357) [con2bii](https://us.metamath.org/mpeuni/con2bii.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (357) [con2bii](https://us.metamath.org/mpeuni/con2bii.html)  
 * (400) [imnan](https://us.metamath.org/mpeuni/imnan.html)  
 * (402) [iman](https://us.metamath.org/mpeuni/iman.html)  
 * (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  

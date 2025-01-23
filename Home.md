@@ -6684,10 +6684,16 @@ wff ( ¬𝜑 ↔ ¬𝜓 )
 ⊢ ( ( 𝜑 ↔ 𝜓 ) ↔ ( ¬𝜑 ↔ ¬𝜓 ) )
 ✅️ Prueba correcta
 ```
+### notbii
+
+* (319) [notbii](https://us.metamath.org/mpeuni/notbii.html)   
+
+```bash
+
+```
 
 ### Pending...
 
-* (319) [notbii](https://us.metamath.org/mpeuni/notbii.html)   
 * (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  
 * (334) [xchbinxr](https://us.metamath.org/mpeuni/xchbinxr.html)  
 * (335) [imbi2i](https://us.metamath.org/mpeuni/imbi2i.html)  

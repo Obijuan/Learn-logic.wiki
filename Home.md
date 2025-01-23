@@ -6469,10 +6469,42 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
-### Pending...
-
+### bitrdi
 
 * (286) [bitrdi](https://us.metamath.org/mpeuni/bitrdi.html)  
+
+```bash
+───────────────┤ TEOREMA bitrdi ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( 𝜒 ↔ 𝜃 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜃 ) )
+
+🟢️ Paso 1: a1i
+wff ( 𝜒 ↔ 𝜃 )
+wff 𝜑
+⊢ ( 𝜒 ↔ 𝜃 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜃 ) )
+
+🟢️ Paso 2: bitrd
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( 𝜑 → ( 𝜒 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜃 ) )
+✅️ Prueba correcta
+```
+
+### Pending...
+
 * (312) [3bitr3g](https://us.metamath.org/mpeuni/3bitr3g.html)   
 * (316) [con4bid](https://us.metamath.org/mpeuni/con4bid.html)  
 * (317) [notbid](https://us.metamath.org/mpeuni/notbid.html)  

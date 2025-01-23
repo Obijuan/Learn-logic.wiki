@@ -6595,12 +6595,56 @@ wff 𝜒
 * (317) [notbid](https://us.metamath.org/mpeuni/notbid.html)  
 
 ```bash
+───────────────┤ TEOREMA notbid ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜓 ↔ ¬𝜒 ) )
+
+🟢️ Paso 1: notnotb
+wff 𝜓
+─────────────
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+
+🟢️ Paso 2: notnotb
+wff 𝜒
+─────────────
+⊢ ( 𝜒 ↔ ¬¬𝜒 )
+
+🟢️ Paso 3: 3bitr3g
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff ¬¬𝜓
+wff ¬¬𝜒
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+⊢ ( 𝜒 ↔ ¬¬𝜒 )
+───────────────────────
+⊢ ( 𝜑 → ( ¬¬𝜓 ↔ ¬¬𝜒 ) )
+
+🟢️ Paso 4: con4bid
+wff 𝜑
+wff ¬𝜓
+wff ¬𝜒
+⊢ ( 𝜑 → ( ¬¬𝜓 ↔ ¬¬𝜒 ) )
+───────────────────────
+⊢ ( 𝜑 → ( ¬𝜓 ↔ ¬𝜒 ) )
+✅️ Prueba correcta
+```
+
+### notbi
+
+* (318) [notbi](https://us.metamath.org/mpeuni/notbi.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (318) [notbi](https://us.metamath.org/mpeuni/notbi.html)  
 * (319) [notbii](https://us.metamath.org/mpeuni/notbii.html)   
 * (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  
 * (334) [xchbinxr](https://us.metamath.org/mpeuni/xchbinxr.html)  

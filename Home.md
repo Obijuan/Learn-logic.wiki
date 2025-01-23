@@ -6936,7 +6936,31 @@ wff ¬( 𝜑 ∧ ¬𝜑 )
 * (234) [sylbir](https://us.metamath.org/mpeuni/sylbir.html)  
 
 ```bash
+───────────────┤ TEOREMA sylbir ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜓 ↔ 𝜑 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
 
+🟢️ Paso 1: biimpri
+wff 𝜓
+wff 𝜑
+⊢ ( 𝜓 ↔ 𝜑 )
+───────────
+⊢ ( 𝜑 → 𝜓 )
+
+🟢️ Paso 2: syl
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → 𝜓 )
+⊢ ( 𝜓 → 𝜒 )
+───────────
+⊢ ( 𝜑 → 𝜒 )
+✅️ Prueba correcta
 ```
 
 ### ex

@@ -6433,9 +6433,45 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
-### Pending...
+## 2025-01-23
+
+### bitr3id
 
 * (284) [bitr3id](https://us.metamath.org/mpeuni/bitr3id.html)  
+
+```bash
+───────────────┤ TEOREMA bitr3id ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜓 ↔ 𝜑 )
+⊢ ( 𝜒 → ( 𝜓 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 ↔ 𝜃 ) )
+
+🟢️ Paso 1: bicomi
+wff 𝜓
+wff 𝜑
+⊢ ( 𝜓 ↔ 𝜑 )
+───────────
+⊢ ( 𝜑 ↔ 𝜓 )
+
+🟢️ Paso 2: bitrid
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( 𝜒 → ( 𝜓 ↔ 𝜃 ) )
+───────────────────
+⊢ ( 𝜒 → ( 𝜑 ↔ 𝜃 ) )
+✅️ Prueba correcta
+```
+
+### Pending...
+
+
 * (286) [bitrdi](https://us.metamath.org/mpeuni/bitrdi.html)  
 * (312) [3bitr3g](https://us.metamath.org/mpeuni/3bitr3g.html)   
 * (316) [con4bid](https://us.metamath.org/mpeuni/con4bid.html)  

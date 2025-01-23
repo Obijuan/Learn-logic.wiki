@@ -7164,11 +7164,34 @@ wff ( 𝜓 ∧ 𝜑 )
 * (415) [expdcom](https://us.metamath.org/mpeuni/expdcom.html)  
 
 ```bash
+───────────────┤ TEOREMA expdcom ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( ( 𝜓 ∧ 𝜒 ) → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜓 → ( 𝜒 → ( 𝜑 → 𝜃 ) ) )
 
+🟢️ Paso 1: com12
+wff 𝜑
+wff ( 𝜓 ∧ 𝜒 )
+wff 𝜃
+⊢ ( 𝜑 → ( ( 𝜓 ∧ 𝜒 ) → 𝜃 ) )
+───────────────────────────
+⊢ ( ( 𝜓 ∧ 𝜒 ) → ( 𝜑 → 𝜃 ) )
+
+🟢️ Paso 2: ex
+wff 𝜓
+wff 𝜒
+wff ( 𝜑 → 𝜃 )
+⊢ ( ( 𝜓 ∧ 𝜒 ) → ( 𝜑 → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜓 → ( 𝜒 → ( 𝜑 → 𝜃 ) ) )
+✅️ Prueba correcta
 ```
 
 ### Pending...
-
 
 * (416) [expd](https://us.metamath.org/mpeuni/expd.html)  
 * (421) [exp32](https://us.metamath.org/mpeuni/exp32.html)  

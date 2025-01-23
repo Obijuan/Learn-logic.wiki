@@ -6503,9 +6503,47 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### 3bitr3g
 
 * (312) [3bitr3g](https://us.metamath.org/mpeuni/3bitr3g.html)   
+
+```bash
+───────────────┤ TEOREMA 3bitr3g ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+⊢ ( 𝜓 ↔ 𝜃 )
+⊢ ( 𝜒 ↔ 𝜏 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜃 ↔ 𝜏 ) )
+
+🟢️ Paso 1: bitr3id
+wff 𝜃
+wff 𝜓
+wff 𝜑
+wff 𝜒
+⊢ ( 𝜓 ↔ 𝜃 )
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+───────────────────
+⊢ ( 𝜑 → ( 𝜃 ↔ 𝜒 ) )
+
+🟢️ Paso 2: bitrdi
+wff 𝜑
+wff 𝜃
+wff 𝜒
+wff 𝜏
+⊢ ( 𝜑 → ( 𝜃 ↔ 𝜒 ) )
+⊢ ( 𝜒 ↔ 𝜏 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜃 ↔ 𝜏 ) )
+✅️ Prueba correcta
+```
+
+### Pending...
+
 * (316) [con4bid](https://us.metamath.org/mpeuni/con4bid.html)  
 * (317) [notbid](https://us.metamath.org/mpeuni/notbid.html)  
 * (318) [notbi](https://us.metamath.org/mpeuni/notbi.html)  

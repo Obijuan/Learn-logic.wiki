@@ -7031,11 +7031,46 @@ wff 𝜒
 ⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
 ✅️ Prueba correcta
 ```
+### imp
 
+* (407) [imp](https://us.metamath.org/mpeuni/imp.html)  
+
+```bash
+───────────────┤ TEOREMA imp ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+
+🟢️ Paso 1: df-an
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+
+🟢️ Paso 2: impi
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+─────────────────────
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜒 )
+
+🟢️ Paso 3: sylbi
+wff ( 𝜑 ∧ 𝜓 )
+wff ¬( 𝜑 → ¬𝜓 )
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+⊢ ( ¬( 𝜑 → ¬𝜓 ) → 𝜒 )
+─────────────────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (407) [imp](https://us.metamath.org/mpeuni/imp.html)  
 * (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  
 
 ### pm3.22

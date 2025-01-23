@@ -6931,6 +6931,20 @@ wff ¬( 𝜑 ∧ ¬𝜑 )
 ✅️ Prueba correcta
 ```
 
+### ex
+
+* (413) [ex](https://us.metamath.org/mpeuni/ex.html)  
+
+```bash
+
+```
+
+### Pending
+
+
+* (414) [expcom](https://us.metamath.org/mpeuni/expcom.html)  
+* (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  
+
 ### pm3.22
 
 * (460) [pm3.22](https://us.metamath.org/mpeuni/pm3.22.html)

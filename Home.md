@@ -6931,6 +6931,14 @@ wff ¬( 𝜑 ∧ ¬𝜑 )
 ✅️ Prueba correcta
 ```
 
+### sylbir
+
+* (234) [sylbir](https://us.metamath.org/mpeuni/sylbir.html)  
+
+```bash
+
+```
+
 ### ex
 
 * (413) [ex](https://us.metamath.org/mpeuni/ex.html)  

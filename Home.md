@@ -7355,10 +7355,34 @@ wff 𝜃
 ⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
 ✅️ Prueba correcta
 ```
+### impd
+
+* (411) [impd](https://us.metamath.org/mpeuni/impd.html)  
+
+```bash
+
+```
+
+### Pending
+
+
+* (419) [imp32](https://us.metamath.org/mpeuni/imp32.html)  
+* (420) [exp31](https://us.metamath.org/mpeuni/exp31.html)  
+
+### anasss
+
+* (467) [anasss](https://us.metamath.org/mpeuni/anasss.html)  
+
+### anass
+
+* (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
+
+```bash
+
+```
 
 ### Pending...
 
-* (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
 * (800) [pm3.35](https://us.metamath.org/mpeuni/pm3.35.html)  

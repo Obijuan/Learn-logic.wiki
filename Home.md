@@ -6864,12 +6864,52 @@ wff ( 𝜑 → ¬𝜓 )
 * (402) [iman](https://us.metamath.org/mpeuni/iman.html)  
 
 ```bash
+───────────────┤ TEOREMA iman ├────────────────
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ¬( 𝜑 ∧ ¬𝜓 ) )
+
+🟢️ Paso 1: notnotb
+wff 𝜓
+─────────────
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+
+🟢️ Paso 2: imbi2i
+wff 𝜓
+wff ¬¬𝜓
+wff 𝜑
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+─────────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → ¬¬𝜓 ) )
+
+🟢️ Paso 3: imnan
+wff 𝜑
+wff ¬𝜓
+───────────────────────────────
+⊢ ( ( 𝜑 → ¬¬𝜓 ) ↔ ¬( 𝜑 ∧ ¬𝜓 ) )
+
+🟢️ Paso 4: bitri
+wff ( 𝜑 → 𝜓 )
+wff ( 𝜑 → ¬¬𝜓 )
+wff ¬( 𝜑 ∧ ¬𝜓 )
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ( 𝜑 → ¬¬𝜓 ) )
+⊢ ( ( 𝜑 → ¬¬𝜓 ) ↔ ¬( 𝜑 ∧ ¬𝜓 ) )
+───────────────────────────────
+⊢ ( ( 𝜑 → 𝜓 ) ↔ ¬( 𝜑 ∧ ¬𝜓 ) )
+✅️ Prueba correcta
+```
+
+### pm3.24
+
+* (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
 * (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  

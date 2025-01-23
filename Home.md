@@ -6811,12 +6811,39 @@ wff 𝜓
 * (357) [con2bii](https://us.metamath.org/mpeuni/con2bii.html)  
 
 ```bash
+───────────────┤ TEOREMA con2bii ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ ¬𝜓 )
+────────────
+⊢ ( 𝜓 ↔ ¬𝜑 )
+
+🟢️ Paso 1: notnotb
+wff 𝜓
+─────────────
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+
+🟢️ Paso 2: xchbinxr
+wff 𝜓
+wff ¬𝜓
+wff 𝜑
+⊢ ( 𝜓 ↔ ¬¬𝜓 )
+⊢ ( 𝜑 ↔ ¬𝜓 )
+─────────────
+⊢ ( 𝜓 ↔ ¬𝜑 )
+✅️ Prueba correcta
+```
+
+### imnan
+
+* (400) [imnan](https://us.metamath.org/mpeuni/imnan.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (400) [imnan](https://us.metamath.org/mpeuni/imnan.html)  
 * (402) [iman](https://us.metamath.org/mpeuni/iman.html)  
 * (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
 * (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  

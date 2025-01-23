@@ -6717,14 +6717,43 @@ wff ( ¬𝜑 ↔ ¬𝜓 )
 * (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  
 
 ```bash
+───────────────┤ TEOREMA xchbinx ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 ↔ ¬𝜓 )
+⊢ ( 𝜓 ↔ 𝜒 )
+────────────
+⊢ ( 𝜑 ↔ ¬𝜒 )
+
+🟢️ Paso 1: notbii
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜓 ↔ 𝜒 )
+─────────────
+⊢ ( ¬𝜓 ↔ ¬𝜒 )
+
+🟢️ Paso 2: bitri
+wff 𝜑
+wff ¬𝜓
+wff ¬𝜒
+⊢ ( 𝜑 ↔ ¬𝜓 )
+⊢ ( ¬𝜓 ↔ ¬𝜒 )
+─────────────
+⊢ ( 𝜑 ↔ ¬𝜒 )
+✅️ Prueba correcta
+```
+
+### xchbinxr
+
+* (334) [xchbinxr](https://us.metamath.org/mpeuni/xchbinxr.html)  
+
+```bash
 
 ```
 
-
 ### Pending...
 
-
-* (334) [xchbinxr](https://us.metamath.org/mpeuni/xchbinxr.html)  
 * (335) [imbi2i](https://us.metamath.org/mpeuni/imbi2i.html)  
 * (357) [con2bii](https://us.metamath.org/mpeuni/con2bii.html)  
 * (400) [imnan](https://us.metamath.org/mpeuni/imnan.html)  

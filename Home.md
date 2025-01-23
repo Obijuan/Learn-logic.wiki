@@ -7001,9 +7001,40 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
-### Pending
+### expcom
 
 * (414) [expcom](https://us.metamath.org/mpeuni/expcom.html)  
+
+```bash
+───────────────┤ TEOREMA expcom ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+
+🟢️ Paso 1: ex
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 2: com12
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+───────────────────
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+✅️ Prueba correcta
+```
+
+
+### Pending
+
 * (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  
 
 ### pm3.22

@@ -6905,12 +6905,42 @@ wff ¬( 𝜑 ∧ ¬𝜓 )
 * (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
 
 ```bash
+───────────────┤ TEOREMA pm3.24 ├────────────────
+wff 𝜑
+─────────────
+⊢ ¬( 𝜑 ∧ ¬𝜑 )
+
+🟢️ Paso 1: id
+wff 𝜑
+───────────
+⊢ ( 𝜑 → 𝜑 )
+
+🟢️ Paso 2: iman
+wff 𝜑
+wff 𝜑
+─────────────────────────────
+⊢ ( ( 𝜑 → 𝜑 ) ↔ ¬( 𝜑 ∧ ¬𝜑 ) )
+
+🟢️ Paso 3: mpbi
+wff ( 𝜑 → 𝜑 )
+wff ¬( 𝜑 ∧ ¬𝜑 )
+⊢ ( 𝜑 → 𝜑 )
+⊢ ( ( 𝜑 → 𝜑 ) ↔ ¬( 𝜑 ∧ ¬𝜑 ) )
+─────────────────────────────
+⊢ ¬( 𝜑 ∧ ¬𝜑 )
+✅️ Prueba correcta
+```
+
+### ancom
+
+* (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  

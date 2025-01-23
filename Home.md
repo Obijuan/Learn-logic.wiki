@@ -6689,12 +6689,41 @@ wff ( ¬𝜑 ↔ ¬𝜓 )
 * (319) [notbii](https://us.metamath.org/mpeuni/notbii.html)   
 
 ```bash
+───────────────┤ TEOREMA notbii ├────────────────
+wff 𝜑
+wff 𝜓
+⊢ ( 𝜑 ↔ 𝜓 )
+─────────────
+⊢ ( ¬𝜑 ↔ ¬𝜓 )
+
+🟢️ Paso 1: notbi
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 ↔ 𝜓 ) ↔ ( ¬𝜑 ↔ ¬𝜓 ) )
+
+🟢️ Paso 2: mpbi
+wff ( 𝜑 ↔ 𝜓 )
+wff ( ¬𝜑 ↔ ¬𝜓 )
+⊢ ( 𝜑 ↔ 𝜓 )
+⊢ ( ( 𝜑 ↔ 𝜓 ) ↔ ( ¬𝜑 ↔ ¬𝜓 ) )
+─────────────────────────────
+⊢ ( ¬𝜑 ↔ ¬𝜓 )
+✅️ Prueba correcta
+```
+
+### xchbinx
+
+* (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  
+
+```bash
 
 ```
 
+
 ### Pending...
 
-* (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  
+
 * (334) [xchbinxr](https://us.metamath.org/mpeuni/xchbinxr.html)  
 * (335) [imbi2i](https://us.metamath.org/mpeuni/imbi2i.html)  
 * (357) [con2bii](https://us.metamath.org/mpeuni/con2bii.html)  

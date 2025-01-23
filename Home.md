@@ -7191,9 +7191,24 @@ wff ( 𝜑 → 𝜃 )
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### com3r
+
+* (87) [com3r](https://us.metamath.org/mpeuni/com3r.html)  
+
+```bash
+
+```
+
+### expd
 
 * (416) [expd](https://us.metamath.org/mpeuni/expd.html)  
+
+```bash
+
+```
+
+### Pending...
+
 * (421) [exp32](https://us.metamath.org/mpeuni/exp32.html)  
 * (468) [anassrs](https://us.metamath.org/mpeuni/anassrs.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  

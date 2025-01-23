@@ -6931,6 +6931,14 @@ wff ¬( 𝜑 ∧ ¬𝜑 )
 ✅️ Prueba correcta
 ```
 
+### pm3.22
+
+* (460) [pm3.22](https://us.metamath.org/mpeuni/pm3.22.html)
+
+```bash
+
+```
+
 ### ancom
 
 * (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  

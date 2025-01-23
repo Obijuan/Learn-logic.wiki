@@ -7069,9 +7069,36 @@ wff 𝜒
 ✅️ Prueba correcta
 ```
 
-### Pending
+### ancoms
 
 * (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  
+
+```bash 
+───────────────┤ TEOREMA ancoms ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( ( 𝜓 ∧ 𝜑 ) → 𝜒 )
+
+🟢️ Paso 1: expcom
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( ( 𝜑 ∧ 𝜓 ) → 𝜒 )
+───────────────────
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+
+🟢️ Paso 2: imp
+wff 𝜓
+wff 𝜑
+wff 𝜒
+⊢ ( 𝜓 → ( 𝜑 → 𝜒 ) )
+───────────────────
+⊢ ( ( 𝜓 ∧ 𝜑 ) → 𝜒 )
+✅️ Prueba correcta
+```
 
 ### pm3.22
 

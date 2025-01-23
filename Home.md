@@ -7035,6 +7035,7 @@ wff 𝜒
 
 ### Pending
 
+* (407) [imp](https://us.metamath.org/mpeuni/imp.html)  
 * (459) [ancoms](https://us.metamath.org/mpeuni/ancoms.html)  
 
 ### pm3.22

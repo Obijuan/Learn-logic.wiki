@@ -6839,12 +6839,36 @@ wff 𝜑
 * (400) [imnan](https://us.metamath.org/mpeuni/imnan.html)  
 
 ```bash
+───────────────┤ TEOREMA imnan ├────────────────
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 → ¬𝜓 ) ↔ ¬( 𝜑 ∧ 𝜓 ) )
+
+🟢️ Paso 1: df-an
+wff 𝜑
+wff 𝜓
+─────────────────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+
+🟢️ Paso 2: con2bii
+wff ( 𝜑 ∧ 𝜓 )
+wff ( 𝜑 → ¬𝜓 )
+⊢ ( ( 𝜑 ∧ 𝜓 ) ↔ ¬( 𝜑 → ¬𝜓 ) )
+─────────────────────────────
+⊢ ( ( 𝜑 → ¬𝜓 ) ↔ ¬( 𝜑 ∧ 𝜓 ) )
+✅️ Prueba correcta
+```
+### iman
+
+* (402) [iman](https://us.metamath.org/mpeuni/iman.html)  
+
+```bash
 
 ```
 
 ### Pending...
 
-* (402) [iman](https://us.metamath.org/mpeuni/iman.html)  
 * (403) [pm3.24](https://us.metamath.org/mpeuni/pm3.24.html)  
 * (461) [ancom](https://us.metamath.org/mpeuni/ancom.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  

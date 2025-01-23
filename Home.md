@@ -7159,8 +7159,20 @@ wff ( 𝜓 ∧ 𝜑 )
 ✅️ Prueba correcta
 ```
 
+### expdcom
+
+* (415) [expdcom](https://us.metamath.org/mpeuni/expdcom.html)  
+
+```bash
+
+```
+
 ### Pending...
 
+
+* (416) [expd](https://us.metamath.org/mpeuni/expd.html)  
+* (421) [exp32](https://us.metamath.org/mpeuni/exp32.html)  
+* (468) [anassrs](https://us.metamath.org/mpeuni/anassrs.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  

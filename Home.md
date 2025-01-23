@@ -7257,10 +7257,41 @@ wff 𝜃
 ⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
 ✅️ Prueba correcta
 ```
+### exp32
+
+* (421) [exp32](https://us.metamath.org/mpeuni/exp32.html)  
+
+```bash
+───────────────┤ TEOREMA exp32 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( ( 𝜑 ∧ ( 𝜓 ∧ 𝜒 ) ) → 𝜃 )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+
+🟢️ Paso 1: ex
+wff 𝜑
+wff ( 𝜓 ∧ 𝜒 )
+wff 𝜃
+⊢ ( ( 𝜑 ∧ ( 𝜓 ∧ 𝜒 ) ) → 𝜃 )
+───────────────────────────
+⊢ ( 𝜑 → ( ( 𝜓 ∧ 𝜒 ) → 𝜃 ) )
+
+🟢️ Paso 2: expd
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( ( 𝜓 ∧ 𝜒 ) → 𝜃 ) )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+✅️ Prueba correcta
+```
 
 ### Pending...
 
-* (421) [exp32](https://us.metamath.org/mpeuni/exp32.html)  
 * (468) [anassrs](https://us.metamath.org/mpeuni/anassrs.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  

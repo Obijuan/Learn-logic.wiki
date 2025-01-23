@@ -7290,7 +7290,40 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
+### imp31
+
+* (418) [imp31](https://us.metamath.org/mpeuni/imp31.html)  
+
+```bash
+───────────────┤ TEOREMA imp31 ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
+
+🟢️ Paso 1: imp
+wff 𝜑
+wff 𝜓
+wff ( 𝜒 → 𝜃 )
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( ( 𝜑 ∧ 𝜓 ) → ( 𝜒 → 𝜃 ) )
+
+🟢️ Paso 2: imp
+wff ( 𝜑 ∧ 𝜓 )
+wff 𝜒
+wff 𝜃
+⊢ ( ( 𝜑 ∧ 𝜓 ) → ( 𝜒 → 𝜃 ) )
+───────────────────────────
+⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
+✅️ Prueba correcta
+```
+
 ### Pending...
+
 
 * (468) [anassrs](https://us.metamath.org/mpeuni/anassrs.html)  
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  

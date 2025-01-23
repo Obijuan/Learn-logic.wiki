@@ -7355,6 +7355,15 @@ wff 𝜃
 ⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
 ✅️ Prueba correcta
 ```
+
+### com3l
+
+* (89) [com3l](https://us.metamath.org/mpeuni/com3l.html)  
+
+```bash
+
+```
+
 ### impd
 
 * (411) [impd](https://us.metamath.org/mpeuni/impd.html)  

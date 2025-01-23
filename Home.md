@@ -6542,10 +6542,64 @@ wff 𝜏
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### con4bid
 
 * (316) [con4bid](https://us.metamath.org/mpeuni/con4bid.html)  
+
+```bash
+───────────────┤ TEOREMA con4bid ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( ¬𝜓 ↔ ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+
+🟢️ Paso 1: biimprd
+wff 𝜑
+wff ¬𝜓
+wff ¬𝜒
+⊢ ( 𝜑 → ( ¬𝜓 ↔ ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+
+🟢️ Paso 2: con4d
+wff 𝜑
+wff 𝜒
+wff 𝜓
+⊢ ( 𝜑 → ( ¬𝜒 → ¬𝜓 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+
+🟢️ Paso 3: biimpd
+wff 𝜑
+wff ¬𝜓
+wff ¬𝜒
+⊢ ( 𝜑 → ( ¬𝜓 ↔ ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜒 ) )
+
+🟢️ Paso 4: impcon4bid
+wff 𝜑
+wff 𝜓
+wff 𝜒
+⊢ ( 𝜑 → ( 𝜓 → 𝜒 ) )
+⊢ ( 𝜑 → ( ¬𝜓 → ¬𝜒 ) )
+─────────────────────
+⊢ ( 𝜑 → ( 𝜓 ↔ 𝜒 ) )
+✅️ Prueba correcta
+```
+
+### notbid
+
 * (317) [notbid](https://us.metamath.org/mpeuni/notbid.html)  
+
+```bash
+
+```
+
+### Pending...
+
 * (318) [notbi](https://us.metamath.org/mpeuni/notbi.html)  
 * (319) [notbii](https://us.metamath.org/mpeuni/notbii.html)   
 * (333) [xchbinx](https://us.metamath.org/mpeuni/xchbinx.html)  

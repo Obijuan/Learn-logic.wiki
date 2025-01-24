@@ -7646,8 +7646,13 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 ✅️ Prueba correcta
 ```
 
-### Pending...
+### Otros teoremas necesarios
+* (482) [adantr](https://us.metamath.org/mpeuni/adantr.html)  
+* (484) [simpl](https://us.metamath.org/mpeuni/simpl.html)  
 
+### Pending...
+* (559) [pm4.71](https://us.metamath.org/mpeuni/pm4.71.html)  
+* (561) [pm4.71i](https://us.metamath.org/mpeuni/pm4.71i.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
 * (800) [pm3.35](https://us.metamath.org/mpeuni/pm3.35.html)  
 

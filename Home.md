@@ -7431,10 +7431,17 @@ wff 𝜃
 ✅️ Prueba correcta
 ```
 
+### imp32
+
+* (419) [imp32](https://us.metamath.org/mpeuni/imp32.html)  
+
+```bash
+
+```
+
 ### Pending
 
 
-* (419) [imp32](https://us.metamath.org/mpeuni/imp32.html)  
 * (420) [exp31](https://us.metamath.org/mpeuni/exp31.html)  
 
 ### anasss

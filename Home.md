@@ -7500,6 +7500,36 @@ wff ( 𝜒 → 𝜃 )
 
 * (467) [anasss](https://us.metamath.org/mpeuni/anasss.html)  
 
+```bash
+───────────────┤ TEOREMA anasss ├────────────────
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
+───────────────────────────
+⊢ ( ( 𝜑 ∧ ( 𝜓 ∧ 𝜒 ) ) → 𝜃 )
+
+🟢️ Paso 1: exp31
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( ( ( 𝜑 ∧ 𝜓 ) ∧ 𝜒 ) → 𝜃 )
+───────────────────────────
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+
+🟢️ Paso 2: imp32
+wff 𝜑
+wff 𝜓
+wff 𝜒
+wff 𝜃
+⊢ ( 𝜑 → ( 𝜓 → ( 𝜒 → 𝜃 ) ) )
+───────────────────────────
+⊢ ( ( 𝜑 ∧ ( 𝜓 ∧ 𝜒 ) ) → 𝜃 )
+✅️ Prueba correcta
+```
+
 ### anass
 
 * (469) [anass](https://us.metamath.org/mpeuni/anass.html)  

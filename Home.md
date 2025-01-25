@@ -7706,10 +7706,10 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 ### Teoremas intermedios
 
 * (850) [pm2.54](https://us.metamath.org/mpeuni/pm2.54.html)  
+* (861) [orrd](https://us.metamath.org/mpeuni/orrd.html)  
 
 ### Pending...
 
-* (861) [orrd](https://us.metamath.org/mpeuni/orrd.html)  
 * (866) [olc](https://us.metamath.org/mpeuni/olc.html)  
 * (867) [pm1.4](https://us.metamath.org/mpeuni/pm1.4.html)  
 * (868) [orcom](https://us.metamath.org/mpeuni/orcom.html)  

@@ -7657,8 +7657,18 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 
 ## 2025-01-25
 
-### Pending...
+### Otros teoremas necesarios
+
+* (473) [pm3.21](https://us.metamath.org/mpeuni/pm3.21.html)  
+* (224) [impbid1](https://us.metamath.org/mpeuni/impbid1.html)  
+* (529) [iba](https://us.metamath.org/mpeuni/iba.html)  
 * (531) [biantru](https://us.metamath.org/mpeuni/biantru.html)
+* (465) [biancomd](https://us.metamath.org/mpeuni/biancomd.html)  
+* (530) [ibar](https://us.metamath.org/mpeuni/ibar.html)  
+
+### Pending...
+
+* (547) [anclb](https://us.metamath.org/mpeuni/anclb.html)  
 * (559) [pm4.71](https://us.metamath.org/mpeuni/pm4.71.html)  
 * (561) [pm4.71i](https://us.metamath.org/mpeuni/pm4.71i.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  

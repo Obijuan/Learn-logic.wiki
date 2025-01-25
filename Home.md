@@ -7655,7 +7655,10 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 * (482) [adantr](https://us.metamath.org/mpeuni/adantr.html)  
 * (484) [simpl](https://us.metamath.org/mpeuni/simpl.html)  
 
+## 2025-01-25
+
 ### Pending...
+* (531) [biantru](https://us.metamath.org/mpeuni/biantru.html)
 * (559) [pm4.71](https://us.metamath.org/mpeuni/pm4.71.html)  
 * (561) [pm4.71i](https://us.metamath.org/mpeuni/pm4.71i.html)  
 * (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  

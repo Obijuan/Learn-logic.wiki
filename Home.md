@@ -7674,6 +7674,11 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 
 ### Operador or
 
+Empezamos con el operador ∨ y sus teoremas derivados
+
+Este operador se define como (¬ 𝜑 → 𝜓). La fórmula (𝜑 ∨ 𝜓) se sustituye por la indicada
+
+
 ### Pending...
 
 * (844) [wo](https://us.metamath.org/mpeuni/wo.html)  

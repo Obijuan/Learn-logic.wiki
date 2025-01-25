@@ -7713,11 +7713,11 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (849) [pm2.53](https://us.metamath.org/mpeuni/pm2.53.html)  
 * (181) [pm2.61d2](https://us.metamath.org/mpeuni/pm2.61d2.html)  
 * (855) [jaoi](https://us.metamath.org/mpeuni/jaoi.html)  
+* (867) [pm1.4](https://us.metamath.org/mpeuni/pm1.4.html)  
+* (868) [orcom](https://us.metamath.org/mpeuni/orcom.html)  
 
 ### Pending...
 
-* (867) [pm1.4](https://us.metamath.org/mpeuni/pm1.4.html)  
-* (868) [orcom](https://us.metamath.org/mpeuni/orcom.html)  
 * (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
 * (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 

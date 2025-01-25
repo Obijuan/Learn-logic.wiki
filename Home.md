@@ -7710,10 +7710,10 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (866) [olc](https://us.metamath.org/mpeuni/olc.html)  
 * (124) [pm2.24](https://us.metamath.org/mpeuni/pm2.24.html)  
 * (865) [orc](https://us.metamath.org/mpeuni/orc.html)  
+* (849) [pm2.53](https://us.metamath.org/mpeuni/pm2.53.html)  
 
 ### Pending...
 
-* (849) [pm2.53](https://us.metamath.org/mpeuni/pm2.53.html)  
 * (855) [jaoi](https://us.metamath.org/mpeuni/jaoi.html)  
 * (867) [pm1.4](https://us.metamath.org/mpeuni/pm1.4.html)  
 * (868) [orcom](https://us.metamath.org/mpeuni/orcom.html)  

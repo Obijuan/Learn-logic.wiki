@@ -7616,6 +7616,9 @@ wff 𝜒
 
 * (475) [dfbi2](https://us.metamath.org/mpeuni/dfbi2.html)  
 
+<details open>
+<summary>Demostración</summary>
+<br>
 ```bash
 ───────────────┤ TEOREMA dfbi2 ├────────────────
 wff 𝜑
@@ -7645,6 +7648,7 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 ⊢ ( ( 𝜑 ↔ 𝜓 ) ↔ ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) ) )
 ✅️ Prueba correcta
 ```
+</details>
 
 ### Otros teoremas necesarios
 * (482) [adantr](https://us.metamath.org/mpeuni/adantr.html)  

@@ -7703,6 +7703,8 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 ✅️ Prueba correcta
 ```
 
+### Teoremas intermedios
+
 ### Pending...
 
 * (850) [pm2.54](https://us.metamath.org/mpeuni/pm2.54.html)  

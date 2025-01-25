@@ -7678,6 +7678,29 @@ Empezamos con el operador ∨ y sus teoremas derivados
 
 Este operador se define como (¬ 𝜑 → 𝜓). La fórmula (𝜑 ∨ 𝜓) se sustituye por la indicada
 
+### df-or
+
+* (846) [df-or](https://us.metamath.org/mpeuni/df-or.html)
+
+``` bash
+───────────────┤ TEOREMA df-or ├────────────────
+wff 𝜑
+wff 𝜓
+────────────────────────────
+⊢ ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
+
+🟢️ Paso 1: wo
+wff 𝜑
+wff 𝜓
+─────────────
+wff ( 𝜑 ∨ 𝜓 )
+
+🟢️ Paso 2: ax-th
+wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
+──────────────────────────────
+⊢ ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
+✅️ Prueba correcta
+```
 
 ### Pending...
 

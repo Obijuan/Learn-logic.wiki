@@ -7680,6 +7680,7 @@ Este operador se define como (¬ 𝜑 → 𝜓). La fórmula (𝜑 ∨ 𝜓) se 
 
 ### df-or
 
+* (844) [wo](https://us.metamath.org/mpeuni/wo.html)  
 * (846) [df-or](https://us.metamath.org/mpeuni/df-or.html)
 
 ``` bash
@@ -7704,7 +7705,6 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 ### Pending...
 
-* (844) [wo](https://us.metamath.org/mpeuni/wo.html)  
 * (845) [df-or](https://us.metamath.org/mpeuni/df-or.html)  
 * (867) [orcom](https://us.metamath.org/mpeuni/orcom.html)  
 * (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  

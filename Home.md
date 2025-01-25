@@ -7672,7 +7672,7 @@ wff ( ( 𝜑 → 𝜓 ) ∧ ( 𝜓 → 𝜑 ) )
 
 ### Pending...
 
-* (564) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
+* (565) [pm4.24](https://us.metamath.org/mpeuni/pm4.24.html)  
 * (800) [pm3.35](https://us.metamath.org/mpeuni/pm3.35.html)  
 
 ### Operador or

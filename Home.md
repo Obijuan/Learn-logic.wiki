@@ -7619,7 +7619,8 @@ wff 𝜒
 <details open>
 <summary>Demostración</summary>
 <br>
-```bash
+
+```
 ───────────────┤ TEOREMA dfbi2 ├────────────────
 wff 𝜑
 wff 𝜓

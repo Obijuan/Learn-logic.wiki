@@ -7729,6 +7729,8 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 ### Operaciones combinadas
 
+* (81) [imim12d](https://us.metamath.org/mpeuni/imim12d.html)  
+
 ### Pending...
 
 * (342) [imbi1d](https://us.metamath.org/mpeuni/imbi1d.html)  

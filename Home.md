@@ -7748,6 +7748,70 @@ Esta definición se basa en algunas otras definiciones necesarias para el cálcu
 
 La clave para desentrañar todo es estudiar el teorema tru (1545)
 
+Lo voy a analizar primero con metamath:
+
+``` bash
+MM> show statement tru /full
+Statement 4227 is located on line 12324 of the file "obijuan.mm".  Its
+statement number for HTML pages is 1543.
+"The truth value ` T. ` is provable.  (Contributed by Anthony Hart,
+       13-Oct-2010.)"
+4227 tru $p |- T. $= ... $.
+Its mandatory hypotheses in RPN order are:
+  (None)
+Its optional hypotheses are:  wph wps wch wth wta wet wze wsi wrh wmu wla wka
+      vx.tru vy.tru
+The statement and its hypotheses require the variables:  (None)
+These additional variables are allowed in its proof:  ph ps ch th ta et ze si
+      rh mu la ka x y
+The variables it contains are:  (None)
+MM> 
+```
+
+El teorema NO tiene ninguna hipótesis (ni teoremas ni variables), por eso dice None
+
+Voy a la demostración completa
+
+``` bash
+MM> show proof tru /all /lemmon
+ 1 wtru          $a wff T.
+ 2 vx.tru        $f setvar x
+ 3 2 cv          $a class x
+ 4 vx.tru        $f setvar x
+ 5 4 cv          $a class x
+ 6 3,5 wceq      $a wff x = x
+ 7 vx.tru        $f setvar x
+ 8 6,7 wal       $a wff A. x x = x
+ 9 vx.tru        $f setvar x
+10 9 cv          $a class x
+11 vx.tru        $f setvar x
+12 11 cv         $a class x
+13 10,12 wceq    $a wff x = x
+14 vx.tru        $f setvar x
+15 13,14 wal     $a wff A. x x = x
+16 8,15 wi       $a wff ( A. x x = x -> A. x x = x )
+17 vx.tru        $f setvar x
+18 17 cv         $a class x
+19 vx.tru        $f setvar x
+20 19 cv         $a class x
+21 18,20 wceq    $a wff x = x
+22 vx.tru        $f setvar x
+23 21,22 wal     $a wff A. x x = x
+24 23 id         $p |- ( A. x x = x -> A. x x = x )
+25 vx.tru        $f setvar x
+26 25 df-tru     $a |- ( T. <-> ( A. x x = x -> A. x x = x ) )
+27 1,16,24,26 mpbir  $p |- T.
+MM>
+```
+La que aparece en la base de datos es esta:
+
+``` bash
+tru $p |- T. $=
+      wtru vx.tru cv vx.tru cv wceq vx.tru wal vx.tru cv vx.tru cv wceq vx.tru
+      wal wi vx.tru cv vx.tru cv wceq vx.tru wal id vx.tru df-tru mpbir $.
+```
+
+
 ### Pending
 
 * (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  

@@ -7744,6 +7744,14 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 Voy a empezar la implementación de las constantes True y False
 
+Esta definición se basa en algunas otras definiciones necesarias para el cálculo de predicados, por tanto hay que implementar primero esas
+
+### Pending
+
+* (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
+* (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
+
+
 
 
 🚧️ TODO 🚧️  

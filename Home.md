@@ -7728,6 +7728,7 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 ### Pending...
 
+* (901) [pm2.07](https://us.metamath.org/mpeuni/pm2.07.html)  
 * (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 
 ### Operaciones combinadas

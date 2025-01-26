@@ -7726,10 +7726,11 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
 * (902) [pm1.2](https://us.metamath.org/mpeuni/pm1.2.html)  
 * (901) [pm2.07](https://us.metamath.org/mpeuni/pm2.07.html)  
+* (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 
 ### Pending...
 
-* (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
+
 
 ### Operaciones combinadas
 * (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  

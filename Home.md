@@ -7739,6 +7739,7 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 ### Pending...
 
+* (277) [bitr3i](https://us.metamath.org/mpeuni/bitr3i.html)   
 * (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  
 
 

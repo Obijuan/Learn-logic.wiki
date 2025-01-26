@@ -7748,6 +7748,7 @@ Esta definición se basa en algunas otras definiciones necesarias para el cálcu
 
 ### Pending
 
+* (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  
 * (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 

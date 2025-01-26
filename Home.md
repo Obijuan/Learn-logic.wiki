@@ -7811,6 +7811,226 @@ tru $p |- T. $=
       wal wi vx.tru cv vx.tru cv wceq vx.tru wal id vx.tru df-tru mpbir $.
 ```
 
+Voy a representar esa demostración en la pila, para entenderla mejor
+
+* Paso 1: wtru
+
+``` bash
+| (1) wff ⊤  |
+|------------|
+```
+
+* Paso 2: vx
+
+``` bash
+| (2) setvar x |
+| (1) wff ⊤    |
+|--------------|
+```
+
+* Paso 3: cv
+
+``` bash
+
+| (3) class x  |
+| (1) wff ⊤    |
+|--------------|
+
+```
+
+* Paso 4: vx
+
+``` bash
+| (4) setvar x |
+| (3) class x  |
+| (1) wff ⊤    |
+|--------------|
+```
+
+* Paso 5: cv
+
+``` bash
+
+| (5) class x |
+| (3) class x  |
+| (1) wff ⊤    |
+|--------------|
+```
+
+* Paso 6: wceq
+
+``` bash
+| (6) wff x = x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 7: vx
+
+``` bash
+| (7) setvar x   |
+| (6) wff x = x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 8: wal
+
+``` bash
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 9: vx
+
+
+``` bash
+| (9) setvar x   |
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 10: cv
+
+``` bash
+| (10) class x   |
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Pasos 11 y 12: 
+
+``` bash
+| (12) class x   |
+| (10) class x   |
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 13: wceq
+
+``` bash
+| (13) wff x=x   |
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 14: 
+
+``` bash
+| (14) setvar x  |
+| (13) wff x=x   |
+| (8) wff ∀𝑥x=x  |
+| (1) wff ⊤      |
+|----------------|
+```
+
+* Paso 15:
+
+``` bash
+
+| (15) wff ∀𝑥x=x  |
+| (8)  wff ∀𝑥x=x  |
+| (1)  wff ⊤      |
+|-----------------|
+```
+
+* Paso 16: wi
+
+``` bash
+
+| (16)  wff ( ∀𝑥x=x → ∀𝑥x=x ) |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 17 y 18: setvar y class
+
+``` bash
+
+| (18) class x
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 19 y 20: setvar y class
+
+``` bash
+| (20) class x                |
+| (18) class x                |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 21: wceq
+
+``` bash
+| (21) wff x=x                |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 22: setvar
+
+``` bash
+| (22) wff setvar             |
+| (21) wff x=x                |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 23: wall
+
+``` bash
+| (23) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 24: id
+
+``` bash
+| (24) ⊢ ( ∀𝑥x=x → ∀𝑥x=x )    |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+
+* Paso 25: setvar x
+
+``` bash
+| (25) setvar x               |
+| (24) ⊢ ( ∀𝑥x=x → ∀𝑥x=x )    |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )  |
+| (1)  wff ⊤                  |
+|-----------------------------|
+```
+* Paso 26: df-tru
+
+``` bash
+| (26) ⊢ (⊤ ↔ (∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥))        |
+| (24) ⊢ ( ∀𝑥x=x → ∀𝑥x=x )            |
+| (16) wff ( ∀𝑥x=x → ∀𝑥x=x )          |
+| (1)  wff ⊤                          |
+|-------------------------------------|
+```
+
+* Paso 27: mpbir
+
+``` bash
+| (26) ⊢ ⊤ |
+|----------|
+```
 
 ### Pending
 
@@ -7819,13 +8039,7 @@ tru $p |- T. $=
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
 
-
-
 🚧️ TODO 🚧️  
-
-
-
-
 
 
 

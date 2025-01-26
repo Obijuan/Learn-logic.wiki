@@ -8037,6 +8037,7 @@ Creo que ya lo entiendo un poquito mejor...
 ### Pending
 
 * (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  
+* (1541) [wceq](https://us.metamath.org/mpeuni/wceq.html)  
 * (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  

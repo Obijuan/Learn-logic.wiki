@@ -7740,6 +7740,12 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  
 
 
+### True y False
+
+Voy a empezar la implementación de las constantes True y False
+
+
+
 🚧️ TODO 🚧️  
 
 

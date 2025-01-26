@@ -7731,10 +7731,10 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 * (81) [imim12d](https://us.metamath.org/mpeuni/imim12d.html)  
 * (82) [imim1d](https://us.metamath.org/mpeuni/imim1d.html)  
+* (342) [imbi1d](https://us.metamath.org/mpeuni/imbi1d.html)  
 
 ### Pending...
 
-* (342) [imbi1d](https://us.metamath.org/mpeuni/imbi1d.html)  
 * (348) [imbi1](https://us.metamath.org/mpeuni/imbi1.html)  
 * (350) [imbi1i](https://us.metamath.org/mpeuni/imbi1i.html)  
 * (851) [imor](https://us.metamath.org/mpeuni/imor.html)  

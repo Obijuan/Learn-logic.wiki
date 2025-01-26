@@ -7718,6 +7718,7 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 
 ### Pending...
 
+* (860) [orri](https://us.metamath.org/mpeuni/orri.html)  
 * (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
 * (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 

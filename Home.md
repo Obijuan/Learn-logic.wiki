@@ -7721,12 +7721,12 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 ## 2025-01-26
 
 ### Teoremas intermedios
-* (860) [orri](https://us.metamath.org/mpeuni/orri.html)  
 
+* (860) [orri](https://us.metamath.org/mpeuni/orri.html)  
+* (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
 
 ### Pending...
 
-* (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
 * (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 
 ### Operaciones combinadas

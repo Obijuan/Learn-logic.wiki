@@ -7736,10 +7736,11 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (350) [imbi1i](https://us.metamath.org/mpeuni/imbi1i.html)  
 * (851) [imor](https://us.metamath.org/mpeuni/imor.html)  
 * (854) [pm4.62](https://us.metamath.org/mpeuni/pm4.62.html)  
+* (277) [bitr3i](https://us.metamath.org/mpeuni/bitr3i.html)    
 
 ### Pending...
 
-* (277) [bitr3i](https://us.metamath.org/mpeuni/bitr3i.html)   
+
 * (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  
 
 

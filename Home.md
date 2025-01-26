@@ -7746,6 +7746,8 @@ Voy a empezar la implementación de las constantes True y False
 
 Esta definición se basa en algunas otras definiciones necesarias para el cálculo de predicados, por tanto hay que implementar primero esas
 
+La clave para desentrañar todo es estudiar el teorema tru (1545)
+
 ### Pending
 
 * (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  

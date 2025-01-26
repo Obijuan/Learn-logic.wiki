@@ -7716,23 +7716,21 @@ wff ( ( 𝜑 ∨ 𝜓 ) ↔ ( ¬𝜑 → 𝜓 ) )
 * (867) [pm1.4](https://us.metamath.org/mpeuni/pm1.4.html)  
 * (868) [orcom](https://us.metamath.org/mpeuni/orcom.html)  
 
-
-
 ## 2025-01-26
 
 ### Teoremas intermedios
 
 * (860) [orri](https://us.metamath.org/mpeuni/orri.html)  
 * (892) [exmid](https://us.metamath.org/mpeuni/exmid.html)  
-* (902) [pm1.2](https://us.metamath.org/mpeuni/pm1.2.html)  
-* (901) [pm2.07](https://us.metamath.org/mpeuni/pm2.07.html)  
-* (902) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
-
-### Pending...
-
+* (901) [pm1.2](https://us.metamath.org/mpeuni/pm1.2.html)  
+* (902) [pm2.07](https://us.metamath.org/mpeuni/pm2.07.html)  
+* (903) [oridm](https://us.metamath.org/mpeuni/oridm.html)  
 
 
 ### Operaciones combinadas
+
+### Pending...
+
 * (979) [ianor](https://us.metamath.org/mpeuni/ianor.html)  
 
 

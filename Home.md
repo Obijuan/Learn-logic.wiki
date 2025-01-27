@@ -8184,10 +8184,35 @@ wff ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
 
 ### tru
 
+* (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
+
+``` bash───────────────┤ TEOREMA tru ├────────────────
+───
+⊢ ⊤
+
+🟢️ Paso 1: id
+wff ∀𝑥𝑥=𝑥
+───────────────────
+⊢ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 )
+
+🟢️ Paso 2: df-tru
+setvar 𝑥
+───────────────────────────
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+
+🟢️ Paso 3: mpbir
+wff ⊤
+wff ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 )
+⊢ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 )
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+───────────────────────────
+⊢ ⊤
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
+
 
 🚧️ TODO 🚧️  
 

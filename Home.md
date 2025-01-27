@@ -8167,9 +8167,26 @@ wff ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
 ✅️ Prueba correcta
 ```
 
+Ya están eliminados los pasos básicos:
+
+``` bash
+───────────────┤ TEOREMA df-tru ├────────────────
+setvar 𝑥
+───────────────────────────
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+
+🟢️ Paso 1: ax-th
+wff ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+─────────────────────────────
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+✅️ Prueba correcta
+```
+
+### tru
+
+
 ### Pending
 
-* Eliminar pasos intermedios (vx, cv, wal, wcedq...)
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
 
 🚧️ TODO 🚧️  

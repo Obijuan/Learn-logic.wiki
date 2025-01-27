@@ -8080,12 +8080,96 @@ wff ⊤
 
 ### df-tru
 
+* (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 
+``` bash
+───────────────┤ TEOREMA df-tru ├────────────────
+setvar 𝑥
+───────────────────────────
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+
+🟢️ Paso 1: wtru
+─────
+wff ⊤
+
+🟢️ Paso 2: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 3: cv
+setvar 𝑥
+────────
+class 𝑥
+
+🟢️ Paso 4: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 5: cv
+setvar 𝑥
+────────
+class 𝑥
+
+🟢️ Paso 6: wceq
+class 𝑥
+class 𝑥
+───────
+wff 𝑥=𝑥
+
+🟢️ Paso 7: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 8: wal
+wff 𝑥=𝑥
+setvar 𝑥
+─────────
+wff ∀𝑥𝑥=𝑥
+
+🟢️ Paso 9: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 10: cv
+setvar 𝑥
+────────
+class 𝑥
+
+🟢️ Paso 11: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 12: cv
+setvar 𝑥
+────────
+class 𝑥
+
+🟢️ Paso 13: wceq
+class 𝑥
+class 𝑥
+───────
+wff 𝑥=𝑥
+
+🟢️ Paso 14: vx
+────────
+setvar 𝑥
+
+🟢️ Paso 15: wal
+wff 𝑥=𝑥
+setvar 𝑥
+─────────
+wff ∀𝑥𝑥=𝑥
+
+🟢️ Paso 16: ax-th
+wff ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+─────────────────────────────
+⊢ ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-
-* (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
+* Eliminar pasos intermedios (vx, cv, wal, wcedq...)
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
 
 🚧️ TODO 🚧️  

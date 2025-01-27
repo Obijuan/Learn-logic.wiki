@@ -8319,12 +8319,27 @@ wff ( ⊥ → ⊤ )
 ⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
 ✅️ Prueba correcta
 ```
+### Tabla de verdad: ¬
+
+
 
 ### Pending
 
-* () []()  
-* () []()  
-* () []()  
+* (1568) [nottru](https://us.metamath.org/mpeuni/nottru.html)  
+* (1569) [notfal](https://us.metamath.org/mpeuni/notfal.html)  
+* (1570) [trubitru](https://us.metamath.org/mpeuni/trubitru.html)  
+* (1571) [falbitru](https://us.metamath.org/mpeuni/falbitru.html)  
+* (1572) [trubifal](https://us.metamath.org/mpeuni/trubifal.html) 
+* (1573) [falbifal](https://us.metamath.org/mpeuni/falbifal.html) 
+* (1574) [truantru](https://us.metamath.org/mpeuni/truantru.html) 
+* (1575) [truanfal](https://us.metamath.org/mpeuni/truanfal.html) 
+* (1576) [falantru](https://us.metamath.org/mpeuni/falantru.html) 
+* (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
+* (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  
+* (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 
+* (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
+* (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  
+
 
 🚧️ TODO 🚧️  
 

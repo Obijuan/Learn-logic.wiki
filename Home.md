@@ -8038,13 +8038,26 @@ Creo que ya lo entiendo un poquito mejor...
 
 ### wal
 
+* (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  
+
 Vamos a implementar el para todo... wff ∀𝑥𝜑
+
+``` bash
+───────────────┤ TEOREMA wal ├────────────────
+wff 𝜑
+setvar 𝑥
+────────
+wff ∀𝑥𝜑
+✅️ Prueba correcta
+[]
+```
+
+### wceq
 
 
 
 ### Pending
 
-* (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  
 * (1541) [wceq](https://us.metamath.org/mpeuni/wceq.html)  
 * (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  

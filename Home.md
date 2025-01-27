@@ -8186,7 +8186,8 @@ wff ( ⊤ ↔ ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 ) )
 
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
 
-``` bash───────────────┤ TEOREMA tru ├────────────────
+``` bash
+───────────────┤ TEOREMA tru ├────────────────
 ───
 ⊢ ⊤
 

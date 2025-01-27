@@ -8213,7 +8213,7 @@ wff ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 )
 
 ### False
 
-
+* (1553) [wfal](https://us.metamath.org/mpeuni/wfal.html)  
 
 ### Tabla de verdad: →
 
@@ -8222,7 +8222,6 @@ Teoremas para expresar la tabla de verdad de la implicación
 
 ### Pending
 
-* (1553) [wfal](https://us.metamath.org/mpeuni/wfal.html)  
 * (1554) [df-fal](https://us.metamath.org/mpeuni/df-fal.html)  
 * (1564) [truimtru](https://us.metamath.org/mpeuni/truimtru.html)  
 * (1565) [truimfal](https://us.metamath.org/mpeuni/truimfal.html)  

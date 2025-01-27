@@ -8230,12 +8230,13 @@ wff ( ⊥ ↔ ¬⊤ )
 
 ### Tabla de verdad: →
 
+* (1550) [bitru](https://us.metamath.org/mpeuni/bitru.html)  
+
 Teoremas para expresar la tabla de verdad de la implicación
 
 
 ### Pending
 
-* (1550) [bitru](https://us.metamath.org/mpeuni/bitru.html)  
 * (1564) [truimtru](https://us.metamath.org/mpeuni/truimtru.html)  
 * (1565) [truimfal](https://us.metamath.org/mpeuni/truimfal.html)  
 * (1566) [falimtru](https://us.metamath.org/mpeuni/falimtru.html)  

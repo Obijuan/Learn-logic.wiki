@@ -8279,6 +8279,8 @@ wff ( ⊤ → ⊥ )
 ✅️ Prueba correcta
 ```
 
+* (1551) [trud](https://us.metamath.org/mpeuni/trud.html)  
+
 ### Pending
 
 * (1566) [falimtru](https://us.metamath.org/mpeuni/falimtru.html)  

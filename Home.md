@@ -8069,11 +8069,22 @@ wff 𝐴=𝐵
 
 ### wtru
 
+* (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
+
+``` bash
+───────────────┤ TEOREMA wtru ├────────────────
+─────
+wff ⊤
+✅️ Prueba correcta
+```
+
+### df-tru
+
 
 
 ### Pending
 
-* (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
+
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  
 

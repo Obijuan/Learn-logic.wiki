@@ -8054,6 +8054,8 @@ wff ∀𝑥𝜑
 
 ### wceq
 
+* (1541) [wceq](https://us.metamath.org/mpeuni/wceq.html)  
+
 Ya tengo implementada la igualdad de clases!
 
 ``` bash
@@ -8065,10 +8067,12 @@ wff 𝐴=𝐵
 ✅️ Prueba correcta
 ```
 
+### wtru
+
+
 
 ### Pending
 
-* (1541) [wceq](https://us.metamath.org/mpeuni/wceq.html)  
 * (1542) [wtru](https://us.metamath.org/mpeuni/wtru.html)  
 * (1544) [df-tru](https://us.metamath.org/mpeuni/df-tru.html)  
 * (1545) [tru](https://us.metamath.org/mpeuni/tru.html)  

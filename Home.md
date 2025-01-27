@@ -8213,7 +8213,8 @@ wff ( ∀𝑥𝑥=𝑥 → ∀𝑥𝑥=𝑥 )
 
 ### Pending
 
-
+* (1553) [wfal](https://us.metamath.org/mpeuni/wfal.html)  
+* (1554) [df-fal](https://us.metamath.org/mpeuni/df-fal.html)  
 
 🚧️ TODO 🚧️  
 

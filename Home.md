@@ -8256,6 +8256,7 @@ wff ( ⊤ → ⊤ )
 
 ### Pending
 
+* (225) [impbid2](https://us.metamath.org/mpeuni/impbid2.html)  
 * (361) [biimt](https://us.metamath.org/mpeuni/biimt.html)  
 * (363) [a1bi](https://us.metamath.org/mpeuni/a1bi.html)  
 * (1547) [trut](https://us.metamath.org/mpeuni/trut.html)  

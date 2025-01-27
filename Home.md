@@ -8034,6 +8034,14 @@ Voy a representar esa demostración en la pila, para entenderla mejor
 
 Creo que ya lo entiendo un poquito mejor...
 
+## 2025-01-27
+
+### wal
+
+Vamos a implementar el para todo... wff ∀𝑥𝜑
+
+
+
 ### Pending
 
 * (1539) [wal](https://us.metamath.org/mpeuni/wal.html)  

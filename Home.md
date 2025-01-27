@@ -8234,10 +8234,28 @@ wff ( ⊥ ↔ ¬⊤ )
 
 Teoremas para expresar la tabla de verdad de la implicación
 
+* (1564) [truimtru](https://us.metamath.org/mpeuni/truimtru.html)  
+
+```bash
+───────────────┤ TEOREMA truimtru ├────────────────
+───────────────────
+⊢ ( ( ⊤ → ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: id
+wff ⊤
+───────────
+⊢ ( ⊤ → ⊤ )
+
+🟢️ Paso 2: bitru
+wff ( ⊤ → ⊤ )
+⊢ ( ⊤ → ⊤ )
+───────────────────
+⊢ ( ( ⊤ → ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (1564) [truimtru](https://us.metamath.org/mpeuni/truimtru.html)  
 * (1565) [truimfal](https://us.metamath.org/mpeuni/truimfal.html)  
 * (1566) [falimtru](https://us.metamath.org/mpeuni/falimtru.html)  
 * (1567) [falimpal](https://us.metamath.org/mpeuni/falimfal.html)  

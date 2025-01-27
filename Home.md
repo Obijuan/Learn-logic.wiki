@@ -8300,9 +8300,28 @@ wff ( ⊥ → ⊤ )
 ✅️ Prueba correcta
 ```
 
+* (1567) [falimfal](https://us.metamath.org/mpeuni/falimfal.html)  
+
+``` bash
+───────────────┤ TEOREMA falimtru ├────────────────
+───────────────────
+⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: trud
+wff ⊥
+───────────
+⊢ ( ⊥ → ⊤ )
+
+🟢️ Paso 2: bitru
+wff ( ⊥ → ⊤ )
+⊢ ( ⊥ → ⊤ )
+───────────────────
+⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
+
 ### Pending
 
-* (1567) [falimpal](https://us.metamath.org/mpeuni/falimfal.html)  
 * () []()  
 * () []()  
 * () []()  

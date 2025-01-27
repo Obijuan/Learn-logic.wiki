@@ -8054,6 +8054,16 @@ wff ∀𝑥𝜑
 
 ### wceq
 
+Ya tengo implementada la igualdad de clases!
+
+``` bash
+───────────────┤ TEOREMA wceq ├────────────────
+class 𝐴
+class 𝐵
+───────
+wff 𝐴=𝐵
+✅️ Prueba correcta
+```
 
 
 ### Pending

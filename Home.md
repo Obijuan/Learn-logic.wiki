@@ -8257,11 +8257,30 @@ wff ( ⊤ → ⊤ )
 * (225) [impbid2](https://us.metamath.org/mpeuni/impbid2.html)  
 * (361) [biimt](https://us.metamath.org/mpeuni/biimt.html)  
 * (363) [a1bi](https://us.metamath.org/mpeuni/a1bi.html)  
+* (1547) [trut](https://us.metamath.org/mpeuni/trut.html)  
+* (1565) [truimfal](https://us.metamath.org/mpeuni/truimfal.html)  
+
+``` bash
+───────────────┤ TEOREMA truimfal ├────────────────
+───────────────────
+⊢ ( ( ⊤ → ⊥ ) ↔ ⊥ )
+
+🟢️ Paso 1: trut
+wff ⊥
+───────────────────
+⊢ ( ⊥ ↔ ( ⊤ → ⊥ ) )
+
+🟢️ Paso 2: bicomi
+wff ⊥
+wff ( ⊤ → ⊥ )
+⊢ ( ⊥ ↔ ( ⊤ → ⊥ ) )
+───────────────────
+⊢ ( ( ⊤ → ⊥ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (1547) [trut](https://us.metamath.org/mpeuni/trut.html)  
-* (1565) [truimfal](https://us.metamath.org/mpeuni/truimfal.html)  
 * (1566) [falimtru](https://us.metamath.org/mpeuni/falimtru.html)  
 * (1567) [falimpal](https://us.metamath.org/mpeuni/falimfal.html)  
 * () []()  

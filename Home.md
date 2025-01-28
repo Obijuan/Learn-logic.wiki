@@ -8473,12 +8473,25 @@ wff ⊤
 ✅️ Prueba correcta
 ```
 
-### Pending
-
 * (464) [biancomi](https://us.metamath.org/mpeuni/biancomi.html)  
 * (532) [biantrur](https://us.metamath.org/mpeuni/biantrur.html)  
 * (1552) [truan](https://us.metamath.org/mpeuni/truan.html)  
 * (1575) [truanfal](https://us.metamath.org/mpeuni/truanfal.html) 
+
+``` bash
+───────────────┤ TEOREMA truanfal ├────────────────
+───────────────────
+⊢ ( ( ⊤ ∧ ⊥ ) ↔ ⊥ )
+
+🟢️ Paso 1: truan
+wff ⊥
+───────────────────
+⊢ ( ( ⊤ ∧ ⊥ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
+
+### Pending
+
 * (1576) [falantru](https://us.metamath.org/mpeuni/falantru.html) 
 * (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
 * (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  

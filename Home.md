@@ -8344,13 +8344,13 @@ wff ¬⊤
 ✅️ Prueba correcta
 ```
 
+* (143) [notnoti](https://us.metamath.org/mpeuni/notnoti.html)  
 * (322) [mtbi](https://us.metamath.org/mpeuni/mtbi.html)  
 * (323) [mtbir](https://us.metamath.org/mpeuni/mtbir.html)  
 
 
 ### Pending
 
-* (143) [notnoti](https://us.metamath.org/mpeuni/notnoti.html)  
 * (1555) [fal](https://us.metamath.org/mpeuni/fal.html)  
 * (1569) [notfal](https://us.metamath.org/mpeuni/notfal.html)  
 * (1570) [trubitru](https://us.metamath.org/mpeuni/trubitru.html)  

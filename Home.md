@@ -8536,11 +8536,22 @@ wff ⊥
 
 ### Tabla de verdad: ∨
 
+* (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  
 
+``` bash
+───────────────┤ TEOREMA truortru ├────────────────
+───────────────────
+⊢ ( ( ⊤ ∨ ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: oridm
+wff ⊤
+───────────────────
+⊢ ( ( ⊤ ∨ ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  
 * (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  

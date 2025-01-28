@@ -8605,10 +8605,19 @@ wff ( ⊥ ∨ ⊤ )
 ✅️ Prueba correcta
 ```
 
-### Pending
-
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  
 
+``` bash
+───────────────┤ TEOREMA falorfal ├────────────────
+───────────────────
+⊢ ( ( ⊥ ∨ ⊥ ) ↔ ⊥ )
+
+🟢️ Paso 1: oridm
+wff ⊥
+───────────────────
+⊢ ( ( ⊥ ∨ ⊥ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
 
 🚧️ TODO 🚧️  
 

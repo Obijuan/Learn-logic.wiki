@@ -8578,10 +8578,35 @@ wff ( ⊤ ∨ ⊥ )
 ✅️ Prueba correcta
 ```
 
-### Pending
-
 * (864) [olci](https://us.metamath.org/mpeuni/olci.html)  
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
+
+``` bash
+───────────────┤ TEOREMA falortru ├────────────────
+───────────────────
+⊢ ( ( ⊥ ∨ ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: tru
+───
+⊢ ⊤
+
+🟢️ Paso 2: olci
+wff ⊤
+wff ⊥
+⊢ ⊤
+───────────
+⊢ ( ⊥ ∨ ⊤ )
+
+🟢️ Paso 3: bitru
+wff ( ⊥ ∨ ⊤ )
+⊢ ( ⊥ ∨ ⊤ )
+───────────────────
+⊢ ( ( ⊥ ∨ ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
+
+### Pending
+
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  
 
 

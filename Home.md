@@ -8456,6 +8456,10 @@ wff ( ⊥ ↔ ⊥ )
 ✅️ Prueba correcta
 ```
 
+### Tabla de verdad: ∧
+
+
+
 ### Pending
 
 * (1574) [truantru](https://us.metamath.org/mpeuni/truantru.html) 

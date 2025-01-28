@@ -8475,6 +8475,7 @@ wff ⊤
 
 ### Pending
 
+* (464) [biancomi](https://us.metamath.org/mpeuni/biancomi.html)  
 * (532) [biantrur](https://us.metamath.org/mpeuni/biantrur.html)  
 * (1552) [truan](https://us.metamath.org/mpeuni/truan.html)  
 * (1575) [truanfal](https://us.metamath.org/mpeuni/truanfal.html) 

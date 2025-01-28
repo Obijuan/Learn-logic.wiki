@@ -8319,13 +8319,32 @@ wff ( ⊥ → ⊤ )
 ⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
 ✅️ Prueba correcta
 ```
+## 2025-01-28
+
 ### Tabla de verdad: ¬
 
+* (1568) [nottru](https://us.metamath.org/mpeuni/nottru.html)  
 
+``` bash
+───────────────┤ TEOREMA falimtru ├────────────────
+───────────────────
+⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: trud
+wff ⊥
+───────────
+⊢ ( ⊥ → ⊤ )
+
+🟢️ Paso 2: bitru
+wff ( ⊥ → ⊤ )
+⊢ ( ⊥ → ⊤ )
+───────────────────
+⊢ ( ( ⊥ → ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
 
 ### Pending
 
-* (1568) [nottru](https://us.metamath.org/mpeuni/nottru.html)  
 * (1569) [notfal](https://us.metamath.org/mpeuni/notfal.html)  
 * (1570) [trubitru](https://us.metamath.org/mpeuni/trubitru.html)  
 * (1571) [falbitru](https://us.metamath.org/mpeuni/falbitru.html)  

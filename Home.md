@@ -8552,6 +8552,7 @@ wff ⊤
 
 ### Pending
 
+* (863) [orci](https://us.metamath.org/mpeuni/orci.html)  
 * (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  

@@ -8367,9 +8367,30 @@ wff ¬⊥
 ✅️ Prueba correcta
 ```
 
-### Pending
+### Tabla de verdad: ↔
 
 * (1570) [trubitru](https://us.metamath.org/mpeuni/trubitru.html)  
+
+``` bash
+───────────────┤ TEOREMA trubitru ├────────────────
+───────────────────
+⊢ ( ( ⊤ ↔ ⊤ ) ↔ ⊤ )
+
+🟢️ Paso 1: biid
+wff ⊤
+───────────
+⊢ ( ⊤ ↔ ⊤ )
+
+🟢️ Paso 2: bitru
+wff ( ⊤ ↔ ⊤ )
+⊢ ( ⊤ ↔ ⊤ )
+───────────────────
+⊢ ( ( ⊤ ↔ ⊤ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
+
+### Pending
+
 * (1571) [falbitru](https://us.metamath.org/mpeuni/falbitru.html)  
 * (1572) [trubifal](https://us.metamath.org/mpeuni/trubifal.html) 
 * (1573) [falbifal](https://us.metamath.org/mpeuni/falbifal.html) 

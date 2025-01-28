@@ -8415,9 +8415,29 @@ wff ( ⊥ ↔ ⊤ )
 ✅️ Prueba correcta
 ```
 
+* (1572) [trubifal](https://us.metamath.org/mpeuni/trubifal.html) 
+
+``` bash
+───────────────┤ TEOREMA falbitru ├────────────────
+───────────────────
+⊢ ( ( ⊥ ↔ ⊤ ) ↔ ⊥ )
+
+🟢️ Paso 1: tbtru
+wff ⊥
+───────────────────
+⊢ ( ⊥ ↔ ( ⊥ ↔ ⊤ ) )
+
+🟢️ Paso 2: bicomi
+wff ⊥
+wff ( ⊥ ↔ ⊤ )
+⊢ ( ⊥ ↔ ( ⊥ ↔ ⊤ ) )
+───────────────────
+⊢ ( ( ⊥ ↔ ⊤ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
+
 ### Pending
 
-* (1572) [trubifal](https://us.metamath.org/mpeuni/trubifal.html) 
 * (1573) [falbifal](https://us.metamath.org/mpeuni/falbifal.html) 
 * (1574) [truantru](https://us.metamath.org/mpeuni/truantru.html) 
 * (1575) [truanfal](https://us.metamath.org/mpeuni/truanfal.html) 

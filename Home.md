@@ -8391,10 +8391,11 @@ wff ( ⊤ ↔ ⊤ )
 
 * (263) [pm5.1im](https://us.metamath.org/mpeuni/pm5.1im.html)  
 * (367) [pm5.501](https://us.metamath.org/mpeuni/pm5.501.html)  
+* (369) [ibibr](https://us.metamath.org/mpeuni/ibibr.html)  
 
 ### Pending
 
-* (369) [ibibr](https://us.metamath.org/mpeuni/ibibr.html)  
+
 * (370) [tbt](https://us.metamath.org/mpeuni/tbt.html)  
 * (1549) [tbtru](https://us.metamath.org/mpeuni/tbtru.html)  
 * (1571) [falbitru](https://us.metamath.org/mpeuni/falbitru.html)  

@@ -8491,12 +8491,37 @@ wff ⊥
 ```
 * (321) [con4bii](https://us.metamath.org/mpeuni/con4bii.html)  
 * (376) [2false](https://us.metamath.org/mpeuni/2false.html)  
-
-### Pending
-
 * (489) [intnanr](https://us.metamath.org/mpeuni/intnanr.html)  
 * (1557) [bifal](https://us.metamath.org/mpeuni/bifal.html)  
 * (1576) [falantru](https://us.metamath.org/mpeuni/falantru.html) 
+
+
+```bash
+───────────────┤ TEOREMA falantru ├────────────────
+───────────────────
+⊢ ( ( ⊥ ∧ ⊤ ) ↔ ⊥ )
+
+🟢️ Paso 1: fal
+────
+⊢ ¬⊥
+
+🟢️ Paso 2: intnanr
+wff ⊥
+wff ⊤
+⊢ ¬⊥
+────────────
+⊢ ¬( ⊥ ∧ ⊤ )
+
+🟢️ Paso 3: bifal
+wff ( ⊥ ∧ ⊤ )
+⊢ ¬( ⊥ ∧ ⊤ )
+───────────────────
+⊢ ( ( ⊥ ∧ ⊤ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
+
+### Pending
+
 * (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
 * (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  
 * (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 

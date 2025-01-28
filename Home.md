@@ -8550,10 +8550,36 @@ wff ⊤
 ✅️ Prueba correcta
 ```
 
-### Pending
-
+* (150) [pm2.24i](https://us.metamath.org/mpeuni/pm2.24i.html)  
 * (863) [orci](https://us.metamath.org/mpeuni/orci.html)  
 * (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 
+
+``` bash
+───────────────┤ TEOREMA truorfal ├────────────────
+───────────────────
+⊢ ( ( ⊤ ∨ ⊥ ) ↔ ⊤ )
+
+🟢️ Paso 1: tru
+───
+⊢ ⊤
+
+🟢️ Paso 2: orci
+wff ⊤
+wff ⊥
+⊢ ⊤
+───────────
+⊢ ( ⊤ ∨ ⊥ )
+
+🟢️ Paso 3: bitru
+wff ( ⊤ ∨ ⊥ )
+⊢ ( ⊤ ∨ ⊥ )
+───────────────────
+⊢ ( ( ⊤ ∨ ⊥ ) ↔ ⊤ )
+✅️ Prueba correcta
+```
+
+### Pending
+
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  
 

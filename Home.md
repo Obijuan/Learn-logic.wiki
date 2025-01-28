@@ -8462,6 +8462,8 @@ wff ( ⊥ ↔ ⊥ )
 
 ### Pending
 
+
+* (566) [anidm](https://us.metamath.org/mpeuni/anidm.html)  
 * (1574) [truantru](https://us.metamath.org/mpeuni/truantru.html) 
 * (1575) [truanfal](https://us.metamath.org/mpeuni/truanfal.html) 
 * (1576) [falantru](https://us.metamath.org/mpeuni/falantru.html) 

@@ -8492,6 +8492,10 @@ wff ⊥
 
 ### Pending
 
+* (321) [con4bii](https://us.metamath.org/mpeuni/con4bii.html)  
+* (376) [2false](https://us.metamath.org/mpeuni/2false.html)  
+* (489) [intnanr](https://us.metamath.org/mpeuni/intnanr.html)  
+* (1557) [bifal](https://us.metamath.org/mpeuni/bifal.html)  
 * (1576) [falantru](https://us.metamath.org/mpeuni/falantru.html) 
 * (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
 * (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  

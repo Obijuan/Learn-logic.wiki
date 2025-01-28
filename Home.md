@@ -8520,9 +8520,26 @@ wff ( ⊥ ∧ ⊤ )
 ✅️ Prueba correcta
 ```
 
+* (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
+
+``` bash
+───────────────┤ TEOREMA falanfal ├────────────────
+───────────────────
+⊢ ( ( ⊥ ∧ ⊥ ) ↔ ⊥ )
+
+🟢️ Paso 1: anidm
+wff ⊥
+───────────────────
+⊢ ( ( ⊥ ∧ ⊥ ) ↔ ⊥ )
+✅️ Prueba correcta
+```
+
+### Tabla de verdad: ∨
+
+
+
 ### Pending
 
-* (1577) [falanfal](https://us.metamath.org/mpeuni/falanfal.html)  
 * (1578) [truortru](https://us.metamath.org/mpeuni/truortru.html)  
 * (1579) [truorfal](https://us.metamath.org/mpeuni/truorfal.html) 
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 

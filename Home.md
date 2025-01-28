@@ -8619,6 +8619,8 @@ wff ⊥
 ✅️ Prueba correcta
 ```
 
+Con esto tengo ya lista TODA la lógica proposicional... lo siguiente será la lógica de predicados, pero cuando tenga otro slot de tiempo
+
 🚧️ TODO 🚧️  
 
 

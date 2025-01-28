@@ -8580,6 +8580,7 @@ wff ( ⊤ ∨ ⊥ )
 
 ### Pending
 
+* (864) [olci](https://us.metamath.org/mpeuni/olci.html)  
 * (1580) [falortru](https://us.metamath.org/mpeuni/falortru.html) 
 * (1581) [falorfal](https://us.metamath.org/mpeuni/falorfal.html)  
 

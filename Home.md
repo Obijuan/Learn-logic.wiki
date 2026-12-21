@@ -8621,6 +8621,12 @@ wff ⊥
 
 Con esto tengo ya lista TODA la lógica proposicional... lo siguiente será la lógica de predicados, pero cuando tenga otro slot de tiempo
 
+## 2026-12-21
+
+He estado trasteando un poco con el lenguaje [Lean](https://lean-lang.org/). Es un lenguaje formal para matemáticas, que permite verificar teoremas. Es similar a metamath, pero más moderno. Y además usa un paradigma diferente: Es un lenguaje funcional. Leyendo un poco más sobre esto, he descuerto que hay un isomorfismo entre la lógica proposicional y el lenguaje funcional. De momento estoy usando términos difusos y poco definidos, que demuestra mi ignorancia en estos terrenos. Por eso quiero aprender más. Pero el hecho de que las proposiones se puedan demostrar usando funciones me resulta muy interesante, y creo que es más intuitivo que la forma de demostrar de metamath
+
+
+
 🚧️ TODO 🚧️  
 
 

@@ -8629,6 +8629,8 @@ En este artículo: [propositions as types](https://homepages.inf.ed.ac.uk/wadler
 
 Tengo que aprender más sobre el cálculo lamda y los lenguajes funcionales. Voy a re-leer la parte del libro de Penrose (La nueva mente del emperador) que trata sobre el cálculo lambda. Luego tengo que aplicar esos conocimientos para demostrar los teoremas de metamath
 
+Cosas a leer:
+* Programación funcional(wikipedia): https://en.wikipedia.org/wiki/Functional_programming
 
 
 

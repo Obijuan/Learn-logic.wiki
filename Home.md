@@ -8625,6 +8625,11 @@ Con esto tengo ya lista TODA la lógica proposicional... lo siguiente será la l
 
 He estado trasteando un poco con el lenguaje [Lean](https://lean-lang.org/). Es un lenguaje formal para matemáticas, que permite verificar teoremas. Es similar a metamath, pero más moderno. Y además usa un paradigma diferente: Es un lenguaje funcional. Leyendo un poco más sobre esto, he descuerto que hay un isomorfismo entre la lógica proposicional y el lenguaje funcional. De momento estoy usando términos difusos y poco definidos, que demuestra mi ignorancia en estos terrenos. Por eso quiero aprender más. Pero el hecho de que las proposiones se puedan demostrar usando funciones me resulta muy interesante, y creo que es más intuitivo que la forma de demostrar de metamath
 
+En este artículo: [propositions as types](https://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf) hay más información sobre el tema. Parece que Lean se fundamenta en esos principios, que son equivalentes a los de la lógica, pero más intuitivos para mí
+
+Tengo que aprender más sobre el cálculo lamda y los lenguajes funcionales. Voy a re-leer la parte del libro de Penrose (La nueva mente del emperador) que trata sobre el cálculo lambda. Luego tengo que aplicar esos conocimientos para demostrar los teoremas de metamath
+
+
 
 
 🚧️ TODO 🚧️  

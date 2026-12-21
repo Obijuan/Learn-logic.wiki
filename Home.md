@@ -8631,6 +8631,7 @@ Tengo que aprender más sobre el cálculo lamda y los lenguajes funcionales. Voy
 
 Cosas a leer:
 * Programación funcional(wikipedia): https://en.wikipedia.org/wiki/Functional_programming
+* https://domingogallardo.github.io/apuntes-lpp/teoria/tema02-programacion-funcional/tema02-programacion-funcional.html
 
 
 
